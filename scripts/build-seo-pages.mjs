@@ -7066,6 +7066,36 @@ const topics = [
     idMotif: "terlahir kembali dan drama pernikahan",
     arMotif: "العودة إلى الماضي و دراما الزواج",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "subtitles-and-closed-captions",
+    title: "Subtitles and Closed Captions",
+    enMotif: "web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "my-heart-is-broken-kar",
+    title: "My Heart Is Broken Kar,",
+    enMotif: "web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["id"]
+  }),
+  storyTitleTopic({
+    slug: "tyron-zapanta-by-c-c",
+    title: "Tyron Zapanta By C.C.",
+    enMotif: "family drama",
+    viMotif: "gia đình",
+    hiMotif: "पारिवारिक ड्रामा",
+    idMotif: "drama keluarga",
+    arMotif: "دراما عائلية",
+    languages: ["en"]
   })
 ];
 
