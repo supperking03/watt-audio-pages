@@ -7136,6 +7136,46 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["en"]
+  }),
+  storyTitleTopic({
+    slug: "suami-diam-diam-izinkan-adiknya-pakai-rumahku-jadi-gudang-malam-itu-aku-panggil-3-truk",
+    title: "Suami Diam-Diam Izinkan Adiknya Pakai Rumahku Jadi Gudang, Malam Itu Aku Panggil 3 Truk",
+    enMotif: "suspense and mystery",
+    viMotif: "kinh dị bí ẩn",
+    hiMotif: "सस्पेंस और रहस्य",
+    idMotif: "misteri dan ketegangan",
+    arMotif: "التشويق والغموض",
+    languages: ["id"]
+  }),
+  storyTitleTopic({
+    slug: "dinikahkan-bukan-karena-cinta-tetapi-karena-harta-janji-manismu-bikin-aku",
+    title: "Dinikahkan Bukan Karena Cinta, Tetapi Karena Harta!!! Janji Manismu Bikin Aku.....!??",
+    enMotif: "suspense and mystery",
+    viMotif: "kinh dị bí ẩn",
+    hiMotif: "सस्पेंस और रहस्य",
+    idMotif: "misteri dan ketegangan",
+    arMotif: "التشويق والغموض",
+    languages: ["id"]
+  }),
+  storyTitleTopic({
+    slug: "mere-dilabar-jani-sunale-dil-ki-pukar-cousin-based-hindi",
+    title: "मेरे दिलबर जानी सुनले दिल की पुकार Cousin Based Hindi",
+    enMotif: "suspense and mystery",
+    viMotif: "kinh dị bí ẩn",
+    hiMotif: "सस्पेंस और रहस्य",
+    idMotif: "misteri dan ketegangan",
+    arMotif: "التشويق والغموض",
+    languages: ["hi"]
+  }),
+  storyTitleTopic({
+    slug: "anh-gach-ten-toi-khoi-bua-tiec-toi-gach-anh-khoi-cuoc-doi",
+    title: "Anh Gạch Tên Tôi Khỏi Bữa Tiệc, Tôi Gạch Anh Khỏi Cuộc Đời",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
   })
 ];
 
