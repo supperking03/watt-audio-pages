@@ -7176,6 +7176,16 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "hot-boy-truong-lanh-lung-la-cun-con-nghien-hon-ban-gai",
+    title: "Hot Boy Trường Lạnh Lùng Là Cún Con Nghiện Hôn Bạn Gái",
+    enMotif: "school romance and family drama",
+    viMotif: "vườn trường và gia đình",
+    hiMotif: "कॉलेज रोमांस और पारिवारिक ड्रामा",
+    idMotif: "romansa sekolah dan drama keluarga",
+    arMotif: "رومانسية المدرسة و دراما عائلية",
+    languages: ["vi"]
   })
 ];
 
