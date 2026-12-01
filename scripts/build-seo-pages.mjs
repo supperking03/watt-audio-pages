@@ -7186,6 +7186,16 @@ const topics = [
     idMotif: "romansa sekolah dan drama keluarga",
     arMotif: "رومانسية المدرسة و دراما عائلية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "karorapati-laraki-bhikhari-banakar-nikali-sachcha-pyar-dhundhane-kya-milega-use-sachcha-hama",
+    title: "करोड़पति लड़की भिखारी बनकर निकली सच्चा प्यार ढूंढने! क्या मिलेगा उसे सच्चा हमसफर? Story",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["hi"]
   })
 ];
 
