@@ -7216,6 +7216,26 @@ const topics = [
     idMotif: "drama kerajaan",
     arMotif: "دراما القصور",
     languages: ["hi"]
+  }),
+  storyTitleTopic({
+    slug: "tere-ishk-ka-jadu-hindi-romantic-noval",
+    title: "तेरे इश्क का जादू Hindi Romantic Noval",
+    enMotif: "suspense and mystery and fantasy adventure",
+    viMotif: "kinh dị bí ẩn và tiên hiệp fantasy",
+    hiMotif: "सस्पेंस और रहस्य और फ़ैंटेसी एडवेंचर",
+    idMotif: "misteri dan ketegangan dan petualangan fantasi",
+    arMotif: "التشويق والغموض و مغامرات خيالية",
+    languages: ["hi"]
+  }),
+  storyTitleTopic({
+    slug: "hoa-khoi-khoc-nhe-vi-nam-than-muon-but-cua-toi",
+    title: "Hoa Khôi Khóc Nhè Vì Nam Thần Mượn Bút Của Tôi",
+    enMotif: "emotional angst",
+    viMotif: "ngược tâm",
+    hiMotif: "दर्द भरी कहानी",
+    idMotif: "kisah pilu",
+    arMotif: "الحكايات الموجعة",
+    languages: ["vi"]
   })
 ];
 
