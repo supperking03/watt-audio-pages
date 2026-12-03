@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:00:06.070Z",
+  "generatedAt": "2026-12-01T13:04:03.718Z",
   "date": "2026-12-01",
   "mode": "network",
   "languages": [
@@ -9,89 +9,19 @@
     "id",
     "ar"
   ],
-  "sourceCount": 1126,
+  "sourceCount": 986,
   "scoring": "v4-multi-market-opportunity-demand-minus-audio-competition",
   "candidates": [
     {
-      "title": "Betrayed And Eaten By Zombies, She Wakes Up 7 Days Early With Infinite Storage!",
-      "slug": "betrayed-and-eaten-by-zombies-she-wakes-up-7-days-early-with-infinite-storage",
-      "language": "en",
-      "score": 72,
-      "demandScore": 70,
+      "title": "Ngày Đau Thương Nhất, Cô Gặp Người Đàn Ông Sẽ Yêu Cô Cả Một Đời",
+      "slug": "ngay-dau-thuong-nhat-co-gap-nguoi-dan-ong-se-yeu-co-ca-mot-doi",
+      "language": "vi",
+      "score": 64,
+      "demandScore": 62,
       "audioSignalScore": 8,
       "audioCompetitionScore": 1,
       "audioCompetitionLevel": "low",
-      "opportunityScore": 72,
-      "enMotif": "web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "en",
-          "query": "webnovel audiobook",
-          "text": "Betrayed and Eaten by Zombies, She Wakes Up 7 Days Early with Infinite Storage! #Audiobook #WebNovel"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Betrayed And Eaten By Zombies, She Wakes Up 7 Days Early With Infinite Storage!\" audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Betrayed And Eaten By Zombies, She Wakes Up 7 Days Early With Infinite Storage!\" \"read aloud\"",
-          "text": "Betrayed and Eaten by Zombies, She Wakes Up 7 Days Early with Infinite Storage! #Audiobook #WebNovel"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Hoa Khôi Ảo Tưởng Nam Thần Các Lớp Cãi Nhau Vì Mình",
-      "slug": "hoa-khoi-ao-tuong-nam-than-cac-lop-cai-nhau-vi-minh",
-      "language": "vi",
-      "score": 62,
-      "demandScore": 66,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 62,
-      "enMotif": "Vietnamese web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "vi",
-          "query": "truyện wattpad audio full",
-          "text": "Full Audio | Hoa Khôi Ảo Tưởng Nam Thần Các Lớp Cãi Nhau Vì Mình"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Hoa Khôi Ảo Tưởng Nam Thần Các Lớp Cãi Nhau Vì Mình\" audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Hoa Khôi Ảo Tưởng Nam Thần Các Lớp Cãi Nhau Vì Mình\" \"truyện audio\"",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Hoa Khôi Khóc Nhè Vì Nam Thần Mượn Bút Của Tôi",
-      "slug": "hoa-khoi-khoc-nhe-vi-nam-than-muon-but-cua-toi",
-      "language": "vi",
-      "score": 60,
-      "demandScore": 64,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 60,
+      "opportunityScore": 64,
       "enMotif": "emotional angst",
       "viMotif": "ngược tâm",
       "hiMotif": "दर्द भरी कहानी",
@@ -101,66 +31,197 @@
         {
           "source": "youtube-search",
           "language": "vi",
-          "query": "truyện wattpad audio full",
-          "text": "Full Audio || Hoa Khôi Khóc Nhè Vì Nam Thần Mượn Bút Của Tôi | Bảo Bối Audio"
+          "query": "truyện ngôn tình audio full",
+          "text": "Ngày Đau Thương Nhất, Cô Gặp Người Đàn Ông Sẽ Yêu Cô Cả Một Đời |Truyện audio full"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Ngày Đau Thương Nhất, Cô Gặp Người Đàn Ông Sẽ Yêu Cô Cả Một Đời\" audio",
+          "text": "Ngày Đau Thương Nhất, Cô Gặp Người Đàn Ông Sẽ Yêu Cô Cả Một Đời |Truyện audio full"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "Cerita Mengejar Cinta Suami Dingin Ku",
+      "slug": "cerita-mengejar-cinta-suami-dingin-ku",
+      "language": "id",
+      "score": 64,
+      "demandScore": 64,
+      "audioSignalScore": 0,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "none",
+      "opportunityScore": 64,
+      "enMotif": "web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "google-demand-suggest",
+          "language": "id",
+          "query": "cerita wattpad cinta",
+          "text": "cerita wattpad mengejar cinta suami dingin ku"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan",
+      "slug": "rekomendasi-cerita-cinta-bertepuk-sebelah-tangan",
+      "language": "id",
+      "score": 64,
+      "demandScore": 64,
+      "audioSignalScore": 0,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "none",
+      "opportunityScore": 64,
+      "enMotif": "web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "google-demand-suggest",
+          "language": "id",
+          "query": "cerita wattpad cinta",
+          "text": "rekomendasi cerita wattpad cinta bertepuk sebelah tangan"
         },
         {
           "source": "competition-error",
-          "query": "\"Hoa Khôi Khóc Nhè Vì Nam Thần Mượn Bút Của Tôi\" audio",
+          "query": "\"Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan\" cerita audio",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"Hoa Khôi Khóc Nhè Vì Nam Thần Mượn Bút Của Tôi\" \"truyện audio\"",
+          "query": "\"Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan\" audiobook",
+          "text": "This operation was aborted"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "Baca Novel Online Gratis Bahasa Indonesia",
+      "slug": "baca-novel-online-gratis-bahasa-indonesia",
+      "language": "id",
+      "score": 64,
+      "demandScore": 64,
+      "audioSignalScore": 0,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "none",
+      "opportunityScore": 64,
+      "enMotif": "web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "google-demand-suggest",
+          "language": "id",
+          "query": "novel online gratis indonesia",
+          "text": "baca novel online gratis bahasa indonesia wattpad"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "बेचकर बन गईं गांव की सबसे अमीर बेटियां!",
+      "slug": "bechakar-ban-gain-ganv-ki-sabase-amir-betiyan",
+      "language": "hi",
+      "score": 62,
+      "demandScore": 54,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "none",
+      "opportunityScore": 62,
+      "enMotif": "Vietnamese web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "hi",
+          "query": "हिंदी कहानी ऑडियो पूरी",
+          "text": "5 बहनों ने खेत में उगाई हरी मिर्च | बेचकर बन गईं गांव की सबसे अमीर बेटियां! "
+        },
+        {
+          "source": "competition-error",
+          "query": "\"बेचकर बन गईं गांव की सबसे अमीर बेटियां!\" कहानी",
+          "text": "This operation was aborted"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"बेचकर बन गईं गांव की सबसे अमीर बेटियां!\" audio story",
           "text": "fetch failed"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "Cả Lớp Đều Trọng Sinh Để Vả Mặt Nhỏ Hoa Khôi",
-      "slug": "ca-lop-deu-trong-sinh-de-va-mat-nho-hoa-khoi",
+      "title": "Trà Xanh Đòi Ngồi Giữa Tôi Và Học Bá",
+      "slug": "tra-xanh-doi-ngoi-giua-toi-va-hoc-ba",
       "language": "vi",
       "score": 60,
-      "demandScore": 64,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
+      "demandScore": 67,
+      "audioSignalScore": 11,
+      "audioCompetitionScore": 4,
+      "audioCompetitionLevel": "medium",
       "opportunityScore": 60,
-      "enMotif": "rebirth and green tea rival",
-      "viMotif": "trọng sinh và trà xanh",
-      "hiMotif": "पुनर्जन्म और छल भरी प्रतिद्वंद्वी",
-      "idMotif": "terlahir kembali dan rival bermuka dua",
-      "arMotif": "العودة إلى الماضي و المنافسة الماكرة",
+      "enMotif": "green tea rival and school romance",
+      "viMotif": "trà xanh và vườn trường",
+      "hiMotif": "छल भरी प्रतिद्वंद्वी और कॉलेज रोमांस",
+      "idMotif": "rival bermuka dua dan romansa sekolah",
+      "arMotif": "المنافسة الماكرة و رومانسية المدرسة",
       "evidence": [
         {
           "source": "youtube-search",
           "language": "vi",
-          "query": "truyện wattpad audio full",
-          "text": "[TRUYỆN AUDIO] || Cả Lớp Đều Trọng Sinh Để Vả Mặt Nhỏ Hoa Khôi || Trà Xanh Studio"
+          "query": "truyện ngôn tình audio full",
+          "text": "Full audio |Trà Xanh Đòi Ngồi Giữa Tôi Và Học Bá  | Tiểu Long Nữ Audio #audio"
         },
         {
-          "source": "competition-error",
-          "query": "\"Cả Lớp Đều Trọng Sinh Để Vả Mặt Nhỏ Hoa Khôi\" audio",
-          "text": "fetch failed"
+          "source": "youtube-search",
+          "language": "vi",
+          "query": "truyện trà xanh audio",
+          "text": "Full audio |Trà Xanh Đòi Ngồi Giữa Tôi Và Học Bá  | Tiểu Long Nữ Audio #audio"
         },
         {
-          "source": "competition-error",
-          "query": "\"Cả Lớp Đều Trọng Sinh Để Vả Mặt Nhỏ Hoa Khôi\" \"truyện audio\"",
-          "text": "fetch failed"
+          "source": "youtube-audio-competition",
+          "query": "\"Trà Xanh Đòi Ngồi Giữa Tôi Và Học Bá\" audio",
+          "text": "Full audio |Trà Xanh Đòi Ngồi Giữa Tôi Và Học Bá  | Tiểu Long Nữ Audio #audio"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Trà Xanh Đòi Ngồi Giữa Tôi Và Học Bá\" audio",
+          "text": "Trà Xanh Đòi Ngồi Giữa Tôi Và Học Bá | Bảo Bối Trọng Sinh #audio"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Trà Xanh Đòi Ngồi Giữa Tôi Và Học Bá\" audio",
+          "text": "Full audio -Trà Xanh Đòi Ngồi Giữa Tôi Và Học Bá - Tiểu Long Nữ Audio #audio"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Trà Xanh Đòi Ngồi Giữa Tôi Và Học Bá\" audio",
+          "text": "Bạn học trà xanh đòi ngồi giữa tôi và học bá | Bối Bối Truyện | Audio Full"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "[BL] I Transmigrated As The Healer Of The Future Martial God",
-      "slug": "bl-i-transmigrated-as-the-healer-of-the-future-martial-god",
+      "title": "I Hate Going To Parties",
+      "slug": "i-hate-going-to-parties",
       "language": "en",
       "score": 58,
-      "demandScore": 62,
+      "demandScore": 50,
       "audioSignalScore": 8,
       "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
+      "audioCompetitionLevel": "none",
       "opportunityScore": 58,
       "enMotif": "suspense and mystery",
       "viMotif": "kinh dị bí ẩn",
@@ -171,63 +232,43 @@
         {
           "source": "youtube-search",
           "language": "en",
-          "query": "webnovel audiobook",
-          "text": "[BL] I transmigrated as the Healer of the Future Martial God | Audiobook P1"
+          "query": "wattpad read aloud romance",
+          "text": "I hate going to parties"
         },
         {
           "source": "competition-error",
-          "query": "\"[BL] I Transmigrated As The Healer Of The Future Martial God\" audiobook",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"[BL] I Transmigrated As The Healer Of The Future Martial God\" \"read aloud\"",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"[BL] I Transmigrated As The Healer Of The Future Martial God\" audio",
-          "text": "fetch failed"
+          "query": "\"I Hate Going To Parties\" audio",
+          "text": "This operation was aborted"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "तेरे इश्क में दुनिया भुला बैठे Hindi Emotional Romantic Novel",
-      "slug": "tere-ishk-men-duniya-bhula-baithe-hindi-emotional-romantic-novel",
+      "title": "हल्कू और जबरा, खेत की ओर",
+      "slug": "halku-aur-jabara-khet-ki-or",
       "language": "hi",
       "score": 58,
-      "demandScore": 62,
+      "demandScore": 50,
       "audioSignalScore": 8,
       "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
+      "audioCompetitionLevel": "none",
       "opportunityScore": 58,
-      "enMotif": "suspense and mystery",
-      "viMotif": "kinh dị bí ẩn",
-      "hiMotif": "सस्पेंस और रहस्य",
-      "idMotif": "misteri dan ketegangan",
-      "arMotif": "التشويق والغموض",
+      "enMotif": "Vietnamese web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
       "evidence": [
         {
           "source": "youtube-search",
           "language": "hi",
-          "query": "wattpad hindi story audio",
-          "text": "तेरे इश्क में दुनिया भुला बैठे Hindi emotional romantic novel | audio story Hindi | bedtime story"
+          "query": "हिंदी कहानी ऑडियो पूरी",
+          "text": "हल्कू और जबरा, खेत की ओर"
         },
         {
           "source": "competition-error",
-          "query": "\"तेरे इश्क में दुनिया भुला बैठे Hindi Emotional Romantic Novel\" ऑडियो",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"तेरे इश्क में दुनिया भुला बैठे Hindi Emotional Romantic Novel\" कहानी",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"तेरे इश्क में दुनिया भुला बैठे Hindi Emotional Romantic Novel\" audio story",
-          "text": "fetch failed"
+          "query": "\"हल्कू और जबरा, खेत की ओर\" कहानी",
+          "text": "This operation was aborted"
         }
       ],
       "status": "draft"
@@ -255,26 +296,21 @@
           "text": "[Truyện Audio] TÔI TỪ BÉ ĐÃ LÀ ĐỨA KHÔNG DỄ CHỌC I MÈO LƯỜI AUDIO"
         },
         {
-          "source": "competition-error",
-          "query": "\"Tôi Từ Bé Đã là Đứa Không Dễ Chọc I Mèo Lười\" \"truyện audio\"",
-          "text": "fetch failed"
-        },
-        {
           "source": "youtube-audio-competition",
-          "query": "\"Tôi Từ Bé Đã là Đứa Không Dễ Chọc I Mèo Lười\" audio",
+          "query": "\"Tôi Từ Bé Đã là Đứa Không Dễ Chọc I Mèo Lười\" \"truyện audio\"",
           "text": "[Truyện Audio] TÔI TỪ BÉ ĐÃ LÀ ĐỨA KHÔNG DỄ CHỌC I MÈO LƯỜI AUDIO"
         },
         {
           "source": "youtube-audio-competition",
-          "query": "\"Tôi Từ Bé Đã là Đứa Không Dễ Chọc I Mèo Lười\" audio",
+          "query": "\"Tôi Từ Bé Đã là Đứa Không Dễ Chọc I Mèo Lười\" \"truyện audio\"",
           "text": "[Truyện Audio] TÔI TỪ NHỎ ĐÃ LÀ ĐỨA TRẺ KHÔNG BÌNH THƯỜNG I MÈO LƯỜI AUDIO"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "Trùng Sinh Tôi Nghe Được Tiếng Lòng của Người Đã Hại Mình",
-      "slug": "trung-sinh-toi-nghe-duoc-tieng-long-cua-nguoi-da-hai-minh",
+      "title": "Hoa Khôi Ảo Tưởng Nam Thần Các Lớp Cãi Nhau Vì Mình",
+      "slug": "hoa-khoi-ao-tuong-nam-than-cac-lop-cai-nhau-vi-minh",
       "language": "vi",
       "score": 56,
       "demandScore": 66,
@@ -292,81 +328,66 @@
           "source": "youtube-search",
           "language": "vi",
           "query": "truyện wattpad audio full",
-          "text": "[FULL] TRÙNG SINH TÔI NGHE ĐƯỢC TIẾNG LÒNG CỦA NGƯỜI ĐÃ HẠI MÌNH - NUTY AUDIO "
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Trùng Sinh Tôi Nghe Được Tiếng Lòng của Người Đã Hại Mình\" \"truyện audio\"",
-          "text": "fetch failed"
+          "text": "Full Audio | Hoa Khôi Ảo Tưởng Nam Thần Các Lớp Cãi Nhau Vì Mình"
         },
         {
           "source": "youtube-audio-competition",
-          "query": "\"Trùng Sinh Tôi Nghe Được Tiếng Lòng của Người Đã Hại Mình\" audio",
-          "text": "[FULL] TRÙNG SINH TÔI NGHE ĐƯỢC TIẾNG LÒNG CỦA NGƯỜI ĐÃ HẠI MÌNH - NUTY AUDIO "
+          "query": "\"Hoa Khôi Ảo Tưởng Nam Thần Các Lớp Cãi Nhau Vì Mình\" \"truyện audio\"",
+          "text": "Full Audio | Hoa Khôi Ảo Tưởng Nam Thần Các Lớp Cãi Nhau Vì Mình"
         },
         {
           "source": "youtube-audio-competition",
-          "query": "\"Trùng Sinh Tôi Nghe Được Tiếng Lòng của Người Đã Hại Mình\" audio",
-          "text": "[TRUYỆN AUDIO] TRÙNG SINH TÔI NGHE ĐƯỢC TIẾNG LÒNG CỦA NGƯỜI ĐÃ HẠI MÌNH (FULL) || BEAR AUDIO"
+          "query": "\"Hoa Khôi Ảo Tưởng Nam Thần Các Lớp Cãi Nhau Vì Mình\" \"truyện audio\"",
+          "text": "Full Audio |Hoa Khôi Ảo Tưởng Ba Nam Thần Cùng Chuyển Lớp Vì Muốn Theo Mình"
         },
         {
           "source": "youtube-audio-competition",
-          "query": "\"Trùng Sinh Tôi Nghe Được Tiếng Lòng của Người Đã Hại Mình\" audio",
-          "text": "Trùng sinh tôi nghe được tiếng lòng của người đã hại mình [Truyện audio]"
+          "query": "\"Hoa Khôi Ảo Tưởng Nam Thần Các Lớp Cãi Nhau Vì Mình\" \"truyện audio\"",
+          "text": "Full Audio | Hoa Khôi Ảo Tưởng Nam Thần Ngủ Trong Lớp Vì Đêm Qua Mải Nhớ Mình"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "Defend Me, Attorney By Josh Gonzales (Part 1)",
-      "slug": "defend-me-attorney-by-josh-gonzales-part-1",
+      "title": "Royal Road Fan-fiction (Virtual Reality, Adventure, Fantasy, Magic)",
+      "slug": "royal-road-fan-fiction-virtual-reality-adventure-fantasy-magic",
       "language": "en",
-      "score": 54,
-      "demandScore": 58,
+      "score": 56,
+      "demandScore": 48,
       "audioSignalScore": 8,
       "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 54,
-      "enMotif": "web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "audioCompetitionLevel": "none",
+      "opportunityScore": 56,
+      "enMotif": "suspense and mystery and fantasy adventure",
+      "viMotif": "kinh dị bí ẩn và tiên hiệp fantasy",
+      "hiMotif": "सस्पेंस और रहस्य और फ़ैंटेसी एडवेंचर",
+      "idMotif": "misteri dan ketegangan dan petualangan fantasi",
+      "arMotif": "التشويق والغموض و مغامرات خيالية",
       "evidence": [
         {
           "source": "youtube-search",
           "language": "en",
-          "query": "wattpad story audio",
-          "text": "Law Series 1: Defend Me, Attorney by Josh Gonzales (Part 1)"
+          "query": "royal road audiobook",
+          "text": "Necromancer by Halosty  | Royal Road Fan-fiction (Virtual Reality, Adventure, Fantasy, Magic)"
         },
         {
           "source": "competition-error",
-          "query": "\"Defend Me, Attorney By Josh Gonzales (Part 1)\" audiobook",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Defend Me, Attorney By Josh Gonzales (Part 1)\" \"read aloud\"",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Defend Me, Attorney By Josh Gonzales (Part 1)\" audio",
-          "text": "fetch failed"
+          "query": "\"Royal Road Fan-fiction (Virtual Reality, Adventure, Fantasy, Magic)\" audiobook",
+          "text": "This operation was aborted"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "इस बार जासूस का पाला पड़ा है बेहद खतरनाक अपराधी से",
-      "slug": "is-bar-jasus-ka-pala-para-hai-behad-khataranak-aparadhi-se",
+      "title": "अक्लमंद अंधा बूढ़ा और तीन चोर",
+      "slug": "aklamand-andha-burha-aur-tin-chor",
       "language": "hi",
-      "score": 54,
-      "demandScore": 58,
+      "score": 56,
+      "demandScore": 48,
       "audioSignalScore": 8,
       "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 54,
+      "audioCompetitionLevel": "none",
+      "opportunityScore": 56,
       "enMotif": "Vietnamese web fiction and romance drama",
       "viMotif": "truyện mạng Việt và romance drama",
       "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
@@ -377,395 +398,20 @@
           "source": "youtube-search",
           "language": "hi",
           "query": "हिंदी कहानी ऑडियो पूरी",
-          "text": "इस बार जासूस का पाला पड़ा है बेहद खतरनाक अपराधी से । Detective story / Hindi literature novel"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"इस बार जासूस का पाला पड़ा है बेहद खतरनाक अपराधी से\" ऑडियो",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"इस बार जासूस का पाला पड़ा है बेहद खतरनाक अपराधी से\" कहानी",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"इस बार जासूस का पाला पड़ा है बेहद खतरनाक अपराधी से\" audio story",
-          "text": "fetch failed"
+          "text": "🔴 अक्लमंद अंधा बूढ़ा और तीन चोर । Hindi Moral Story  | नई कहानियाँ I | Moral kahani। bedtime story"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "هي موظفة وهو لا يقيم علاقات مع موظفاته،ولكن كان يريدها #",
-      "slug": "hy-mwzfh-whw-la-yqym-alaqat-ma-mwzfath-wlkn-kan-yrydha",
-      "language": "ar",
-      "score": 54,
-      "demandScore": 58,
+      "title": "Đại Tiểu Thư Trở Về là Luật Sư Mỏ Hỗn Nhất Bắc Kinh",
+      "slug": "dai-tieu-thu-tro-ve-la-luat-su-mo-hon-nhat-bac-kinh",
+      "language": "vi",
+      "score": 52,
+      "demandScore": 62,
       "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 54,
-      "enMotif": "Vietnamese web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "ar",
-          "query": "قصة حب صوتية كاملة",
-          "text": "هي موظفة وهو لا يقيم علاقات مع موظفاته،ولكن كان يريدها #كاملة #رواية رومانسية #هناءالنمر"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"هي موظفة وهو لا يقيم علاقات مع موظفاته،ولكن كان يريدها #\" صوتية",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"هي موظفة وهو لا يقيم علاقات مع موظفاته،ولكن كان يريدها #\" رواية صوتية",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"هي موظفة وهو لا يقيم علاقات مع موظفاته،ولكن كان يريدها #\" audio",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "عْصبووني اتزووج ولدعمي البارد ومافتح سحاب فستاني وهمـ س بفكه لك",
-      "slug": "asbwwny-atzwwj-wldamy-albard-wmafth-shab-fstany-whm-s-bfkh-lk",
-      "language": "ar",
-      "score": 54,
-      "demandScore": 58,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 54,
-      "enMotif": "Vietnamese web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "ar",
-          "query": "قصة حب صوتية كاملة",
-          "text": "عْصبووني اتزووج ولدعمي البارد ومافتح سحاب فستاني وهمـ س بفكه لك😳💖"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"عْصبووني اتزووج ولدعمي البارد ومافتح سحاب فستاني وهمـ س بفكه لك\" صوتية",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"عْصبووني اتزووج ولدعمي البارد ومافتح سحاب فستاني وهمـ س بفكه لك\" رواية صوتية",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"عْصبووني اتزووج ولدعمي البارد ومافتح سحاب فستاني وهمـ س بفكه لك\" audio",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Chin And Troy (Taming The Waves By Inksteady)",
-      "slug": "chin-and-troy-taming-the-waves-by-inksteady",
-      "language": "en",
-      "score": 52,
-      "demandScore": 56,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 52,
-      "enMotif": "web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "en",
-          "query": "wattpad story audio",
-          "text": "Chin and Troy (Taming the Waves by inksteady) | Voice Acting"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Chin And Troy (Taming The Waves By Inksteady)\" audiobook",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Chin And Troy (Taming The Waves By Inksteady)\" \"read aloud\"",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Chin And Troy (Taming The Waves By Inksteady)\" audio",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "करोड़पति लड़की ने मोची को दिए ₹1 करोड़ और कहा",
-      "slug": "karorapati-laraki-ne-mochi-ko-die-1-karor-aur-kaha",
-      "language": "hi",
-      "score": 52,
-      "demandScore": 56,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 52,
-      "enMotif": "marriage drama",
-      "viMotif": "cưới gả",
-      "hiMotif": "शादी का ड्रामा",
-      "idMotif": "drama pernikahan",
-      "arMotif": "دراما الزواج",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "hi",
-          "query": "हिंदी कहानी ऑडियो पूरी",
-          "text": "करोड़पति लड़की ने मोची को दिए ₹1 करोड़ और कहा—मुझसे शादी कर लो 😱"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"करोड़पति लड़की ने मोची को दिए ₹1 करोड़ और कहा\" ऑडियो",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"करोड़पति लड़की ने मोची को दिए ₹1 करोड़ और कहा\" कहानी",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"करोड़पति लड़की ने मोची को दिए ₹1 करोड़ और कहा\" audio story",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Byah By जैनेन्द्र कुमार की भावुक कहानी रिश्तों, प्रेम और विवाह की अनकही सच्चाई",
-      "slug": "byah-by-jainendr-kumar-ki-bhavuk-kahani-rishton-prem-aur-vivah-ki-anakahi-sachchai",
-      "language": "hi",
-      "score": 52,
-      "demandScore": 56,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 52,
-      "enMotif": "marriage drama",
-      "viMotif": "cưới gả",
-      "hiMotif": "शादी का ड्रामा",
-      "idMotif": "drama pernikahan",
-      "arMotif": "دراما الزواج",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "hi",
-          "query": "हिंदी कहानी ऑडियो पूरी",
-          "text": "ब्याह | Byah by जैनेन्द्र कुमार की भावुक कहानी✨रिश्तों, प्रेम और विवाह की अनकही सच्चाई🔥Hindi Story"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Byah By जैनेन्द्र कुमार की भावुक कहानी रिश्तों, प्रेम और विवाह की अनकही सच्चाई\" ऑडियो",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Byah By जैनेन्द्र कुमार की भावुक कहानी रिश्तों, प्रेम और विवाह की अनकही सच्चाई\" कहानी",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Byah By जैनेन्द्र कुमार की भावुक कहानी रिश्तों, प्रेम और विवाह की अनकही सच्चाई\" audio story",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Cerita Mengejar Cinta Suami Dingin Ku",
-      "slug": "cerita-mengejar-cinta-suami-dingin-ku",
-      "language": "id",
-      "score": 52,
-      "demandScore": 64,
-      "audioSignalScore": 0,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 52,
-      "enMotif": "web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
-      "evidence": [
-        {
-          "source": "google-demand-suggest",
-          "language": "id",
-          "query": "cerita wattpad cinta",
-          "text": "cerita wattpad mengejar cinta suami dingin ku"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Cerita Mengejar Cinta Suami Dingin Ku\" audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Cerita Mengejar Cinta Suami Dingin Ku\" cerita audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Cerita Mengejar Cinta Suami Dingin Ku\" audiobook",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan",
-      "slug": "rekomendasi-cerita-cinta-bertepuk-sebelah-tangan",
-      "language": "id",
-      "score": 52,
-      "demandScore": 64,
-      "audioSignalScore": 0,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 52,
-      "enMotif": "web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
-      "evidence": [
-        {
-          "source": "google-demand-suggest",
-          "language": "id",
-          "query": "cerita wattpad cinta",
-          "text": "rekomendasi cerita wattpad cinta bertepuk sebelah tangan"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan\" audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan\" cerita audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan\" audiobook",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Baca Novel Online Gratis Bahasa Indonesia",
-      "slug": "baca-novel-online-gratis-bahasa-indonesia",
-      "language": "id",
-      "score": 52,
-      "demandScore": 64,
-      "audioSignalScore": 0,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 52,
-      "enMotif": "web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
-      "evidence": [
-        {
-          "source": "google-demand-suggest",
-          "language": "id",
-          "query": "novel online gratis indonesia",
-          "text": "baca novel online gratis bahasa indonesia wattpad"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Baca Novel Online Gratis Bahasa Indonesia\" audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Baca Novel Online Gratis Bahasa Indonesia\" cerita audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Baca Novel Online Gratis Bahasa Indonesia\" audiobook",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Menikah Secara Tak Sengaja",
-      "slug": "menikah-secara-tak-sengaja",
-      "language": "id",
-      "score": 52,
-      "demandScore": 56,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 52,
-      "enMotif": "marriage drama",
-      "viMotif": "cưới gả",
-      "hiMotif": "शादी का ड्रामा",
-      "idMotif": "drama pernikahan",
-      "arMotif": "دراما الزواج",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "id",
-          "query": "cerita wattpad audio lengkap",
-          "text": "Menikah Secara Tak Sengaja karya Victorine E. Lieske - Buku Audio Lengkap yang dinarasikan oleh Jennifer Drake"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Menikah Secara Tak Sengaja\" audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Menikah Secara Tak Sengaja\" cerita audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Menikah Secara Tak Sengaja\" audiobook",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "الخطيئة الأولي كاملة .. طعم الإغراء المثير",
-      "slug": "alkhtyyh-alawly-kamlh-tam-alighra-almthyr",
-      "language": "ar",
-      "score": 52,
-      "demandScore": 53,
-      "audioSignalScore": 11,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
+      "audioCompetitionScore": 3,
+      "audioCompetitionLevel": "medium",
       "opportunityScore": 52,
       "enMotif": "Vietnamese web fiction and romance drama",
       "viMotif": "truyện mạng Việt và romance drama",
@@ -775,43 +421,37 @@
       "evidence": [
         {
           "source": "youtube-search",
-          "language": "ar",
-          "query": "رواية رومانسية صوتية كاملة",
-          "text": "الخطيئة الأولي كاملة .. طعم الإغراء المثير / تلاعبتي بمساري/رواية رومانسية مترجمة.. بصوت هناء النمر"
+          "language": "vi",
+          "query": "truyện audio full mới nhất",
+          "text": "[Truyện Audio Full] | ĐẠI TIỂU THƯ TRỞ VỀ LÀ LUẬT SƯ MỎ HỖN NHẤT BẮC KINH | Vả Mặt Audio"
         },
         {
-          "source": "youtube-search",
-          "language": "ar",
-          "query": "قصة حب صوتية كاملة",
-          "text": "الخطيئة الأولي كاملة .. طعم الإغراء المثير / تلاعبتي بمساري/رواية رومانسية مترجمة.. بصوت هناء النمر"
+          "source": "youtube-audio-competition",
+          "query": "\"Đại Tiểu Thư Trở Về là Luật Sư Mỏ Hỗn Nhất Bắc Kinh\" \"truyện audio\"",
+          "text": "[Truyện Audio Full] | ĐẠI TIỂU THƯ TRỞ VỀ LÀ LUẬT SƯ MỎ HỖN NHẤT BẮC KINH | Vả Mặt Audio"
         },
         {
-          "source": "competition-error",
-          "query": "\"الخطيئة الأولي كاملة .. طعم الإغراء المثير\" صوتية",
-          "text": "fetch failed"
+          "source": "youtube-audio-competition",
+          "query": "\"Đại Tiểu Thư Trở Về là Luật Sư Mỏ Hỗn Nhất Bắc Kinh\" \"truyện audio\"",
+          "text": "[Truyện Audio Full] ĐẠI TIỂU THƯ TRỞ VỀ LÀ LUẬT SƯ MỎ HỖN NHẤT BẮC KINH Vả Mặt Audio"
         },
         {
-          "source": "competition-error",
-          "query": "\"الخطيئة الأولي كاملة .. طعم الإغراء المثير\" رواية صوتية",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"الخطيئة الأولي كاملة .. طعم الإغراء المثير\" audio",
-          "text": "fetch failed"
+          "source": "youtube-audio-competition",
+          "query": "\"Đại Tiểu Thư Trở Về là Luật Sư Mỏ Hỗn Nhất Bắc Kinh\" \"truyện audio\"",
+          "text": "[Truyện Audio Full] | ĐẠI TIỂU THƯ TRỞ VỀ LÀ CẢNH SÁT NỔI TIẾNG MỎ HỖN NHẤT BẮC KINH | Vả Mặt Audio"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "الدكتور تعبني اوي لما كشف عليا وبقيت اروحلو كل يوم",
-      "slug": "aldktwr-tabny-awy-lma-kshf-alya-wbqyt-arwhlw-kl-ywm",
+      "title": "أحب العيب وأحلم بالعيب",
+      "slug": "ahb-alayb-wahlm-balayb",
       "language": "ar",
       "score": 52,
-      "demandScore": 56,
+      "demandScore": 44,
       "audioSignalScore": 8,
       "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
+      "audioCompetitionLevel": "none",
       "opportunityScore": 52,
       "enMotif": "Vietnamese web fiction and romance drama",
       "viMotif": "truyện mạng Việt và romance drama",
@@ -823,75 +463,25 @@
           "source": "youtube-search",
           "language": "ar",
           "query": "قصة حب صوتية كاملة",
-          "text": "الدكتور تعبني اوي لما كشف عليا وبقيت اروحلو كل يوم"
+          "text": "أحب العيب وأحلم بالعيب"
         },
         {
           "source": "competition-error",
-          "query": "\"الدكتور تعبني اوي لما كشف عليا وبقيت اروحلو كل يوم\" صوتية",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"الدكتور تعبني اوي لما كشف عليا وبقيت اروحلو كل يوم\" رواية صوتية",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"الدكتور تعبني اوي لما كشف عليا وبقيت اروحلو كل يوم\" audio",
-          "text": "fetch failed"
+          "query": "\"أحب العيب وأحلم بالعيب\" رواية صوتية",
+          "text": "This operation was aborted"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "Surviving the Primitive World With Infinite Talent",
-      "slug": "surviving-the-primitive-world-with-infinite-talent",
-      "language": "en",
-      "score": 50,
-      "demandScore": 54,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 50,
-      "enMotif": "fantasy adventure",
-      "viMotif": "tiên hiệp fantasy",
-      "hiMotif": "फ़ैंटेसी एडवेंचर",
-      "idMotif": "petualangan fantasi",
-      "arMotif": "مغامرات خيالية",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "en",
-          "query": "webnovel audiobook",
-          "text": "Surviving The Primitive World With Infinite Talent | LitRPG Full Audiobook"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Surviving the Primitive World With Infinite Talent\" audiobook",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Surviving the Primitive World With Infinite Talent\" \"read aloud\"",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Surviving the Primitive World With Infinite Talent\" audio",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "करोड़पति का बेटा गरीब किसान बनकर पहुंचा अपने ट्रैक्टर शोरूम मैनेजर नेकी बेइज्जती फिर हुआ बड़ा खुलासा",
-      "slug": "karorapati-ka-beta-garib-kisan-banakar-pahuncha-apane-traiktar-shorum-mainejar-neki-beijjati",
+      "title": "अकबर बीरबल और गधे की पहचान",
+      "slug": "akabar-birabal-aur-gadhe-ki-pahachan",
       "language": "hi",
       "score": 50,
-      "demandScore": 54,
+      "demandScore": 48,
       "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
+      "audioCompetitionScore": 1,
+      "audioCompetitionLevel": "low",
       "opportunityScore": 50,
       "enMotif": "Vietnamese web fiction and romance drama",
       "viMotif": "truyện mạng Việt và romance drama",
@@ -903,22 +493,77 @@
           "source": "youtube-search",
           "language": "hi",
           "query": "हिंदी कहानी ऑडियो पूरी",
-          "text": "करोड़पति का बेटा गरीब किसान बनकर पहुंचा अपने ट्रैक्टर शोरूम मैनेजर नेकी बेइज्जती फिर हुआ बड़ा खुलासा"
+          "text": "अकबर बीरबल और गधे की पहचान 😃| बीरबल की मजेदार कहानी 😅 Akbar Birbal Stories "
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"अकबर बीरबल और गधे की पहचान\" ऑडियो",
+          "text": "अकबर बीरबल और गधे की पहचान 😃| बीरबल की मजेदार कहानी 😅 Akbar Birbal Stories"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "شيرلوك هولمز (الرواية الكاملة بدون انقطاع)",
+      "slug": "shyrlwk-hwlmz-alrwayh-alkamlh-bdwn-anqtaa",
+      "language": "ar",
+      "score": 50,
+      "demandScore": 48,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 1,
+      "audioCompetitionLevel": "low",
+      "opportunityScore": 50,
+      "enMotif": "Vietnamese web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "ar",
+          "query": "روايات عربية صوتية",
+          "text": "رواية وادي الأهوال | شيرلوك هولمز (الرواية الكاملة بدون انقطاع) | بصوت إسلام عادل"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"شيرلوك هولمز (الرواية الكاملة بدون انقطاع)\" audio",
+          "text": "رواية وادي الأهوال | شيرلوك هولمز (الرواية الكاملة بدون انقطاع) | بصوت إسلام عادل"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "دوستويفسكي (من أفضل ما قرأت له)",
+      "slug": "dwstwyfsky-mn-afdl-ma-qrat-lh",
+      "language": "ar",
+      "score": 46,
+      "demandScore": 44,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 1,
+      "audioCompetitionLevel": "low",
+      "opportunityScore": 46,
+      "enMotif": "Vietnamese web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "ar",
+          "query": "روايات عربية صوتية",
+          "text": "رواية مسموعة | الوديعة (أو العَذبة) - دوستويفسكي (من أفضل ما قرأت له)"
         },
         {
           "source": "competition-error",
-          "query": "\"करोड़पति का बेटा गरीब किसान बनकर पहुंचा अपने ट्रैक्टर शोरूम मैनेजर नेकी बेइज्जती फिर हुआ बड़ा खुलासा\" ऑडियो",
-          "text": "fetch failed"
+          "query": "\"دوستويفسكي (من أفضل ما قرأت له)\" رواية صوتية",
+          "text": "This operation was aborted"
         },
         {
-          "source": "competition-error",
-          "query": "\"करोड़पति का बेटा गरीब किसान बनकर पहुंचा अपने ट्रैक्टर शोरूम मैनेजर नेकी बेइज्जती फिर हुआ बड़ा खुलासा\" कहानी",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"करोड़पति का बेटा गरीब किसान बनकर पहुंचा अपने ट्रैक्टर शोरूम मैनेजर नेकी बेइज्जती फिर हुआ बड़ा खुलासा\" audio story",
-          "text": "fetch failed"
+          "source": "youtube-audio-competition",
+          "query": "\"دوستويفسكي (من أفضل ما قرأت له)\" صوتية",
+          "text": "رواية مسموعة | الوديعة (أو العَذبة) - دوستويفسكي (من أفضل ما قرأت له)"
         }
       ],
       "status": "draft"
@@ -927,12 +572,12 @@
       "title": "Cerita My Nerd Girl Indonesia",
       "slug": "cerita-my-nerd-girl-indonesia",
       "language": "id",
-      "score": 50,
+      "score": 44,
       "demandScore": 62,
       "audioSignalScore": 0,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 50,
+      "audioCompetitionScore": 2,
+      "audioCompetitionLevel": "medium",
+      "opportunityScore": 44,
       "enMotif": "web fiction and romance drama",
       "viMotif": "truyện mạng Việt và romance drama",
       "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
@@ -948,57 +593,302 @@
         {
           "source": "competition-error",
           "query": "\"Cerita My Nerd Girl Indonesia\" audio",
-          "text": "fetch failed"
+          "text": "This operation was aborted"
         },
         {
-          "source": "competition-error",
-          "query": "\"Cerita My Nerd Girl Indonesia\" cerita audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
+          "source": "youtube-audio-competition",
           "query": "\"Cerita My Nerd Girl Indonesia\" audiobook",
-          "text": "fetch failed"
+          "text": "My Nerd Girl Episode 1.2.3.Full Movie Series- Naura Fara Video Film Video Cerita Sinopsis-"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Cerita My Nerd Girl Indonesia\" audiobook",
+          "text": "Alur cerita ~ My Nerd Girl | Kisah Cerita Fara#alurceritafilm#alurcerita#"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "هربت اختي ليلة عرسها و اتزوجت الملياردير القاسي بدالها (رواية سعودية)",
-      "slug": "hrbt-akhty-lylh-arsha-w-atzwjt-almlyardyr-alqasy-bdalha-rwayh-sawdyh",
-      "language": "ar",
-      "score": 50,
-      "demandScore": 54,
+      "title": "Cerita Cinta Bertepuk Sebelah Tangan",
+      "slug": "cerita-cinta-bertepuk-sebelah-tangan",
+      "language": "id",
+      "score": 44,
+      "demandScore": 62,
+      "audioSignalScore": 0,
+      "audioCompetitionScore": 4,
+      "audioCompetitionLevel": "medium",
+      "opportunityScore": 44,
+      "enMotif": "web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "google-demand-suggest",
+          "language": "id",
+          "query": "cerita wattpad cinta",
+          "text": "cerita wattpad cinta bertepuk sebelah tangan"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Cerita Cinta Bertepuk Sebelah Tangan\" cerita audio",
+          "text": "Cerita Cinta Bertepuk Sebelah Tangan, Dulu Dianggap Kakak Kini Penyesalan | Ringkasan Manhwa"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Cerita Cinta Bertepuk Sebelah Tangan\" audiobook",
+          "text": "CERPEN💋Cerita Pendek [ Cinta Tak Bertepuk Sebelah Tangan ]"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Cerita Cinta Bertepuk Sebelah Tangan\" cerita audio",
+          "text": "Pupus Ketika cinta bertepuk sebelah tangan   YouTube"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Cerita Cinta Bertepuk Sebelah Tangan\" cerita audio",
+          "text": "ASMR ceritain pengalaman cinta bertepuk sebelah tangan aku 😂💔 soft whispering"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "I Could Not Stop Wanting Her",
+      "slug": "i-could-not-stop-wanting-her",
+      "language": "en",
+      "score": 42,
+      "demandScore": 52,
       "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 50,
-      "enMotif": "rich-family romance",
-      "viMotif": "hào môn",
-      "hiMotif": "अमीर परिवार की रोमांस",
-      "idMotif": "romansa keluarga kaya",
-      "arMotif": "رومانسية العائلات الثرية",
+      "audioCompetitionScore": 2,
+      "audioCompetitionLevel": "medium",
+      "opportunityScore": 42,
+      "enMotif": "suspense and mystery",
+      "viMotif": "kinh dị bí ẩn",
+      "hiMotif": "सस्पेंस और रहस्य",
+      "idMotif": "misteri dan ketegangan",
+      "arMotif": "التشويق والغموض",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "en",
+          "query": "wattpad read aloud romance",
+          "text": "I Could Not Stop Wanting Her | Lesbian Romance Audiobook (WLW Love Story)"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"I Could Not Stop Wanting Her\" audio",
+          "text": "I Could Not Stop Wanting Her | Lesbian Romance Audiobook (WLW Love Story)"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"I Could Not Stop Wanting Her\" audio",
+          "text": "30. I Could Not Stop Wanting Her | Lesbian Romance Audiobook (WLW Love Story)"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "Ruthless Marriage By Bella King",
+      "slug": "ruthless-marriage-by-bella-king",
+      "language": "en",
+      "score": 40,
+      "demandScore": 50,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 4,
+      "audioCompetitionLevel": "medium",
+      "opportunityScore": 40,
+      "enMotif": "marriage drama and suspense and mystery",
+      "viMotif": "cưới gả và kinh dị bí ẩn",
+      "hiMotif": "शादी का ड्रामा और सस्पेंस और रहस्य",
+      "idMotif": "drama pernikahan dan misteri dan ketegangan",
+      "arMotif": "دراما الزواج و التشويق والغموض",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "en",
+          "query": "wattpad read aloud romance",
+          "text": "Ruthless Marriage by Bella King - Full Mafia Romance Audiobook"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Ruthless Marriage By Bella King\" audio",
+          "text": "Ruthless Marriage by Bella King - Full Mafia Romance Audiobook"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Ruthless Marriage By Bella King\" audio",
+          "text": "Ruthless Marriage by Bella King - Fantasy Romance Audiobook Full"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Ruthless Marriage By Bella King\" audio",
+          "text": "Ruthless Marriage – Bella King | Mafia Romance | Audiobook"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Ruthless Marriage By Bella King\" audio",
+          "text": "Arranged Mafia Marriage by Bella King - Full Romance Audiobook"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "I Don't Wanna Live Forever",
+      "slug": "i-don-t-wanna-live-forever",
+      "language": "en",
+      "score": 40,
+      "demandScore": 50,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 3,
+      "audioCompetitionLevel": "medium",
+      "opportunityScore": 40,
+      "enMotif": "web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "en",
+          "query": "wattpad fanfiction audio",
+          "text": "i don't wanna live forever"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"I Don't Wanna Live Forever\" audio",
+          "text": "ZAYN \\u0026 Taylor Swift - I Don't Wanna Live Forever (Audio)"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"I Don't Wanna Live Forever\" audio",
+          "text": "I Don't Wanna Live Forever (Audio)"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"I Don't Wanna Live Forever\" audio",
+          "text": "ZAYN  ft.Taylor Swift - I Don’t Wanna Live Forever [ Audio ]"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "Phir Ek Baar (फिर एक बार)",
+      "slug": "phir-ek-baar-phir-ek-bar",
+      "language": "hi",
+      "score": 38,
+      "demandScore": 48,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 2,
+      "audioCompetitionLevel": "medium",
+      "opportunityScore": 38,
+      "enMotif": "Vietnamese web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "hi",
+          "query": "हिंदी कहानी ऑडियो पूरी",
+          "text": "Phir Ek Baar (फिर एक बार) |  Kahaani Express with Neelesh Misra | Audio Story"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Phir Ek Baar (फिर एक बार)\" audio story",
+          "text": "Phir Ek Baar (फिर एक बार) |  Kahaani Express with Neelesh Misra | Audio Story"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Phir Ek Baar (फिर एक बार)\" कहानी",
+          "text": "✨Phir Ek Baar (फिर एक बार) - Official Lofi Audio | Hindi Lofi Song | Emotional \\u0026 Motivational Song 🌙"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "الخطيئة الأولي كاملة .. طعم الإغراء المثير",
+      "slug": "alkhtyyh-alawly-kamlh-tam-alighra-almthyr",
+      "language": "ar",
+      "score": 30,
+      "demandScore": 40,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 4,
+      "audioCompetitionLevel": "medium",
+      "opportunityScore": 30,
+      "enMotif": "Vietnamese web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
       "evidence": [
         {
           "source": "youtube-search",
           "language": "ar",
-          "query": "قصص واتباد صوتية",
-          "text": "هربت اختي ليلة عرسها و اتزوجت الملياردير القاسي بدالها🔥🤰 (رواية سعودية)"
+          "query": "قصة حب صوتية كاملة",
+          "text": "الخطيئة الأولي كاملة .. طعم الإغراء المثير / تلاعبتي بمساري/رواية رومانسية مترجمة.. بصوت هناء النمر"
         },
         {
           "source": "competition-error",
-          "query": "\"هربت اختي ليلة عرسها و اتزوجت الملياردير القاسي بدالها (رواية سعودية)\" صوتية",
-          "text": "fetch failed"
+          "query": "\"الخطيئة الأولي كاملة .. طعم الإغراء المثير\" صوتية",
+          "text": "This operation was aborted"
         },
         {
-          "source": "competition-error",
-          "query": "\"هربت اختي ليلة عرسها و اتزوجت الملياردير القاسي بدالها (رواية سعودية)\" رواية صوتية",
-          "text": "fetch failed"
+          "source": "youtube-audio-competition",
+          "query": "\"الخطيئة الأولي كاملة .. طعم الإغراء المثير\" audio",
+          "text": "الخطيئة الأولي كاملة .. طعم الإغراء المثير / تلاعبتي بمساري/رواية رومانسية مترجمة.. بصوت هناء النمر"
         },
         {
-          "source": "competition-error",
-          "query": "\"هربت اختي ليلة عرسها و اتزوجت الملياردير القاسي بدالها (رواية سعودية)\" audio",
-          "text": "fetch failed"
+          "source": "youtube-audio-competition",
+          "query": "\"الخطيئة الأولي كاملة .. طعم الإغراء المثير\" رواية صوتية",
+          "text": "٢😔الخطيئة الأولي .. طعم الإغراء المثير /رواية تلاعبتي بمساري/رواية رومانسية مترجمة بصوت هناء النمر"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"الخطيئة الأولي كاملة .. طعم الإغراء المثير\" رواية صوتية",
+          "text": "آخر الخطيئة الأولي .. طعم الإغراء المثير /رواية تلاعبتي بمساري/رواية رومانسية مترجمة بصوت هناء النمر"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"الخطيئة الأولي كاملة .. طعم الإغراء المثير\" رواية صوتية",
+          "text": "٥،٤😔الخطيئة الأولي .. طعم الإغراء المثير /رواية تلاعبتي بمساري/رواية رومانسية مترجمة بصوت هناء النمر"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "رواية زوجة لليلة واحدة فقط",
+      "slug": "rwayh-zwjh-llylh-wahdh-fqt",
+      "language": "ar",
+      "score": 26,
+      "demandScore": 36,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 2,
+      "audioCompetitionLevel": "medium",
+      "opportunityScore": 26,
+      "enMotif": "Vietnamese web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "ar",
+          "query": "قصة حب صوتية كاملة",
+          "text": "كتب صوتية مسموعة - رواية زوجة لليلة واحدة فقط - روايات عبير #روايات #رومانسي #حب"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"رواية زوجة لليلة واحدة فقط\" audio",
+          "text": "كتب صوتية مسموعة - رواية زوجة لليلة واحدة فقط - روايات عبير #روايات #رومانسي #حب"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"رواية زوجة لليلة واحدة فقط\" صوتية",
+          "text": "[Arabic] - زوجة لليلة واحدة فقط Audiobook by روايات عبير"
         }
       ],
       "status": "draft"

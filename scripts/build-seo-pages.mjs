@@ -7206,6 +7206,16 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["en"]
+  }),
+  storyTitleTopic({
+    slug: "raja-vikramadity-ka-dil-aaya-ek-man-parhane-vali-kumhar-ki-beti-par",
+    title: "राजा विक्रमादित्य का दिल आया, एक मन पढ़ने वाली कुम्हार की बेटी पर",
+    enMotif: "palace drama",
+    viMotif: "cổ trang",
+    hiMotif: "राजमहल ड्रामा",
+    idMotif: "drama kerajaan",
+    arMotif: "دراما القصور",
+    languages: ["hi"]
   })
 ];
 
