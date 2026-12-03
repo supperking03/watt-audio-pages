@@ -7236,6 +7236,26 @@ const topics = [
     idMotif: "kisah pilu",
     arMotif: "الحكايات الموجعة",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "dai-tieu-thu-hao-mon-day-tinh-tao-nhat-gia-toc",
+    title: "Đại Tiểu Thư Hào Môn Đây Tỉnh Táo Nhất Gia Tộc",
+    enMotif: "rich-family romance",
+    viMotif: "hào môn",
+    hiMotif: "अमीर परिवार की रोमांस",
+    idMotif: "romansa keluarga kaya",
+    arMotif: "رومانسية العائلات الثرية",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "hoa-khoi-doi-bo-mon-the-chat-vi-so-da-den",
+    title: "Hoa Khôi Đòi Bỏ Môn Thể Chất Vì Sợ Da Đen",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
   })
 ];
 
