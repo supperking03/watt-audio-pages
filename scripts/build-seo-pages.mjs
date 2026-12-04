@@ -7256,6 +7256,26 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "diusir-ayah-kandung-5-tahun-kemudian-kembali-bersama-anak-kembar-bos-jatuh-cinta",
+    title: "Diusir Ayah Kandung, 5 Tahun Kemudian Kembali Bersama Anak Kembar & Bos Jatuh Cinta",
+    enMotif: "family drama and suspense and mystery",
+    viMotif: "gia đình và kinh dị bí ẩn",
+    hiMotif: "पारिवारिक ड्रामा और सस्पेंस और रहस्य",
+    idMotif: "drama keluarga dan misteri dan ketegangan",
+    arMotif: "دراما عائلية و التشويق والغموض",
+    languages: ["id"]
+  }),
+  storyTitleTopic({
+    slug: "toi-roi-di-sau-lan-cuoi-anh-bao-ve-co-ay",
+    title: "Tôi Rời Đi Sau Lần Cuối Anh Bảo Vệ Cô Ấy",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
   })
 ];
 
