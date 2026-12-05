@@ -7316,6 +7316,26 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "ba-hoang-tau-he-xuyen-vai-ac-nu-quay-nat-show-hen-ho-i-meo-luoi",
+    title: "Bà Hoàng Tấu Hề Xuyên Vai Ác Nữ Quẩy Nát Show Hẹn Hò I Mèo Lười",
+    enMotif: "palace drama",
+    viMotif: "cổ trang",
+    hiMotif: "राजमहल ड्रामा",
+    idMotif: "drama kerajaan",
+    arMotif: "دراما القصور",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "tra-xanh-gia-vo-quen-mang-com-de-duoc-nam-than-moi-an",
+    title: "# Trà Xanh Giả Vờ Quên Mang Cơm Để Được Nam Thần Mời Ăn",
+    enMotif: "green tea rival and suspense and mystery",
+    viMotif: "trà xanh và kinh dị bí ẩn",
+    hiMotif: "छल भरी प्रतिद्वंद्वी और सस्पेंस और रहस्य",
+    idMotif: "rival bermuka dua dan misteri dan ketegangan",
+    arMotif: "المنافسة الماكرة و التشويق والغموض",
+    languages: ["vi"]
   })
 ];
 
