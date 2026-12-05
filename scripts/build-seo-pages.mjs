@@ -7336,6 +7336,16 @@ const topics = [
     idMotif: "rival bermuka dua dan misteri dan ketegangan",
     arMotif: "المنافسة الماكرة و التشويق والغموض",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "lo-nhin-trom-dai-ca-truong-toi-bi-anh-cuop-luon-nu-hon-dau",
+    title: "Lỡ Nhìn Trộm Đại Ca Trường, Tôi Bị Anh Cướp Luôn Nụ Hôn Đầu",
+    enMotif: "school romance",
+    viMotif: "vườn trường",
+    hiMotif: "कॉलेज रोमांस",
+    idMotif: "romansa sekolah",
+    arMotif: "رومانسية المدرسة",
+    languages: ["vi"]
   })
 ];
 
