@@ -7446,6 +7446,26 @@ const topics = [
     idMotif: "rival bermuka dua",
     arMotif: "المنافسة الماكرة",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "ca-nha-chong-giam-tinh-ke-toi-toi-cho-ho-tuot-doc-khong-phanh",
+    title: "Cả Nhà Chồng Giám Tính Kế Tôi, Tôi Cho Họ Tuột Dốc Không Phanh",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "hon-trom-ke-thu-roi-bo-tron-3-nam-sau-han-chan-duong",
+    title: "Hôn Trộm Kẻ Thù Rồi Bỏ Trốn, 3 Năm Sau Hắn Chặn Đường",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
   })
 ];
 
