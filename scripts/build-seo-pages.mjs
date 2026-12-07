@@ -7436,6 +7436,16 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "tra-xanh-tuong-minh-cao-tay-khong-ngo-toi-moi-la-to-nghe-gia-yeu-duoi",
+    title: "Trà Xanh Tưởng Mình Cao Tay Không Ngờ Tôi Mới Là Tổ Nghề Giả Yếu Đuối",
+    enMotif: "green tea rival",
+    viMotif: "trà xanh",
+    hiMotif: "छल भरी प्रतिद्वंद्वी",
+    idMotif: "rival bermuka dua",
+    arMotif: "المنافسة الماكرة",
+    languages: ["vi"]
   })
 ];
 
