@@ -7466,6 +7466,16 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "hmaty-lmt-hdwmy-wtrdtny-wana-haml-wbad-snyn-rjat-mkswrh-ttlb-alsmah-wda-ally-amlth",
+    title: "حماتي لمت هدومي وطردتني وأنا حامل.. وبعد سنين رجعت مكسورة تطلب السماح ودا اللي عملته!",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["ar"]
   })
 ];
 
