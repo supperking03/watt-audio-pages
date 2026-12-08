@@ -7476,6 +7476,16 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["ar"]
+  }),
+  storyTitleTopic({
+    slug: "hoa-khoi-dien-ao-ren-ho-lung-ngam-tho-giua-san-truong",
+    title: "Hoa Khôi Diện Áo Ren Hở Lưng Ngâm Thơ Giữa Sân Trường",
+    enMotif: "school romance",
+    viMotif: "vườn trường",
+    hiMotif: "कॉलेज रोमांस",
+    idMotif: "romansa sekolah",
+    arMotif: "رومانسية المدرسة",
+    languages: ["vi"]
   })
 ];
 
