@@ -287,6 +287,8 @@ function storyTitleTopic({ slug, title, enMotif, viMotif, hiMotif, idMotif, arMo
     topic[lang] = storyTitlePageBuilders[lang](title, motifByLanguage[lang] || enMotif);
   }
   topic.storyTitle = title;
+  // Native-language genre hints, used for the story cover cards on the homepage.
+  topic.motifs = { en: enMotif, vi: viMotif, hi: hiMotif, id: idMotif, ar: arMotif };
   if (!languages.includes("en")) delete topic.en;
   if (!languages.includes("vi")) delete topic.vi;
   return topic;
@@ -7486,6 +7488,26 @@ const topics = [
     idMotif: "romansa sekolah",
     arMotif: "رومانسية المدرسة",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "the-burden-of-responsibility",
+    title: "The Burden of Responsibility",
+    enMotif: "web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["en"]
+  }),
+  storyTitleTopic({
+    slug: "a-tense-first-session",
+    title: "A Tense First Session",
+    enMotif: "web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["en"]
   })
 ];
 
@@ -8501,24 +8523,1270 @@ const homeCopy = {
   }
 };
 
+// Extra homepage copy for the app-style landing page (hero, story rail, phone mockups, footer).
+// Phone strings mirror the in-app wording so the CSS mockups read like real screens.
+const homeUi = {
+  en: {
+    aboutNav: "About",
+    heroBadge: "Story audio app · iOS & Android",
+    heroTitleA: "Turn every story",
+    heroTitleB: "into audio",
+    heroText: "Paste a story link you can access, generate chapter audio with a natural AI voice, and keep listening with the screen off — on the bus, before sleep, anywhere.",
+    storeTopIos: "Download on the",
+    storeTopAndroid: "Get it on",
+    heroNote: "Free to download",
+    storiesEyebrow: "Trending titles",
+    storiesHeading: "Stories readers want to listen to",
+    storiesText: "Listening guides for the story titles readers search for most. Pick one and keep it going as chapter audio.",
+    seeMore: "See all",
+    guideTag: "Listening guide",
+    prev: "Previous",
+    next: "Next",
+    dykEyebrow: "Did you know?",
+    dykHeading: "A natural AI voice reads every chapter for you",
+    dykText: "Watt Audio is built for long serialized stories. Each chapter becomes its own audio track, so you always know where you left off and can start the next chapter in one tap.",
+    playerFeatures: [
+      ["Background playback", "Keep listening with the screen off or while you use other apps."],
+      ["Playback speed", "Slow down for emotional scenes, speed up through recaps."],
+      ["Sleep timer", "Fall asleep to a chapter without losing your place."],
+      ["Offline replay", "Replay generated chapters later without reloading the story page."]
+    ],
+    howEyebrow: "How it works",
+    howHeading: "From story link to audio in three steps",
+    stepLabel: "Step",
+    whyHeading: "Why readers choose Watt Audio",
+    extraWhy: ["Personal listening, your stories", "Watt Audio works with stories you can access, for your own listening. It doesn't host or republish stories."],
+    cardSub: "Story audio app",
+    cardBadge: "Free to download",
+    cardPlatforms: "iOS & Android",
+    cardText: "Download the app and try your first chapter today.",
+    allGuides: "All guides",
+    faqMore: "Still have questions?",
+    contactSupport: "Contact support",
+    ctaHeading: "Your next chapter is ready to listen",
+    ctaText: "Download Watt Audio and turn the stories you follow into audio you can take anywhere.",
+    footerAbout: "Watt Audio turns stories you can access into personal chapter audio. Independent app, not owned by or affiliated with Wattpad.",
+    footerQuick: "Quick links",
+    footerApp: "Get the app",
+    footerLang: "Languages",
+    phone: {
+      appSub: "Turn stories into audio",
+      addStory: "Add new story",
+      library: "Library",
+      storiesUnit: "stories",
+      chaptersUnit: "chapters",
+      findMore: "Find more stories on:",
+      addSource: "Add source",
+      nowPlaying: "Now playing",
+      chapterWord: "Chapter",
+      sleepChip: "Sleep 30 min",
+      offlineChip: "Offline",
+      bgChip: "Background",
+      converting: "Converting to audio…",
+      pastePlaceholder: "Paste a story link",
+      fetchBtn: "Get chapters",
+      created: "Ready",
+      sources: ["Wattpad"]
+    }
+  },
+  vi: {
+    aboutNav: "Giới thiệu",
+    heroBadge: "App nghe truyện audio · iOS & Android",
+    heroTitleA: "Biến mọi truyện chữ",
+    heroTitleB: "thành audio",
+    heroText: "Dán link truyện bạn truy cập được, tạo audio theo chương bằng giọng đọc AI tự nhiên và nghe tiếp khi tắt màn hình — lúc đi làm, trước khi ngủ, ở bất cứ đâu.",
+    storeTopIos: "Tải về trên",
+    storeTopAndroid: "Tải về trên",
+    heroNote: "Tải miễn phí",
+    storiesEyebrow: "Truyện được tìm nhiều",
+    storiesHeading: "Truyện người đọc đang tìm nghe",
+    storiesText: "Hướng dẫn nghe audio cho những tựa truyện được tìm nhiều nhất. Chọn một truyện và nghe tiếp theo từng chương.",
+    seeMore: "Xem thêm",
+    guideTag: "Hướng dẫn nghe",
+    prev: "Trước",
+    next: "Tiếp",
+    dykEyebrow: "Bạn có biết?",
+    dykHeading: "Giọng đọc AI tự nhiên đọc từng chương cho bạn",
+    dykText: "Watt Audio được làm cho truyện dài nhiều chương. Mỗi chương là một bản audio riêng, nên bạn luôn biết mình đang nghe tới đâu và chuyển sang chương tiếp theo chỉ với một chạm.",
+    playerFeatures: [
+      ["Phát nền", "Nghe tiếp khi tắt màn hình hoặc khi đang dùng app khác."],
+      ["Chỉnh tốc độ", "Nghe chậm ở đoạn cảm xúc, tua nhanh ở đoạn tóm tắt."],
+      ["Hẹn giờ ngủ", "Nghe truyện ru ngủ mà không lạc mất chương đang nghe."],
+      ["Nghe lại offline", "Nghe lại chương đã tạo mà không cần mở lại trang truyện."]
+    ],
+    howEyebrow: "Cách hoạt động",
+    howHeading: "Từ link truyện đến audio chỉ với 3 bước",
+    stepLabel: "Bước",
+    whyHeading: "Vì sao người đọc chọn Watt Audio",
+    extraWhy: ["Nghe cá nhân, truyện của bạn", "Watt Audio dùng cho truyện bạn truy cập được để nghe cá nhân, không lưu trữ hay đăng lại nội dung truyện."],
+    cardSub: "App nghe truyện audio",
+    cardBadge: "Tải miễn phí",
+    cardPlatforms: "iOS & Android",
+    cardText: "Tải app và thử tạo audio cho chương đầu tiên ngay hôm nay.",
+    allGuides: "Tất cả hướng dẫn",
+    faqMore: "Vẫn còn thắc mắc?",
+    contactSupport: "Liên hệ hỗ trợ",
+    ctaHeading: "Chương tiếp theo đã sẵn sàng để nghe",
+    ctaText: "Tải Watt Audio và biến những truyện bạn đang theo dõi thành audio mang theo mọi lúc.",
+    footerAbout: "Watt Audio chuyển truyện bạn truy cập được thành audio theo chương để nghe cá nhân. App độc lập, không thuộc sở hữu hay liên kết với Wattpad.",
+    footerQuick: "Liên kết nhanh",
+    footerApp: "Tải ứng dụng",
+    footerLang: "Ngôn ngữ",
+    phone: {
+      appSub: "Chuyển truyện chữ thành audio",
+      addStory: "Thêm truyện mới",
+      library: "Thư viện",
+      storiesUnit: "truyện",
+      chaptersUnit: "chương",
+      findMore: "Tìm thêm truyện ở:",
+      addSource: "Thêm nguồn",
+      nowPlaying: "Đang phát",
+      chapterWord: "Chương",
+      sleepChip: "Hẹn giờ 30 phút",
+      offlineChip: "Offline",
+      bgChip: "Phát nền",
+      converting: "Đang tạo audio…",
+      pastePlaceholder: "Dán link truyện",
+      fetchBtn: "Lấy danh sách chương",
+      created: "Đã tạo",
+      sources: ["Wattpad", "TruyenFull"]
+    }
+  },
+  hi: {
+    aboutNav: "परिचय",
+    heroBadge: "कहानी ऑडियो ऐप · iOS और Android",
+    heroTitleA: "हर कहानी को बदलें",
+    heroTitleB: "ऑडियो में",
+    heroText: "अपनी पहुँच वाली कहानी का लिंक पेस्ट करें, नैचुरल AI आवाज़ में चैप्टर ऑडियो बनाएँ और स्क्रीन बंद होने पर भी सुनते रहें — सफ़र में, सोने से पहले, कहीं भी।",
+    storeTopIos: "डाउनलोड करें",
+    storeTopAndroid: "यहाँ पाएँ",
+    heroNote: "मुफ़्त डाउनलोड",
+    storiesEyebrow: "ट्रेंडिंग कहानियाँ",
+    storiesHeading: "पाठक जिन कहानियों को सुनना चाहते हैं",
+    storiesText: "सबसे ज़्यादा खोजी जाने वाली कहानियों के लिए सुनने की गाइड। एक कहानी चुनें और उसे चैप्टर ऑडियो में आगे बढ़ाएँ।",
+    seeMore: "सभी देखें",
+    guideTag: "सुनने की गाइड",
+    prev: "पिछला",
+    next: "अगला",
+    dykEyebrow: "क्या आप जानते हैं?",
+    dykHeading: "नैचुरल AI आवाज़ हर चैप्टर पढ़कर सुनाती है",
+    dykText: "Watt Audio लंबी सीरीज़ वाली कहानियों के लिए बना है। हर चैप्टर एक अलग ऑडियो ट्रैक बनता है, ताकि आपको पता रहे कि आप कहाँ रुके थे और अगला चैप्टर एक टैप में शुरू हो।",
+    playerFeatures: [
+      ["बैकग्राउंड प्लेबैक", "स्क्रीन बंद होने पर या दूसरे ऐप इस्तेमाल करते समय भी सुनते रहें।"],
+      ["प्लेबैक स्पीड", "भावुक दृश्यों में धीमा करें, रीकैप में तेज़ करें।"],
+      ["स्लीप टाइमर", "कहानी सुनते-सुनते सो जाएँ, अपनी जगह खोए बिना।"],
+      ["ऑफ़लाइन रीप्ले", "बने हुए चैप्टर बाद में बिना पेज दोबारा खोले सुनें।"]
+    ],
+    howEyebrow: "यह कैसे काम करता है",
+    howHeading: "कहानी के लिंक से ऑडियो तक, तीन स्टेप में",
+    stepLabel: "स्टेप",
+    whyHeading: "पाठक Watt Audio क्यों चुनते हैं",
+    extraWhy: ["निजी सुनना, आपकी कहानियाँ", "Watt Audio आपकी पहुँच वाली कहानियों को निजी तौर पर सुनने के लिए है। यह कहानियाँ होस्ट या दोबारा प्रकाशित नहीं करता।"],
+    cardSub: "कहानी ऑडियो ऐप",
+    cardBadge: "मुफ़्त डाउनलोड",
+    cardPlatforms: "iOS और Android",
+    cardText: "ऐप डाउनलोड करें और आज ही अपना पहला चैप्टर आज़माएँ।",
+    allGuides: "सभी गाइड",
+    faqMore: "अब भी कोई सवाल है?",
+    contactSupport: "सपोर्ट से संपर्क करें",
+    ctaHeading: "आपका अगला चैप्टर सुनने के लिए तैयार है",
+    ctaText: "Watt Audio डाउनलोड करें और जिन कहानियों को आप फ़ॉलो करते हैं, उन्हें ऐसे ऑडियो में बदलें जिसे कहीं भी साथ ले जा सकें।",
+    footerAbout: "Watt Audio आपकी पहुँच वाली कहानियों को निजी चैप्टर ऑडियो में बदलता है। स्वतंत्र ऐप, Wattpad के स्वामित्व या साझेदारी में नहीं।",
+    footerQuick: "क्विक लिंक",
+    footerApp: "ऐप डाउनलोड करें",
+    footerLang: "भाषाएँ",
+    phone: {
+      appSub: "कहानियों को ऑडियो में बदलें",
+      addStory: "नई कहानी जोड़ें",
+      library: "लाइब्रेरी",
+      storiesUnit: "कहानियाँ",
+      chaptersUnit: "चैप्टर",
+      findMore: "यहाँ और कहानियाँ खोजें:",
+      addSource: "सोर्स जोड़ें",
+      nowPlaying: "अभी चल रहा है",
+      chapterWord: "चैप्टर",
+      sleepChip: "टाइमर 30 मिनट",
+      offlineChip: "ऑफ़लाइन",
+      bgChip: "बैकग्राउंड",
+      converting: "ऑडियो बन रहा है…",
+      pastePlaceholder: "कहानी का लिंक पेस्ट करें",
+      fetchBtn: "चैप्टर लाएँ",
+      created: "तैयार",
+      sources: ["Wattpad"]
+    }
+  },
+  id: {
+    aboutNav: "Tentang",
+    heroBadge: "Aplikasi audio cerita · iOS & Android",
+    heroTitleA: "Ubah setiap cerita",
+    heroTitleB: "jadi audio",
+    heroText: "Tempel tautan cerita yang bisa kamu akses, buat audio per bab dengan suara AI yang natural, dan terus dengarkan meski layar mati — di perjalanan, sebelum tidur, di mana saja.",
+    storeTopIos: "Unduh di",
+    storeTopAndroid: "Dapatkan di",
+    heroNote: "Gratis diunduh",
+    storiesEyebrow: "Judul populer",
+    storiesHeading: "Cerita yang ingin didengar pembaca",
+    storiesText: "Panduan mendengarkan untuk judul cerita yang paling banyak dicari. Pilih satu dan lanjutkan sebagai audio per bab.",
+    seeMore: "Lihat semua",
+    guideTag: "Panduan dengar",
+    prev: "Sebelumnya",
+    next: "Berikutnya",
+    dykEyebrow: "Tahukah kamu?",
+    dykHeading: "Suara AI natural membacakan setiap bab untukmu",
+    dykText: "Watt Audio dibuat untuk cerita bersambung yang panjang. Setiap bab menjadi trek audio sendiri, jadi kamu selalu tahu sampai mana dan bisa lanjut ke bab berikutnya dengan sekali ketuk.",
+    playerFeatures: [
+      ["Pemutaran latar", "Tetap mendengarkan saat layar mati atau saat memakai aplikasi lain."],
+      ["Kecepatan putar", "Pelankan di adegan emosional, percepat di bagian rangkuman."],
+      ["Timer tidur", "Tertidur sambil mendengarkan tanpa kehilangan posisi bab."],
+      ["Putar ulang offline", "Putar ulang bab yang sudah dibuat tanpa memuat ulang halaman cerita."]
+    ],
+    howEyebrow: "Cara kerja",
+    howHeading: "Dari tautan cerita ke audio dalam tiga langkah",
+    stepLabel: "Langkah",
+    whyHeading: "Kenapa pembaca memilih Watt Audio",
+    extraWhy: ["Dengar pribadi, ceritamu sendiri", "Watt Audio dipakai untuk cerita yang bisa kamu akses demi didengarkan pribadi. Aplikasi ini tidak menyimpan atau menerbitkan ulang cerita."],
+    cardSub: "Aplikasi audio cerita",
+    cardBadge: "Gratis diunduh",
+    cardPlatforms: "iOS & Android",
+    cardText: "Unduh aplikasinya dan coba bab pertamamu hari ini.",
+    allGuides: "Semua panduan",
+    faqMore: "Masih ada pertanyaan?",
+    contactSupport: "Hubungi dukungan",
+    ctaHeading: "Bab berikutnya siap didengarkan",
+    ctaText: "Unduh Watt Audio dan ubah cerita yang kamu ikuti menjadi audio yang bisa dibawa ke mana saja.",
+    footerAbout: "Watt Audio mengubah cerita yang bisa kamu akses menjadi audio per bab untuk didengarkan pribadi. Aplikasi independen, tidak dimiliki atau berafiliasi dengan Wattpad.",
+    footerQuick: "Tautan cepat",
+    footerApp: "Unduh aplikasi",
+    footerLang: "Bahasa",
+    phone: {
+      appSub: "Ubah cerita jadi audio",
+      addStory: "Tambah cerita baru",
+      library: "Pustaka",
+      storiesUnit: "cerita",
+      chaptersUnit: "bab",
+      findMore: "Cari cerita lain di:",
+      addSource: "Tambah sumber",
+      nowPlaying: "Sedang diputar",
+      chapterWord: "Bab",
+      sleepChip: "Timer 30 mnt",
+      offlineChip: "Offline",
+      bgChip: "Latar",
+      converting: "Membuat audio…",
+      pastePlaceholder: "Tempel tautan cerita",
+      fetchBtn: "Ambil daftar bab",
+      created: "Siap",
+      sources: ["Wattpad"]
+    }
+  },
+  ar: {
+    aboutNav: "عن التطبيق",
+    heroBadge: "تطبيق روايات صوتية · iOS و Android",
+    heroTitleA: "حوّل كل رواية",
+    heroTitleB: "إلى صوت",
+    heroText: "ألصق رابط رواية يمكنك الوصول إليها، وأنشئ فصولاً صوتية بصوت ذكاء اصطناعي طبيعي، وواصل الاستماع والشاشة مطفأة — في الطريق، قبل النوم، في أي مكان.",
+    storeTopIos: "حمّله من",
+    storeTopAndroid: "احصل عليه من",
+    heroNote: "تحميل مجاني",
+    storiesEyebrow: "عناوين رائجة",
+    storiesHeading: "روايات يبحث القرّاء عن الاستماع إليها",
+    storiesText: "أدلة استماع لأكثر عناوين الروايات بحثاً. اختر رواية وتابعها فصلاً صوتياً بعد آخر.",
+    seeMore: "عرض الكل",
+    guideTag: "دليل الاستماع",
+    prev: "السابق",
+    next: "التالي",
+    dykEyebrow: "هل تعلم؟",
+    dykHeading: "صوت ذكاء اصطناعي طبيعي يقرأ لك كل فصل",
+    dykText: "صُمّم Watt Audio للروايات المتسلسلة الطويلة. يصبح كل فصل مقطعاً صوتياً مستقلاً، فتعرف دائماً أين توقفت وتنتقل إلى الفصل التالي بلمسة واحدة.",
+    playerFeatures: [
+      ["التشغيل في الخلفية", "واصل الاستماع والشاشة مطفأة أو أثناء استخدام تطبيقات أخرى."],
+      ["سرعة التشغيل", "أبطئ في المشاهد العاطفية وأسرع في فصول التلخيص."],
+      ["مؤقت النوم", "نَم على صوت الفصل دون أن تفقد موضعك."],
+      ["الاستماع دون إنترنت", "أعد تشغيل الفصول التي أنشأتها دون إعادة تحميل صفحة الرواية."]
+    ],
+    howEyebrow: "كيف يعمل",
+    howHeading: "من رابط الرواية إلى الصوت في ثلاث خطوات",
+    stepLabel: "الخطوة",
+    whyHeading: "لماذا يختار القرّاء Watt Audio",
+    extraWhy: ["استماع شخصي لرواياتك", "يُستخدم Watt Audio للروايات التي يمكنك الوصول إليها للاستماع الشخصي، ولا يستضيف الروايات أو يعيد نشرها."],
+    cardSub: "تطبيق روايات صوتية",
+    cardBadge: "تحميل مجاني",
+    cardPlatforms: "iOS و Android",
+    cardText: "حمّل التطبيق وجرّب فصلك الأول اليوم.",
+    allGuides: "كل الأدلة",
+    faqMore: "لديك سؤال آخر؟",
+    contactSupport: "تواصل مع الدعم",
+    ctaHeading: "فصلك التالي جاهز للاستماع",
+    ctaText: "حمّل Watt Audio وحوّل الروايات التي تتابعها إلى صوت يرافقك أينما ذهبت.",
+    footerAbout: "يحوّل Watt Audio الروايات التي يمكنك الوصول إليها إلى فصول صوتية للاستماع الشخصي. تطبيق مستقل، غير مملوك لـ Wattpad ولا تابع له.",
+    footerQuick: "روابط سريعة",
+    footerApp: "حمّل التطبيق",
+    footerLang: "اللغات",
+    phone: {
+      appSub: "حوّل الروايات إلى صوت",
+      addStory: "أضف رواية جديدة",
+      library: "المكتبة",
+      storiesUnit: "روايات",
+      chaptersUnit: "فصلاً",
+      findMore: "ابحث عن روايات في:",
+      addSource: "أضف مصدراً",
+      nowPlaying: "قيد التشغيل",
+      chapterWord: "الفصل",
+      sleepChip: "مؤقت 30 د",
+      offlineChip: "دون إنترنت",
+      bgChip: "الخلفية",
+      converting: "جارٍ إنشاء الصوت…",
+      pastePlaceholder: "ألصق رابط الرواية",
+      fetchBtn: "جلب الفصول",
+      created: "جاهز",
+      sources: ["Wattpad"]
+    }
+  }
+};
+
+// Copy for the "stories and files" demo section.
+const homeMediaCopy = {
+  "en": {
+    "heroText": "Paste a story link or open a Word, PDF, or EPUB file, generate audio with a natural AI voice, and keep listening with the screen off — on the bus, before sleep, anywhere.",
+    "mediaEyebrow": "Listen to anything you read",
+    "mediaHeading": "Web stories or your own files, all become audio",
+    "mediaText": "Paste a story link or open a Word, PDF, or EPUB file. Watt Audio reads it aloud with a natural AI voice.",
+    "mediaCards": [
+      [
+        "Turn web stories into audio",
+        "Pick the chapters you want and Watt Audio generates audio for each one, saved in your library."
+      ],
+      [
+        "Listen to Word, PDF & EPUB files",
+        "Open your documents, ebooks, or drafts and listen like an audiobook, no copy-pasting."
+      ]
+    ],
+    "fileFaq": [
+      "Can Watt Audio read Word, PDF, and EPUB files?",
+      "Yes. You can open your own Word, PDF, or EPUB files in Watt Audio and listen to them with an AI voice."
+    ],
+    "phone": {
+      "convertTitle": "Convert to audio",
+      "chaptersAll": "All chapters",
+      "convertBtn": "Start converting",
+      "importTitle": "Import file",
+      "pickFile": "Choose file",
+      "fileNames": [
+        "short-story.docx",
+        "novel.pdf",
+        "my-book.epub"
+      ]
+    }
+  },
+  "vi": {
+    "heroText": "Dán link truyện hoặc mở file Word, PDF, EPUB, tạo audio bằng giọng đọc AI tự nhiên và nghe tiếp khi tắt màn hình — lúc đi làm, trước khi ngủ, ở bất cứ đâu.",
+    "mediaEyebrow": "Nghe mọi thứ bạn muốn đọc",
+    "mediaHeading": "Truyện chữ hay file của bạn, đều thành audio",
+    "mediaText": "Dán link truyện hoặc mở file Word, PDF, EPUB. Watt Audio đọc thành audio bằng giọng AI tự nhiên.",
+    "mediaCards": [
+      [
+        "Chuyển truyện chữ thành audio",
+        "Chọn chương muốn nghe, Watt Audio tạo audio cho từng chương và lưu sẵn trong thư viện."
+      ],
+      [
+        "Đọc từ file Word, PDF, EPUB",
+        "Mở tài liệu, ebook hay bản thảo của bạn và nghe như sách nói, không cần copy từng đoạn."
+      ]
+    ],
+    "fileFaq": [
+      "Watt Audio có đọc được file Word, PDF, EPUB không?",
+      "Có. Bạn có thể mở file Word, PDF hoặc EPUB của mình trong Watt Audio và nghe nội dung bằng giọng đọc AI."
+    ],
+    "phone": {
+      "convertTitle": "Chuyển thành audio",
+      "chaptersAll": "Tất cả chương",
+      "convertBtn": "Bắt đầu chuyển",
+      "importTitle": "Nhập file",
+      "pickFile": "Chọn file",
+      "fileNames": [
+        "truyen-ngan.docx",
+        "tieu-thuyet.pdf",
+        "sach-hay.epub"
+      ]
+    }
+  },
+  "hi": {
+    "heroText": "कहानी का लिंक पेस्ट करें या Word, PDF, EPUB फ़ाइल खोलें, नैचुरल AI आवाज़ में ऑडियो बनाएँ और स्क्रीन बंद होने पर भी सुनते रहें — सफ़र में, सोने से पहले, कहीं भी।",
+    "mediaEyebrow": "जो भी पढ़ें, उसे सुनें",
+    "mediaHeading": "वेब स्टोरी हो या आपकी फ़ाइल, सब बने ऑडियो",
+    "mediaText": "कहानी का लिंक पेस्ट करें या Word, PDF, EPUB फ़ाइल खोलें। Watt Audio उसे नैचुरल AI आवाज़ में पढ़कर सुनाता है।",
+    "mediaCards": [
+      [
+        "वेब स्टोरी को ऑडियो में बदलें",
+        "जो चैप्टर सुनने हैं उन्हें चुनें, Watt Audio हर चैप्टर का ऑडियो बनाकर लाइब्रेरी में सेव करता है।"
+      ],
+      [
+        "Word, PDF और EPUB फ़ाइलें सुनें",
+        "अपने डॉक्यूमेंट, ई-बुक या ड्राफ़्ट खोलें और ऑडियोबुक की तरह सुनें, बिना कॉपी-पेस्ट किए।"
+      ]
+    ],
+    "fileFaq": [
+      "क्या Watt Audio Word, PDF और EPUB फ़ाइलें पढ़ सकता है?",
+      "हाँ। आप अपनी Word, PDF या EPUB फ़ाइल Watt Audio में खोलकर AI आवाज़ में सुन सकते हैं।"
+    ],
+    "phone": {
+      "convertTitle": "ऑडियो में बदलें",
+      "chaptersAll": "सभी चैप्टर",
+      "convertBtn": "बदलना शुरू करें",
+      "importTitle": "फ़ाइल जोड़ें",
+      "pickFile": "फ़ाइल चुनें",
+      "fileNames": [
+        "kahani.docx",
+        "upanyas.pdf",
+        "meri-kitab.epub"
+      ]
+    }
+  },
+  "id": {
+    "heroText": "Tempel tautan cerita atau buka file Word, PDF, EPUB, buat audio dengan suara AI yang natural, dan terus dengarkan meski layar mati — di perjalanan, sebelum tidur, di mana saja.",
+    "mediaEyebrow": "Dengarkan apa pun yang kamu baca",
+    "mediaHeading": "Cerita online atau file milikmu, semua jadi audio",
+    "mediaText": "Tempel tautan cerita atau buka file Word, PDF, EPUB. Watt Audio membacakannya dengan suara AI yang natural.",
+    "mediaCards": [
+      [
+        "Ubah cerita online jadi audio",
+        "Pilih bab yang ingin didengar, Watt Audio membuat audio untuk setiap bab dan menyimpannya di pustaka."
+      ],
+      [
+        "Dengarkan file Word, PDF & EPUB",
+        "Buka dokumen, ebook, atau naskahmu dan dengarkan seperti buku audio, tanpa salin-tempel."
+      ]
+    ],
+    "fileFaq": [
+      "Apakah Watt Audio bisa membaca file Word, PDF, dan EPUB?",
+      "Bisa. Kamu bisa membuka file Word, PDF, atau EPUB milikmu di Watt Audio dan mendengarkannya dengan suara AI."
+    ],
+    "phone": {
+      "convertTitle": "Ubah jadi audio",
+      "chaptersAll": "Semua bab",
+      "convertBtn": "Mulai ubah",
+      "importTitle": "Impor file",
+      "pickFile": "Pilih file",
+      "fileNames": [
+        "cerpen.docx",
+        "novel.pdf",
+        "buku-saya.epub"
+      ]
+    }
+  },
+  "ar": {
+    "heroText": "ألصق رابط رواية أو افتح ملف Word أو PDF أو EPUB، وأنشئ صوتاً بذكاء اصطناعي طبيعي، وواصل الاستماع والشاشة مطفأة — في الطريق، قبل النوم، في أي مكان.",
+    "mediaEyebrow": "استمع إلى كل ما تقرؤه",
+    "mediaHeading": "روايات الويب أو ملفاتك، كلها تتحول إلى صوت",
+    "mediaText": "ألصق رابط رواية أو افتح ملف Word أو PDF أو EPUB، وسيقرؤه Watt Audio بصوت ذكاء اصطناعي طبيعي.",
+    "mediaCards": [
+      [
+        "حوّل روايات الويب إلى صوت",
+        "اختر الفصول التي تريدها، وينشئ Watt Audio صوتاً لكل فصل ويحفظه في مكتبتك."
+      ],
+      [
+        "استمع إلى ملفات Word وPDF وEPUB",
+        "افتح مستنداتك أو كتبك الإلكترونية أو مسوداتك واستمع إليها ككتاب صوتي، دون نسخ ولصق."
+      ]
+    ],
+    "fileFaq": [
+      "هل يقرأ Watt Audio ملفات Word وPDF وEPUB؟",
+      "نعم. يمكنك فتح ملفات Word أو PDF أو EPUB الخاصة بك في Watt Audio والاستماع إليها بصوت الذكاء الاصطناعي."
+    ],
+    "phone": {
+      "convertTitle": "تحويل إلى صوت",
+      "chaptersAll": "كل الفصول",
+      "convertBtn": "ابدأ التحويل",
+      "importTitle": "استيراد ملف",
+      "pickFile": "اختر ملفاً",
+      "fileNames": [
+        "qissa.docx",
+        "riwaya.pdf",
+        "kitabi.epub"
+      ]
+    }
+  }
+};
+for (const [lang, extra] of Object.entries(homeMediaCopy)) {
+  Object.assign(homeUi[lang], { ...extra, phone: { ...homeUi[lang].phone, ...extra.phone } });
+}
+
+// Story sources shown in the mockups. Edit these lists to match the sources the app supports.
+const homeSourceCopy = {
+  "en": {
+    "sources": [
+      "Wattpad",
+      "Royal Road",
+      "Webnovel",
+      "Scribble Hub",
+      "AO3",
+      "FanFiction",
+      "Inkitt",
+      "Tapas"
+    ],
+    "sourcesCard": [
+      "Find stories from websites",
+      "Browse stories from familiar reading sites right in the app, or add a site you read often."
+    ],
+    "phone": {
+      "findFromWeb": "Find stories from websites",
+      "seeAll": "All",
+      "sourcesTitle": "Story sources",
+      "searchPlaceholder": "Search stories or paste a link"
+    }
+  },
+  "vi": {
+    "sources": [
+      "Wattpad",
+      "TruyenFull",
+      "MeTruyenCV",
+      "TruyenCV",
+      "SSTruyen",
+      "TangThuVien",
+      "Wikidich",
+      "WebTruyen"
+    ],
+    "sourcesCard": [
+      "Tìm truyện từ nhiều website",
+      "Duyệt truyện từ các trang đọc quen thuộc ngay trong app, hoặc thêm website bạn hay đọc."
+    ],
+    "phone": {
+      "findFromWeb": "Tìm truyện từ website",
+      "seeAll": "Tất cả",
+      "sourcesTitle": "Nguồn truyện",
+      "searchPlaceholder": "Tìm truyện hoặc dán link"
+    }
+  },
+  "hi": {
+    "sources": [
+      "Wattpad",
+      "Pratilipi",
+      "StoryMirror",
+      "Matrubharti",
+      "Webnovel",
+      "Royal Road",
+      "AO3",
+      "FanFiction"
+    ],
+    "sourcesCard": [
+      "वेबसाइटों से कहानियाँ खोजें",
+      "ऐप में ही जानी-पहचानी रीडिंग साइटों से कहानियाँ देखें, या अपनी पसंदीदा साइट जोड़ें।"
+    ],
+    "phone": {
+      "findFromWeb": "वेबसाइट से कहानियाँ खोजें",
+      "seeAll": "सभी",
+      "sourcesTitle": "कहानी के सोर्स",
+      "searchPlaceholder": "कहानी खोजें या लिंक पेस्ट करें"
+    }
+  },
+  "id": {
+    "sources": [
+      "Wattpad",
+      "NovelToon",
+      "Fizzo",
+      "Cabaca",
+      "KaryaKarsa",
+      "GoodNovel",
+      "Webnovel",
+      "Storial"
+    ],
+    "sourcesCard": [
+      "Cari cerita dari banyak situs",
+      "Jelajahi cerita dari situs baca favorit langsung di aplikasi, atau tambahkan situs yang sering kamu baca."
+    ],
+    "phone": {
+      "findFromWeb": "Cari cerita dari situs",
+      "seeAll": "Semua",
+      "sourcesTitle": "Sumber cerita",
+      "searchPlaceholder": "Cari cerita atau tempel tautan"
+    }
+  },
+  "ar": {
+    "sources": [
+      "Wattpad",
+      "Webnovel",
+      "Royal Road",
+      "AO3",
+      "FanFiction",
+      "Inkitt",
+      "Tapas",
+      "Scribble Hub"
+    ],
+    "sourcesCard": [
+      "ابحث عن روايات من مواقع كثيرة",
+      "تصفّح الروايات من مواقع القراءة المعروفة داخل التطبيق، أو أضف موقعاً تقرأ منه كثيراً."
+    ],
+    "phone": {
+      "findFromWeb": "ابحث عن روايات من المواقع",
+      "seeAll": "الكل",
+      "sourcesTitle": "مصادر الروايات",
+      "searchPlaceholder": "ابحث عن رواية أو ألصق رابطاً"
+    }
+  }
+};
+for (const [lang, extra] of Object.entries(homeSourceCopy)) {
+  Object.assign(homeUi[lang], { ...extra, phone: { ...homeUi[lang].phone, ...extra.phone } });
+}
+
+const coverPalettes = [
+  ["#ff8a3d", "#d1345b"],
+  ["#3a1c71", "#d76d77"],
+  ["#0f3443", "#1f9e77"],
+  ["#c33764", "#1d2671"],
+  ["#ee0979", "#ff6a00"],
+  ["#134e5e", "#4f9a6b"],
+  ["#614385", "#516395"],
+  ["#b24592", "#f15f79"],
+  ["#2b5876", "#4e4376"],
+  ["#8e2de2", "#4a00e0"],
+  ["#f74e05", "#7a1f00"],
+  ["#1d3557", "#e63946"]
+];
+
+function coverVars(key) {
+  let hash = 0;
+  for (const char of String(key)) hash = (hash * 31 + char.codePointAt(0)) >>> 0;
+  const [c1, c2] = coverPalettes[hash % coverPalettes.length];
+  return `--c1:${c1};--c2:${c2}`;
+}
+
+// Story genres for homepage covers. Each story is matched to one genre from its motif and title;
+// the cover art lives at assets/covers/<key>.webp (falls back to a gradient when missing).
+const storyGenres = [
+  { key: "transmigration", test: /transmigrat|xuyên sách|xuyên không|xuyên vào|xuyên thành/i, label: { en: "Transmigration", vi: "Xuyên sách", hi: "दूसरी दुनिया", id: "Transmigrasi", ar: "انتقال بين العوالم" } },
+  { key: "rebirth", test: /rebirth|reborn|reincarnat|regress|second life|trọng sinh|tái sinh|sống lại|làm lại cuộc đời/i, label: { en: "Rebirth", vi: "Trọng sinh", hi: "पुनर्जन्म", id: "Terlahir kembali", ar: "ولادة جديدة" } },
+  { key: "palace", test: /palace|imperial|concubine|emperor|cung đấu|hoàng hậu|hoàng đế|phi tần|thái tử|công chúa|quận chúa|vương gia|hoàng thượng/i, label: { en: "Palace drama", vi: "Cổ đại", hi: "महल ड्रामा", id: "Drama istana", ar: "دراما القصر" } },
+  { key: "green-tea", test: /green tea|trà xanh/i, label: { en: "Green-tea rival", vi: "Trà xanh", hi: "चालाक प्रतिद्वंद्वी", id: "Rival licik", ar: "منافسة ماكرة" } },
+  { key: "showbiz", test: /entertainment|showbiz|idol|dating show|giới giải trí|minh tinh|ảnh hậu|streamer/i, label: { en: "Showbiz", vi: "Giới giải trí", hi: "शोबिज़", id: "Dunia hiburan", ar: "عالم الشهرة" } },
+  { key: "fantasy", test: /fantasy|magic|cultivation|dragon|wish-granting|xianxia|wuxia|isekai|litrpg|archmage|wizard|dungeon|mecha|tu tiên|huyền huyễn|hệ thống|ma pháp|phép thuật/i, label: { en: "Fantasy", vi: "Huyền huyễn", hi: "फ़ैंटेसी", id: "Fantasi", ar: "فانتازيا" } },
+  { key: "suspense", test: /suspense|horror|mystery|thriller|ghost|zombie|kinh dị|ma quỷ|án mạng|bí ẩn|xác sống/i, label: { en: "Suspense", vi: "Huyền bí", hi: "सस्पेंस", id: "Misteri", ar: "تشويق" } },
+  { key: "rich-family", test: /rich|ceo|billionaire|heiress|tycoon|hào môn|tổng tài|thiếu gia|tiểu thư|chủ tịch|thiên kim|tài phiệt/i, label: { en: "Rich family", vi: "Hào môn", hi: "अमीर परिवार", id: "Keluarga kaya", ar: "عائلة ثرية" } },
+  { key: "marriage", test: /marriage|married|engagement|divorce|husband|wedding|hủy hôn|ly hôn|hôn nhân|cưới|nhà chồng|mẹ chồng|vợ|chồng/i, label: { en: "Marriage drama", vi: "Hôn nhân", hi: "शादी ड्रामा", id: "Drama pernikahan", ar: "دراما زوجية" } },
+  { key: "school", test: /school|campus|college|học đường|vườn trường|học sinh|sân trường|lớp học|nam thần|hoa khôi|thanh hoa|đại học/i, label: { en: "School romance", vi: "Vườn trường", hi: "स्कूल रोमांस", id: "Romansa sekolah", ar: "رومانسية مدرسية" } },
+  { key: "revenge", test: /revenge|face-slap|báo thù|trả thù|vả mặt/i, label: { en: "Revenge", vi: "Báo thù", hi: "बदला", id: "Balas dendam", ar: "انتقام" } },
+  { key: "family", test: /family|mother|father|sister|brother|gia đình|em gái|anh trai|chị gái|bố mẹ|mẹ kế|con gái/i, label: { en: "Family drama", vi: "Gia đình", hi: "पारिवारिक ड्रामा", id: "Drama keluarga", ar: "دراما عائلية" } },
+  { key: "comedy", test: /comedy|funny|hài hước|bựa/i, label: { en: "Comedy", vi: "Hài hước", hi: "कॉमेडी", id: "Komedi", ar: "كوميديا" } },
+  { key: "romance", test: /./, label: { en: "Romance", vi: "Ngôn tình", hi: "रोमांस", id: "Romansa", ar: "رومانسية" } }
+];
+
+function storyGenreOf(topic) {
+  const haystack = `${topic.motifs?.en || ""} | ${topic.motifs?.vi || ""} | ${topic.storyTitle || ""}`;
+  return storyGenres.find((genre) => genre.test.test(haystack));
+}
+
+const coverImageCache = new Map();
+function genreCoverPath(key) {
+  if (!coverImageCache.has(key)) {
+    const rel = `/assets/covers/${key}.webp`;
+    coverImageCache.set(key, fs.existsSync(path.join(process.cwd(), rel)) ? rel : "");
+  }
+  return coverImageCache.get(key);
+}
+
+// Inline style for a cover: genre artwork when available, gradient fallback otherwise.
+function coverStyle(topic) {
+  const vars = coverVars(topic.slug);
+  const genre = storyGenreOf(topic);
+  const image = genre ? genreCoverPath(genre.key) : "";
+  return image ? `${vars};background-image:url(..${image})` : vars;
+}
+
+function capitalizeFirst(text) {
+  return text ? text.charAt(0).toLocaleUpperCase() + text.slice(1) : text;
+}
+
+function storyGenre(topic, lang) {
+  const motif = topic.motifs?.[lang];
+  if (!motif) return "";
+  const first = motif.split(/,|\s+and\s+|\s+và\s+|\s+और\s+|\s+dan\s+|،/)[0].trim();
+  return capitalizeFirst(first);
+}
+
+function homeStories(lang, limit = 12) {
+  return topics
+    .filter((topic) => topic.kind === "story-title" && topic[lang] && topic.storyTitle)
+    .slice(-limit)
+    .reverse();
+}
+
+function waveBars(count, seed = 1, playedRatio = 0) {
+  const bars = [];
+  for (let i = 0; i < count; i += 1) {
+    const h = Math.round(28 + 62 * Math.abs(Math.sin((i + 1) * 1.7 * seed) * Math.cos(i * 0.45)));
+    bars.push(`<i style="height:${h}%"${i / count < playedRatio ? ` class="on"` : ""}></i>`);
+  }
+  return bars.join("");
+}
+
+const homeIcons = {
+  apple: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.36 1.93-3.5 2.02-3.55-1.1-1.61-2.81-1.83-3.42-1.85-1.45-.15-2.84.86-3.58.86-.74 0-1.88-.84-3.09-.82-1.59.02-3.06.93-3.88 2.35-1.66 2.87-.42 7.12 1.19 9.45.79 1.14 1.72 2.42 2.95 2.37 1.19-.05 1.63-.76 3.07-.76 1.43 0 1.83.76 3.08.74 1.28-.02 2.09-1.16 2.87-2.3.9-1.32 1.27-2.6 1.29-2.67-.03-.01-2.47-.95-2.5-3.8zM14.02 5.66c.65-.8 1.1-1.9.98-3-.95.04-2.1.64-2.77 1.42-.6.69-1.13 1.82-.99 2.89 1.06.08 2.13-.54 2.78-1.31z"/></svg>`,
+  play: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>`,
+  check: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.2 4.2L19 7"/></svg>`,
+  arrow: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>`,
+  globe: `<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></svg>`,
+  headphones: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="5" height="7" rx="2" fill="currentColor"/><rect x="16" y="14" width="5" height="7" rx="2" fill="currentColor"/></svg>`,
+  speed: `<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4.5 17a8.5 8.5 0 1 1 15 0"/><path d="M12 13l4-4"/></g><circle cx="12" cy="13" r="1.8" fill="currentColor"/></svg>`,
+  moon: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 14.6A8.5 8.5 0 0 1 9.4 3.7a8.5 8.5 0 1 0 10.9 10.9z"/></svg>`,
+  download: `<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></g></svg>`,
+  book: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>`,
+  pause: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>`,
+  playSolid: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>`,
+  back15: `<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></g><text x="12" y="15.5" font-size="7.5" font-weight="700" text-anchor="middle" fill="currentColor" font-family="Arial">15</text></svg>`,
+  fwd15: `<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v4h-4"/></g><text x="12" y="15.5" font-size="7.5" font-weight="700" text-anchor="middle" fill="currentColor" font-family="Arial">15</text></svg>`,
+  upload: `<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></g></svg>`,
+  link: `<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></g></svg>`
+};
+
+function storeButtons(lang, variant = "dark") {
+  const ui = homeUi[lang];
+  return `<div class="stores stores-${variant}">
+          <a class="store-btn" href="${iosUrl}" rel="noopener">${homeIcons.apple}<span><small>${escapeHtml(ui.storeTopIos)}</small><b>App Store</b></span></a>
+          <a class="store-btn" href="${androidUrl}" rel="noopener">${homeIcons.play}<span><small>${escapeHtml(ui.storeTopAndroid)}</small><b>Google Play</b></span></a>
+        </div>`;
+}
+
+function phoneStatusBar() {
+  return `<div class="ph-island"></div>
+          <div class="ph-status"><span>9:41</span><span class="ph-sig"><i></i><i></i><i></i><i></i><em></em></span></div>`;
+}
+
+function libraryScreen(lang, stories) {
+  const p = homeUi[lang].phone;
+  const chapterCounts = [97, 61, 42];
+  const rows = stories.slice(0, 3).map((topic, index) => `
+            <div class="ap-card">
+              <div class="cover cv-sm" style="${coverStyle(topic)}"></div>
+              <div><b>${escapeHtml(topic.storyTitle)}</b><small>${chapterCounts[index]} ${escapeHtml(p.chaptersUnit)}</small><i class="ap-prog" style="--w:${[72, 35, 100][index]}%"></i></div>
+            </div>`).join("");
+  return `<div class="ph-screen">
+          ${phoneStatusBar()}
+          <div class="ap-head">
+            <img src="..${appIcon.src}" width="34" height="34" alt="" loading="lazy" />
+            <b>Watt Audio</b>
+          </div>
+          <div class="ap-add">+ ${escapeHtml(p.addStory)}</div>
+          <div class="ap-row"><b>${escapeHtml(p.library)}</b></div>
+          ${rows}
+          <div class="ap-web"><div class="ap-row"><b>${escapeHtml(p.findFromWeb)}</b><small>${escapeHtml(p.seeAll)} ›</small></div><div class="ap-web-row">${homeUi[lang].sources.slice(0, 5).map((name) => `<span>${sourceLogo(name)}<small>${escapeHtml(name)}</small></span>`).join("")}<span><span class="src-logo src-plus">+</span><small>&nbsp;</small></span></div></div>
+        </div>`;
+}
+
+function playerScreen(lang, story) {
+  const p = homeUi[lang].phone;
+  const title = story ? story.storyTitle : "Watt Audio";
+  const key = story ? story.slug : "watt-audio";
+  return `<div class="ph-screen">
+          ${phoneStatusBar()}
+          <div class="pl-top"><span>⌄</span><span>⋯</span></div>
+          <div class="cover cv-lg" style="${story ? coverStyle(story) : coverVars(key)}"><i class="cv-wave">${waveBars(11, 2.3)}</i></div>
+          <div class="pl-title"><b>${escapeHtml(title)}</b><small>${escapeHtml(p.chapterWord)} 12</small></div>
+          <div class="pl-wave">${waveBars(34, 1.3, 0.45)}</div>
+          <div class="pl-time"><span>12:40</span><span>28:15</span></div>
+          <div class="pl-ctl"><span>${homeIcons.back15}</span><span class="pl-play">${homeIcons.pause}</span><span>${homeIcons.fwd15}</span></div>
+          <div class="pl-chips"><span>1.25x</span><span>${homeIcons.moon}</span><span>${homeIcons.download}</span></div>
+        </div>`;
+}
+
+function stepScreens(lang, stories) {
+  const p = homeUi[lang].phone;
+  const story = stories[1] || stories[0];
+  const title = story ? story.storyTitle : "Watt Audio";
+  const key = story ? story.slug : "watt-audio";
+  const skeleton = `<div class="ms-skel"><i></i><div><b></b><b></b></div></div>`;
+  return [
+    `<div class="mini-screen">
+              <div class="ms-field">${homeIcons.link}<span>https://…/story/…</span></div>
+              <div class="ap-add">${escapeHtml(p.fetchBtn)}</div>
+              ${skeleton}${skeleton}
+            </div>`,
+    `<div class="mini-screen">
+              <div class="ms-story"><div class="cover cv-xs" style="${story ? coverStyle(story) : coverVars(key)}"></div><b>${escapeHtml(title)}</b></div>
+              <div class="ms-ch"><span>${escapeHtml(p.chapterWord)} 1</span><em>${homeIcons.check}</em></div>
+              <div class="ms-ch"><span>${escapeHtml(p.chapterWord)} 2</span><em>${homeIcons.check}</em></div>
+              <div class="ms-ch ms-busy"><span>${escapeHtml(p.chapterWord)} 3</span><strong>78%</strong><i><b></b></i></div>
+            </div>`,
+    `<div class="mini-screen">
+              <div class="ms-player"><div class="cover cv-sm" style="${story ? coverStyle(story) : coverVars(key)}"></div><b>${escapeHtml(title)}</b></div>
+              <div class="pl-wave">${waveBars(26, 1.9, 0.6)}</div>
+              <div class="pl-ctl"><span>${homeIcons.back15}</span><span class="pl-play">${homeIcons.pause}</span><span>${homeIcons.fwd15}</span></div>
+            </div>`
+  ];
+}
+
+function sourceInitials(name) {
+  const caps = name.match(/[A-Z0-9]/g) || [];
+  return (caps.slice(0, 2).join("") || name.charAt(0)).toUpperCase();
+}
+
+function sourceLogo(name, cls = "src-logo") {
+  return `<span class="${cls} cover" style="${coverVars(name)}"><b>${escapeHtml(sourceInitials(name))}</b></span>`;
+}
+
+function sourcesScreen(lang) {
+  const ui = homeUi[lang];
+  const p = ui.phone;
+  return `<div class="mini-screen tall">
+              <div class="ms-bar"><span>‹</span><b>${escapeHtml(p.sourcesTitle)}</b></div>
+              <div class="ms-search"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></g></svg><span>${escapeHtml(p.searchPlaceholder)}</span></div>
+              <div class="src-grid">
+                ${ui.sources.map((name) => `<div class="src-tile">${sourceLogo(name)}<small>${escapeHtml(name)}</small></div>`).join("\n                ")}
+                <div class="src-tile src-add"><span class="src-logo">+</span><small>${escapeHtml(p.addSource)}</small></div>
+              </div>
+            </div>`;
+}
+
+function convertScreen(lang, stories) {
+  const p = homeUi[lang].phone;
+  const story = stories[2] || stories[0];
+  const title = story ? story.storyTitle : "Watt Audio";
+  const key = story ? story.slug : "watt-audio";
+  return `<div class="mini-screen tall">
+              <div class="ms-bar"><span>‹</span><b>${escapeHtml(p.convertTitle)}</b></div>
+              <div class="ms-book"><div class="cover cv-md" style="${story ? coverStyle(story) : coverVars(key)}"><i class="cv-wave">${waveBars(5, 1.7)}</i></div><div><b>${escapeHtml(title)}</b><small>36 ${escapeHtml(p.chaptersUnit)}</small></div></div>
+              <div class="ms-select"><span>${escapeHtml(p.chaptersAll)} (36)</span><em>⌄</em></div>
+              <div class="ms-conv">
+                <span class="ms-conv-ic">${homeIcons.headphones}</span>
+                <div><div class="ms-conv-row"><span>${escapeHtml(p.chapterWord)} 3</span><strong>78%</strong></div><i><b></b></i></div>
+              </div>
+              <div class="ms-ch"><span>${escapeHtml(p.chapterWord)} 1</span><em>${homeIcons.check}</em></div>
+              <div class="ms-ch"><span>${escapeHtml(p.chapterWord)} 2</span><em>${homeIcons.check}</em></div>
+              <div class="ap-add">${escapeHtml(p.convertBtn)}</div>
+            </div>`;
+}
+
+function fileScreen(lang) {
+  const p = homeUi[lang].phone;
+  const types = [["docx", "W"], ["pdf", "PDF"], ["epub", "EPUB"]];
+  return `<div class="mini-screen tall">
+              <div class="ms-bar"><span>‹</span><b>${escapeHtml(p.importTitle)}</b></div>
+              <div class="ms-drop">
+                <span class="ms-drop-ic">${homeIcons.upload}</span>
+                <b>${escapeHtml(p.pickFile)}</b>
+              </div>
+              ${p.fileNames.map((name, index) => `<div class="ms-file"><span class="ft-badge ft-${types[index][0]}">${types[index][1]}</span><b>${escapeHtml(name)}</b>${index === 2 ? `<strong>42%</strong>` : `<em>${homeIcons.check}</em>`}</div>`).join("\n              ")}
+            </div>`;
+}
+
+function homeGuideTopics(lang, limit) {
+  const curated = popularGuideSlugs
+    .map((slug) => topics.find((topic) => topic.slug === slug))
+    .filter((topic) => topic?.[lang]);
+  const selected = curated.length ? curated : topics.filter((topic) => topic[lang]).slice(-12).reverse();
+  return selected.slice(0, limit);
+}
+
+const homeCss = `
+  :root { --o:#F74E05; --o-deep:#C83A00; --ink:#17130f; --mut:#6d635b; --cream:#fff5ec; --line:#f1e3d7; }
+  html { scroll-behavior:smooth; }
+  body.hp { margin:0; background:#fff; color:var(--ink); font-family:"Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Helvetica, Arial, sans-serif; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  .hp a { color:inherit; }
+  .hp h1, .hp h2, .hp h3 { margin:0; color:var(--ink); line-height:1.15; }
+  .hp :is(h1, h2):not(:lang(ar)):not(:lang(hi)) { letter-spacing:-.02em; }
+  .hp p { margin:0; color:var(--mut); }
+  .hp svg { display:block; }
+  .c { max-width:1200px; margin:0 auto; padding:0 24px; }
+  .visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+  .eyebrow { display:inline-block; color:var(--o); font-size:13px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; }
+  :lang(ar) .eyebrow, :lang(hi) .eyebrow { letter-spacing:0; }
+  .h2 { font-size:clamp(28px, 3.6vw, 44px); font-weight:600; margin-top:10px; }
+  .sub { font-size:17px; margin-top:12px; max-width:640px; }
+
+  /* Header */
+  .hd { position:sticky; top:0; z-index:50; background:rgba(255,255,255,.86); backdrop-filter:saturate(160%) blur(14px); -webkit-backdrop-filter:saturate(160%) blur(14px); border-bottom:1px solid rgba(23,19,15,.06); }
+  .hd .c { display:flex; align-items:center; gap:28px; height:72px; }
+  .brand { display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:700; font-size:18px; }
+  .brand img { width:40px; height:40px; border-radius:11px; box-shadow:0 8px 20px rgba(247,78,5,.28); }
+  .hd-links { display:flex; gap:24px; font-size:15px; font-weight:500; }
+  .hd-links a { text-decoration:none; color:#3a332d; }
+  .hd-links a:hover { color:var(--o); }
+  .hd-right { margin-inline-start:auto; display:flex; align-items:center; gap:10px; }
+  .lang { position:relative; }
+  .lang summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:6px; height:40px; padding:0 14px; border:1px solid var(--line); border-radius:999px; font-size:14px; font-weight:500; color:#3a332d; background:#fff; }
+  .lang summary::-webkit-details-marker { display:none; }
+  .lang summary svg { width:17px; height:17px; }
+  .lang-list { position:absolute; top:calc(100% + 8px); inset-inline-end:0; min-width:190px; padding:8px; background:#fff; border:1px solid var(--line); border-radius:14px; box-shadow:0 18px 40px rgba(60,30,10,.14); display:grid; }
+  .lang-list a { padding:9px 12px; border-radius:9px; text-decoration:none; font-size:14px; font-weight:500; }
+  .lang-list a:hover, .lang-list a[aria-current] { background:var(--cream); color:var(--o); }
+  .hd .store-menu { margin:0; }
+  .hd .btn.store-trigger { min-height:40px; margin:0; padding:0 18px; border-radius:999px; background:var(--o); color:#fff; font-size:14px; font-weight:600; box-shadow:0 8px 20px rgba(247,78,5,.3); }
+  .hd .btn.store-trigger:hover { background:var(--o-deep); color:#fff; }
+  .hd .store-options { left:auto; right:0; }
+  [dir="rtl"] .hd .store-options { right:auto; left:0; }
+
+  /* Store buttons */
+  .stores { display:flex; flex-wrap:wrap; gap:12px; }
+  .store-btn { display:inline-flex; align-items:center; gap:10px; min-width:172px; height:58px; padding:0 18px; border-radius:14px; background:#111; color:#fff !important; text-decoration:none; transition:transform .15s ease, box-shadow .15s ease; box-shadow:0 10px 24px rgba(17,17,17,.18); }
+  .store-btn:hover { transform:translateY(-2px); box-shadow:0 14px 30px rgba(17,17,17,.24); }
+  .store-btn svg { width:26px; height:26px; flex:none; }
+  .store-btn span { display:grid; line-height:1.15; text-align:start; }
+  .store-btn small { font-size:11px; opacity:.8; }
+  .store-btn b { font-size:18px; font-weight:600; white-space:nowrap; }
+  .stores-light .store-btn { background:#fff; color:#111 !important; box-shadow:0 10px 24px rgba(90,25,0,.2); }
+
+  /* Hero */
+  .hero { position:relative; overflow:hidden; background:radial-gradient(900px 500px at 85% 30%, #ffd9c2 0%, rgba(255,217,194,0) 70%), linear-gradient(180deg, #fff7f1 0%, #fff 100%); padding:56px 0 64px; }
+  .hero-grid { display:grid; grid-template-columns:1.02fr .98fr; gap:32px; align-items:center; }
+  .pill { display:inline-flex; align-items:center; gap:8px; padding:7px 14px; border-radius:999px; background:#fff; border:1px solid var(--line); font-size:13px; font-weight:600; color:#5b3b28; box-shadow:0 6px 16px rgba(90,40,10,.06); }
+  .pill i { width:8px; height:8px; border-radius:50%; background:var(--o); box-shadow:0 0 0 4px rgba(247,78,5,.18); }
+  .hero h1 { margin:22px 0 20px; font-size:clamp(40px, 6.2vw, 76px); font-weight:700; line-height:1.04; }
+  .hero h1 { text-wrap:balance; }
+  .hero h1 span { display:block; color:var(--o); }
+  .hero .lead { font-size:19px; max-width:540px; color:#4f463f; }
+  .hero .stores { margin-top:30px; }
+  .hero-note { display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:26px; }
+  .hero-note span { display:inline-flex; align-items:center; gap:7px; font-size:14px; font-weight:500; color:#4f463f; }
+  .hero-note svg { width:18px; height:18px; padding:3px; border-radius:50%; background:var(--o); color:#fff; }
+  .stage { position:relative; height:640px; }
+  .stage::before { content:""; position:absolute; inset:60px 20px 40px; border-radius:50%; background:radial-gradient(circle at 50% 45%, rgba(247,78,5,.32), rgba(247,78,5,0) 68%); filter:blur(8px); }
+  .stage .phone.front { position:absolute; top:18px; inset-inline-end:36px; z-index:2; }
+  .stage .phone.back { position:absolute; top:84px; inset-inline-start:4px; z-index:1; transform:rotate(-7deg) scale(.86); transform-origin:center; }
+  [dir="rtl"] .stage .phone.back { transform:rotate(7deg) scale(.86); }
+  .float { position:absolute; z-index:3; display:flex; align-items:center; gap:12px; padding:12px 16px; border-radius:18px; background:#fff; box-shadow:0 20px 44px rgba(70,30,5,.18); font-size:13px; font-weight:500; color:var(--ink); }
+  .float small { display:block; font-weight:500; color:var(--mut); font-size:12px; }
+  .float .fi { width:38px; height:38px; border-radius:12px; display:grid; place-items:center; background:var(--cream); color:var(--o); flex:none; }
+  .float .fi svg { width:20px; height:20px; }
+  .float .fbar { display:block; width:150px; height:6px; margin-top:6px; border-radius:6px; background:#f3e6dc; overflow:hidden; }
+  .float .fbar b { display:block; width:78%; height:100%; background:linear-gradient(90deg, #ff8a3d, var(--o)); border-radius:6px; }
+  .float.f1 { top:26px; inset-inline-start:0; }
+  .float.f2 { bottom:0; inset-inline-start:20px; }
+
+  /* Phone mockup */
+  .phone { width:290px; height:600px; padding:11px; border-radius:48px; background:linear-gradient(145deg, #2b2b30, #0b0b0d); box-shadow:0 50px 90px rgba(80,30,0,.28), 0 0 0 1.5px #3a3a40 inset; }
+  .ph-screen { position:relative; height:100%; overflow:hidden; border-radius:38px; background:#0c0c10; color:#fff; padding:50px 14px 14px; font-size:12px; font-weight:400; line-height:1.35; text-align:start; }
+  .ph-island { position:absolute; top:11px; left:50%; width:92px; height:27px; margin-left:-46px; border-radius:20px; background:#000; z-index:3; }
+  .ph-status { position:absolute; top:15px; left:26px; right:22px; display:flex; justify-content:space-between; align-items:center; font-size:12px; font-weight:500; direction:ltr; }
+  .ph-sig { display:flex; align-items:flex-end; gap:2px; }
+  .ph-sig i { width:3px; background:#fff; border-radius:1px; }
+  .ph-sig i:nth-child(1) { height:4px; } .ph-sig i:nth-child(2) { height:6px; } .ph-sig i:nth-child(3) { height:8px; } .ph-sig i:nth-child(4) { height:10px; }
+  .ph-sig em { width:20px; height:10px; margin-left:5px; border:1.5px solid rgba(255,255,255,.8); border-radius:3px; box-shadow:inset -5px 0 0 1px #0c0c10, inset 0 0 0 1px #fff; background:#fff; }
+  .ph-screen small { display:block; color:#8e8a94; font-size:10.5px; font-weight:400; margin-top:2px; }
+  .ph-screen b, .mini-screen b { font-weight:500; }
+  .ap-head { display:flex; align-items:center; gap:10px; margin-bottom:16px; }
+  .ap-head img { width:34px; height:34px; border-radius:9px; }
+  .ap-head b { font-size:15px; }
+  .ap-add { display:flex; align-items:center; justify-content:center; height:38px; border-radius:12px; background:var(--o); font-weight:500; font-size:12px; margin-bottom:18px; box-shadow:0 8px 18px rgba(247,78,5,.35); }
+  .ap-row { display:flex; align-items:center; justify-content:space-between; margin-bottom:10px; font-size:13px; }
+  .ap-card { display:flex; gap:12px; align-items:center; padding:8px; margin-bottom:10px; border-radius:14px; background:#17171d; }
+  .ap-card > div:last-child { flex:1; min-width:0; }
+  .ap-card b { display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:12px; font-weight:500; }
+  .ap-card .cv-sm { width:52px; height:68px; }
+  .ap-prog { display:block; height:3px; margin-top:10px; border-radius:3px; background:linear-gradient(90deg, var(--o) var(--w), #2e2e37 var(--w)); }
+  [dir="rtl"] .ap-prog { background:linear-gradient(270deg, var(--o) var(--w), #2e2e37 var(--w)); }
+  .ap-src { margin-top:10px; }
+  .ap-src div { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+  .ap-src span { padding:5px 10px; border-radius:999px; background:#1d1d24; border:1px solid #2a2a33; font-size:10.5px; font-weight:500; color:#e8e5ea; }
+  .ap-mini { position:absolute; left:10px; right:10px; bottom:12px; display:flex; align-items:center; gap:10px; padding:8px 10px 11px; border-radius:16px; background:#23232b; box-shadow:0 -6px 20px rgba(0,0,0,.4); }
+  .ap-mini > div:nth-child(2) { flex:1; min-width:0; }
+  .ap-mini b { display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-size:11.5px; font-weight:500; }
+  .ap-mini-btn { width:32px; height:32px; border-radius:50%; background:var(--o); display:grid; place-items:center; flex:none; }
+  .ap-mini-btn svg { width:15px; height:15px; }
+  .ap-mini-bar { position:absolute; left:12px; right:12px; bottom:5px; height:3px; border-radius:3px; background:#3a3a44; overflow:hidden; }
+  .ap-mini-bar::after { content:""; position:absolute; inset:0 55% 0 0; background:var(--o); }
+  [dir="rtl"] .ap-mini-bar::after { inset:0 0 0 55%; }
+  .pl-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; font-size:13px; color:#d8d4dc; }
+  .pl-top span { font-size:16px; width:20px; text-align:center; }
+  .pl-title { margin:16px 0 12px; }
+  .pl-title b { display:block; font-size:14px; line-height:1.3; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .pl-wave { display:flex; align-items:center; gap:3px; height:40px; }
+  .pl-wave i { flex:1; border-radius:3px; background:#34343d; }
+  .pl-wave i.on { background:linear-gradient(180deg, #ff9a5c, var(--o)); }
+  [dir="rtl"] .pl-wave { flex-direction:row-reverse; }
+  .pl-time { display:flex; justify-content:space-between; color:#8f8b95; font-size:10.5px; margin-top:6px; direction:ltr; }
+  .pl-ctl { display:flex; align-items:center; justify-content:center; gap:26px; margin:10px 0 12px; color:#e8e5ea; direction:ltr; }
+  .pl-ctl svg { width:26px; height:26px; }
+  .pl-play { width:56px; height:56px; border-radius:50%; background:var(--o); display:grid; place-items:center; color:#fff; box-shadow:0 10px 24px rgba(247,78,5,.45); }
+  .pl-play svg { width:24px; height:24px; }
+  .pl-chips { display:flex; flex-wrap:nowrap; justify-content:center; gap:5px; }
+  .pl-chips span { display:inline-flex; align-items:center; gap:4px; min-width:44px; height:28px; padding:0 10px; justify-content:center; border-radius:999px; background:#1e1e25; border:1px solid #2c2c35; font-size:11px; white-space:nowrap; font-weight:500; color:#e8e5ea; }
+  .pl-chips svg { width:14px; height:14px; color:var(--o); }
+
+  /* Story covers */
+  .cover { position:relative; overflow:hidden; color:#fff; background:linear-gradient(155deg, var(--c1), var(--c2)); }
+  .cover::before { content:""; position:absolute; width:140%; aspect-ratio:1; top:-70%; inset-inline-end:-60%; border-radius:50%; background:radial-gradient(circle, rgba(255,255,255,.28), rgba(255,255,255,0) 62%); }
+  .cover::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,.42) 100%); }
+  .cover { background-size:cover; background-position:center; }
+  .cover[style*="background-image"] .cv-wave { display:none; }
+  .cover > * { position:relative; z-index:1; }
+  .cv-xs { width:36px; height:36px; border-radius:9px; flex:none; }
+  .cv-sm { width:44px; height:58px; border-radius:8px; flex:none; }
+  .cv-sm span { display:none; }
+  .cv-lg { width:100%; aspect-ratio:1/1; border-radius:20px; display:grid; place-items:center; padding:16px; box-shadow:0 16px 36px rgba(0,0,0,.45); }
+  .cv-lg em, .sc-cover em { position:absolute; top:12px; inset-inline-start:12px; padding:4px 9px; border-radius:999px; background:rgba(0,0,0,.38); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); font-style:normal; font-size:11px; font-weight:500; }
+  .cv-lg span { font-size:19px; font-weight:700; line-height:1.2; text-shadow:0 2px 10px rgba(0,0,0,.3); display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+  .cv-wave { display:flex; align-items:flex-end; gap:3px; height:18px; margin-top:10px; }
+  .cv-lg .cv-wave { height:64px; gap:6px; margin:0; align-items:center; }
+  .cv-lg .cv-wave i { width:6px; border-radius:4px; }
+  .cv-wave i { width:3px; border-radius:2px; background:rgba(255,255,255,.85); }
+
+  /* Sections */
+  .sec { padding:88px 0; }
+  .sec-head { display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin-bottom:32px; }
+  .sec-tools { display:flex; align-items:center; gap:10px; flex:none; }
+  .more { display:inline-flex; align-items:center; gap:6px; color:var(--o) !important; font-weight:600; text-decoration:none; font-size:15px; }
+  .more svg { width:18px; height:18px; }
+  [dir="rtl"] .more svg, [dir="rtl"] .rail-btn svg { transform:scaleX(-1); }
+  .rail-btn { width:44px; height:44px; border-radius:50%; border:1px solid var(--line); background:#fff; color:var(--ink); display:grid; place-items:center; cursor:pointer; transition:background .15s ease; }
+  .rail-btn:hover { background:var(--cream); color:var(--o); }
+  .rail-btn svg { width:18px; height:18px; }
+  .rail-btn.prev svg { transform:scaleX(-1); }
+  [dir="rtl"] .rail-btn.prev svg { transform:none; }
+  .rail { display:grid; grid-auto-flow:column; grid-auto-columns:188px; gap:20px; overflow-x:auto; scroll-snap-type:x mandatory; padding:6px 2px 18px; scrollbar-width:none; }
+  .rail::-webkit-scrollbar { display:none; }
+  .sc { scroll-snap-align:start; text-decoration:none; }
+  .sc-cover { aspect-ratio:2/3; border-radius:16px; display:flex; flex-direction:column; justify-content:flex-end; padding:16px; box-shadow:0 14px 30px rgba(60,20,0,.16); transition:transform .2s ease, box-shadow .2s ease; }
+  .sc:hover .sc-cover { transform:translateY(-5px); box-shadow:0 22px 40px rgba(60,20,0,.24); }
+  .sc-cover span { font-size:17px; font-weight:700; line-height:1.22; text-shadow:0 2px 10px rgba(0,0,0,.28); display:-webkit-box; -webkit-line-clamp:5; -webkit-box-orient:vertical; overflow:hidden; }
+  .sc-cover .cv-play { position:absolute; top:12px; inset-inline-end:12px; width:34px; height:34px; border-radius:50%; background:rgba(255,255,255,.92); color:var(--o); display:grid; place-items:center; }
+  .sc-cover .cv-play svg { width:15px; height:15px; }
+  .sc h3 { margin-top:12px; font-size:15px; font-weight:600; line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .sc p { font-size:13px; margin-top:4px; }
+
+  /* Did you know */
+  .dyk { display:grid; grid-template-columns:.9fr 1.1fr; gap:56px; align-items:center; padding:56px; border-radius:36px; background:linear-gradient(135deg, #fff3e8, #ffe6d4); overflow:hidden; }
+  .dyk-visual { position:relative; display:grid; place-items:center; }
+  .dyk-visual::before { content:""; position:absolute; width:380px; height:380px; border-radius:50%; background:radial-gradient(circle, rgba(247,78,5,.28), rgba(247,78,5,0) 70%); }
+  .dyk-visual .phone { position:relative; }
+  .feat-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:28px; }
+  .feat { padding:18px; border-radius:20px; background:rgba(255,255,255,.75); border:1px solid rgba(247,78,5,.12); }
+  .feat .fi { width:40px; height:40px; border-radius:12px; background:var(--o); color:#fff; display:grid; place-items:center; margin-bottom:12px; }
+  .feat .fi svg { width:21px; height:21px; }
+  .feat h3 { font-size:16px; font-weight:600; }
+  .feat p { font-size:14px; margin-top:4px; line-height:1.5; }
+
+  /* Steps */
+  .steps { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:22px; }
+  .step { margin:0; padding:0; border-radius:28px; background:#fff; border:1px solid var(--line); overflow:hidden; transition:transform .2s ease, box-shadow .2s ease; }
+  .step:hover { transform:translateY(-4px); box-shadow:0 24px 48px rgba(70,30,5,.1); }
+  .step-art { height:250px; padding:28px 28px 0; background:linear-gradient(160deg, #fff4ea, #ffe2cc); display:flex; justify-content:center; align-items:flex-end; }
+  .mini-phone { overflow:hidden; width:240px; height:222px; padding:9px 9px 0; border-radius:34px 34px 0 0; background:linear-gradient(145deg, #2b2b30, #0b0b0d); box-shadow:0 -10px 40px rgba(80,30,0,.18); }
+  .mini-screen { overflow:hidden; height:100%; border-radius:26px 26px 0 0; background:#0c0c10; color:#fff; padding:22px 14px 0; font-size:11.5px; font-weight:400; line-height:1.35; text-align:start; }
+  .mini-screen small { display:block; color:#9b97a0; font-size:10.5px; }
+  .ms-field { display:flex; align-items:center; gap:8px; height:40px; margin-bottom:10px; padding:0 12px; border-radius:12px; background:#17171d; border:1.5px solid var(--o); color:#b9b5bf; direction:ltr; }
+  .ms-skel { display:flex; gap:10px; align-items:center; padding:8px; margin-bottom:8px; border-radius:12px; background:#15151a; }
+  .ms-skel > i { width:30px; height:38px; border-radius:6px; background:#24242c; flex:none; }
+  .ms-skel div { flex:1; display:grid; gap:7px; }
+  .ms-skel b { display:block; height:6px; border-radius:4px; background:#26262e; }
+  .ms-skel b + b { width:55%; }
+  .ms-field svg { width:16px; height:16px; color:var(--o); flex:none; }
+  .ms-hint { margin:7px 2px 12px; color:#9b97a0; font-size:10.5px; }
+  .ms-story { display:flex; align-items:center; gap:10px; margin-bottom:10px; }
+  .ms-story b { font-size:12px; font-weight:500; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .ms-ch { position:relative; display:flex; justify-content:space-between; align-items:center; gap:8px; padding:9px 11px; margin-bottom:7px; border-radius:11px; background:#17171d; }
+  .ms-ch em { display:grid; place-items:center; width:18px; height:18px; border-radius:50%; background:rgba(83,209,138,.16); color:#53d18a; }
+  .ms-ch em svg { width:11px; height:11px; }
+  .ms-busy { padding-bottom:14px; border:1px solid rgba(247,78,5,.5); }
+  .ms-busy strong { color:var(--o); font-weight:500; font-size:11px; }
+  .ms-busy i { position:absolute; left:11px; right:11px; bottom:6px; height:3px; border-radius:3px; background:#2e2e37; overflow:hidden; }
+  .ms-busy i b { position:absolute; top:0; bottom:0; inset-inline-start:0; width:78%; background:var(--o); }
+  .ms-player { display:flex; align-items:center; gap:10px; margin-bottom:14px; }
+  .ms-player b { display:block; font-size:12px; font-weight:500; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:150px; }
+  .mini-screen .pl-wave { height:30px; }
+  .mini-screen .pl-ctl { margin:14px 0 8px; gap:22px; }
+  .mini-screen .pl-play { width:44px; height:44px; }
+  .step-body { padding:26px 28px 30px; }
+  .step-num { display:inline-block; padding:4px 12px; border-radius:999px; background:var(--cream); color:var(--o); font-size:12px; font-weight:700; }
+  .step h3 { margin-top:12px; font-size:21px; font-weight:600; }
+  .step p { margin-top:8px; font-size:15px; }
+
+  /* Stories + files demo */
+  .sec-media { padding-bottom:24px; }
+  .sec-head.center { justify-content:center; text-align:center; }
+  .sec-head.center .sub { margin-inline:auto; }
+  .media-grid { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:20px; }
+  .media-card { margin:0; padding:0; display:flex; flex-direction:column; border-radius:32px; border:0; overflow:hidden; background:linear-gradient(165deg, #fff4ea 0%, #ffe0c9 100%); }
+  .media-card:nth-child(1) { background:linear-gradient(165deg, #eef8f3 0%, #d3efe1 100%); }
+  .media-card:nth-child(3) { background:linear-gradient(165deg, #f4f1ff 0%, #e3dcff 100%); }
+  .media-copy { padding:34px 32px 26px; }
+  .media-copy h3 { font-size:22px; font-weight:700; }
+  .media-copy p { margin-top:10px; font-size:16px; max-width:440px; }
+  .media-art { margin-top:auto; display:flex; justify-content:center; padding:0 24px; }
+  .mini-phone.tall { width:290px; height:430px; }
+  .ms-search { display:flex; align-items:center; gap:8px; height:38px; padding:0 12px; margin-bottom:14px; border-radius:11px; background:#17171d; border:1px solid #2a2a33; color:#8e8a94; }
+  .ms-search svg { width:15px; height:15px; flex:none; }
+  .ms-search span { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .src-grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; }
+  .src-tile { display:grid; justify-items:center; gap:7px; padding:12px 4px 10px; border-radius:12px; background:#15151a; text-align:center; min-width:0; }
+  .src-tile small { display:block; width:100%; font-size:10px; color:#c9c5cf; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .src-logo { width:36px; height:36px; border-radius:11px; display:grid; place-items:center; flex:none; color:#fff; }
+  .src-logo b { font-size:12px; font-weight:500; letter-spacing:.02em; }
+  .src-add .src-logo, .src-plus { background:#23232b; border:1px dashed #44444f; color:var(--o); font-size:18px; font-weight:500; }
+  .ap-web { margin-top:14px; }
+  .ap-web .ap-row small { color:var(--o); }
+  .ap-web-row { display:grid; grid-template-columns:repeat(6, 1fr); gap:4px; }
+  .ap-web-row > span { display:grid; justify-items:center; gap:5px; min-width:0; }
+  .ap-web-row .src-logo { width:34px; height:34px; border-radius:50%; }
+  .ap-web-row small { width:100%; text-align:center; font-size:8.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .mini-screen.tall { padding:22px 16px 0; font-size:12px; }
+  .ms-bar { display:flex; align-items:center; gap:10px; margin-bottom:16px; font-size:13px; }
+  .ms-bar span { font-size:20px; line-height:1; color:#bdb9c3; }
+  .ms-book { display:flex; gap:12px; align-items:center; margin-bottom:14px; }
+  .ms-book > div:last-child { min-width:0; }
+  .ms-book b { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; font-size:12.5px; font-weight:500; line-height:1.35; }
+  .cv-md { width:58px; height:78px; border-radius:10px; flex:none; display:grid; place-items:center; }
+  .cv-md .cv-wave { margin:0; height:20px; align-items:center; }
+  .ms-select { display:flex; justify-content:space-between; align-items:center; height:38px; padding:0 12px; margin-bottom:10px; border-radius:11px; background:#17171d; border:1px solid #2a2a33; color:#d9d5dd; }
+  .ms-select em { font-style:normal; color:#8e8a94; }
+  .ms-conv { display:flex; gap:10px; align-items:center; padding:10px 12px; margin-bottom:8px; border-radius:12px; background:#1a1416; border:1px solid rgba(247,78,5,.45); }
+  .ms-conv > div { flex:1; }
+  .ms-conv-ic { width:30px; height:30px; border-radius:9px; background:rgba(247,78,5,.16); color:var(--o); display:grid; place-items:center; flex:none; }
+  .ms-conv-ic svg { width:16px; height:16px; }
+  .ms-conv-row { display:flex; justify-content:space-between; }
+  .ms-conv-row strong { color:var(--o); font-weight:500; font-size:11px; }
+  .ms-conv i { position:relative; display:block; height:3px; margin-top:7px; border-radius:3px; background:#2e2e37; overflow:hidden; }
+  .ms-conv i b { position:absolute; top:0; bottom:0; inset-inline-start:0; width:78%; background:var(--o); }
+  .mini-screen.tall .ap-add { margin-top:12px; }
+  .ms-drop { display:grid; justify-items:center; gap:10px; padding:26px 12px 22px; margin-bottom:12px; border-radius:16px; border:1.5px dashed #3a3a46; background:#131318; text-align:center; }
+  .ms-drop-ic { width:42px; height:42px; border-radius:50%; background:var(--o); color:#fff; display:grid; place-items:center; box-shadow:0 8px 18px rgba(247,78,5,.35); }
+  .ms-drop-ic svg { width:20px; height:20px; }
+  .ms-drop b { font-size:13px; }
+  .ft-docx { background:rgba(43,124,233,.18); color:#6aa8ff; }
+  .ft-pdf { background:rgba(229,57,53,.18); color:#ff7a75; }
+  .ft-epub { background:rgba(46,174,96,.18); color:#5fd38f; }
+  .ms-file { display:flex; align-items:center; gap:10px; padding:9px 10px; margin-bottom:8px; border-radius:12px; background:#17171d; }
+  .ms-file b { flex:1; min-width:0; font-weight:500; font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; direction:ltr; text-align:start; }
+  .ms-file strong { color:var(--o); font-weight:500; font-size:11px; }
+  .ms-file em { display:grid; place-items:center; width:18px; height:18px; border-radius:50%; background:rgba(83,209,138,.16); color:#53d18a; flex:none; }
+  .ms-file em svg { width:11px; height:11px; }
+  .ft-badge { width:32px; height:36px; border-radius:7px; display:grid; place-items:center; font-size:9px; font-weight:600; flex:none; }
+
+  /* Why + download card */
+  .why { display:grid; grid-template-columns:1.15fr .85fr; gap:56px; align-items:center; }
+  .checks { display:grid; gap:20px; margin-top:30px; }
+  .check { display:flex; gap:16px; align-items:flex-start; }
+  .check > span { width:30px; height:30px; border-radius:50%; background:var(--o); color:#fff; display:grid; place-items:center; flex:none; margin-top:2px; }
+  .check > span svg { width:16px; height:16px; }
+  .check h3 { font-size:18px; font-weight:600; }
+  .check p { margin-top:4px; font-size:15px; }
+  .dl-card { position:relative; padding:40px 34px 34px; border-radius:30px; background:#fff; border:2px solid rgba(247,78,5,.35); box-shadow:0 30px 60px rgba(90,40,5,.12); text-align:center; }
+  .dl-badge { position:absolute; top:-15px; left:50%; transform:translateX(-50%); padding:6px 16px; border-radius:999px; background:var(--o); color:#fff; font-size:12px; font-weight:700; white-space:nowrap; box-shadow:0 8px 18px rgba(247,78,5,.35); }
+  .dl-card img { width:84px; height:84px; border-radius:22px; margin:6px auto 14px; display:block; box-shadow:0 14px 30px rgba(247,78,5,.3); }
+  .dl-card h3 { font-size:26px; font-weight:700; }
+  .dl-card .dl-sub { margin-top:2px; font-size:15px; }
+  .dl-list { display:grid; gap:10px; margin:24px 0; padding:20px 0; border-top:1px dashed var(--line); border-bottom:1px dashed var(--line); text-align:start; }
+  .dl-list span { display:flex; align-items:center; gap:10px; font-size:15px; font-weight:500; }
+  .dl-list svg { width:18px; height:18px; color:var(--o); flex:none; }
+  .dl-card .stores { justify-content:center; }
+  .dl-card .store-btn { flex:1 1 170px; justify-content:center; }
+  .dl-note { margin-top:18px; font-size:13px; }
+
+  /* Guides */
+  .guides { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:16px; }
+  .guide { display:flex; gap:16px; padding:20px; border-radius:22px; border:1px solid var(--line); background:#fff; text-decoration:none; transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease; }
+  .guide:hover { border-color:rgba(247,78,5,.45); box-shadow:0 16px 36px rgba(70,30,5,.08); transform:translateY(-2px); }
+  .guide > span { width:44px; height:44px; border-radius:14px; background:var(--cream); color:var(--o); display:grid; place-items:center; flex:none; }
+  .guide > span svg { width:22px; height:22px; }
+  .guide h3 { font-size:16px; font-weight:600; line-height:1.35; }
+  .guide p { margin-top:6px; font-size:14px; line-height:1.5; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .tags { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:28px; }
+  .tags b { font-size:14px; color:var(--mut); margin-inline-end:4px; }
+  .tags a { padding:8px 14px; border-radius:999px; background:var(--cream); color:var(--o-deep); font-size:14px; font-weight:500; text-decoration:none; }
+  .tags a:hover { background:#ffe3d1; }
+
+  /* FAQ */
+  .faq { display:grid; grid-template-columns:.8fr 1.2fr; gap:56px; align-items:start; }
+  .faq-side p { margin-top:16px; }
+  .faq-side .more { margin-top:8px; }
+  .faq-list { display:grid; gap:12px; }
+  .faq-list details { border-radius:18px; background:#fff; border:1px solid var(--line); transition:border-color .15s ease; }
+  .faq-list details[open] { border-color:rgba(247,78,5,.4); background:#fffaf6; }
+  .faq-list summary { list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:20px 22px; font-weight:600; font-size:16px; }
+  .faq-list summary::-webkit-details-marker { display:none; }
+  .faq-list summary::after { content:""; width:30px; height:30px; border-radius:50%; background:linear-gradient(var(--o), var(--o)) center / 12px 2px no-repeat, linear-gradient(var(--o), var(--o)) center / 2px 12px no-repeat, var(--cream); flex:none; transition:transform .2s ease; }
+  .faq-list details[open] summary::after { transform:rotate(45deg); }
+  .faq-list details p { padding:0 22px 20px; font-size:15px; }
+
+  /* CTA band */
+  .cta-band { position:relative; overflow:hidden; display:grid; grid-template-columns:1.3fr .7fr; align-items:center; gap:32px; padding:60px; border-radius:36px; background:linear-gradient(120deg, #ff7a2f 0%, #f74e05 50%, #c83a00 100%); color:#fff; }
+  .cta-band::before { content:""; position:absolute; width:520px; height:520px; inset-inline-end:-120px; top:-160px; border-radius:50%; background:radial-gradient(circle, rgba(255,255,255,.22), rgba(255,255,255,0) 65%); }
+  .cta-band > * { position:relative; }
+  .cta-band h2 { color:#fff; font-size:clamp(28px, 3.4vw, 42px); font-weight:700; }
+  .cta-band p { color:rgba(255,255,255,.88); font-size:17px; margin:14px 0 28px; max-width:520px; }
+  .cta-art { justify-self:center; position:relative; width:220px; height:220px; }
+  .cta-art img { width:170px; height:170px; border-radius:42px; transform:rotate(-8deg); box-shadow:0 30px 60px rgba(80,20,0,.4); position:absolute; top:20px; inset-inline-start:25px; }
+  .cta-art .cv-wave { position:absolute; bottom:6px; inset-inline-end:-10px; height:56px; gap:5px; }
+  .cta-art .cv-wave i { width:6px; border-radius:4px; }
+
+  /* Footer */
+  .ft { margin-top:0; padding:64px 0 32px; text-align:start; font-size:14px; color:var(--mut); background:#fbf6f2; border-top:1px solid var(--line); }
+  .ft-grid { display:grid; grid-template-columns:1.5fr 1fr 1fr 1fr; gap:40px; }
+  .ft .brand { color:var(--ink); }
+  .ft p { font-size:14px; margin-top:14px; max-width:340px; }
+  .ft h3 { font-size:13px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:#3a332d; margin-bottom:14px; }
+  :lang(ar) .ft h3, :lang(hi) .ft h3 { letter-spacing:0; }
+  .ft-links { display:grid; gap:10px; }
+  .ft-links a { text-decoration:none; color:var(--mut); font-size:14px; }
+  .ft-links a:hover { color:var(--o); }
+  .ft .stores { flex-direction:column; }
+  .ft .store-btn { height:50px; min-width:0; width:180px; }
+  .ft .store-btn b { font-size:16px; }
+  .ft-bottom { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-top:48px; padding-top:22px; border-top:1px solid var(--line); font-size:13px; color:var(--mut); }
+  .ft-bottom a { color:var(--mut); }
+
+  @media (max-width:1080px) {
+    .stage .phone.back { inset-inline-start:-30px; }
+  }
+  @media (max-width:960px) {
+    .hd-links { display:none; }
+    .hero-grid, .dyk, .why, .faq, .cta-band { grid-template-columns:1fr; }
+    .hero { padding-top:36px; }
+    .hero-copy { text-align:center; }
+    .hero .lead { margin:0 auto; }
+    .hero .stores, .hero-note { justify-content:center; }
+    .stage { max-width:560px; width:100%; margin:0 auto; }
+    .dyk { padding:40px 28px; gap:36px; }
+    .dyk-visual { order:2; }
+    .steps { grid-template-columns:1fr; max-width:520px; margin:0 auto; }
+    .media-grid { grid-template-columns:1fr; max-width:520px; margin:0 auto; }
+    .guides { grid-template-columns:1fr 1fr; }
+    .cta-band { padding:44px 32px; text-align:center; }
+    .cta-band p { margin-inline:auto; }
+    .cta-band .stores { justify-content:center; }
+    .cta-art { display:none; }
+    .ft-grid { grid-template-columns:1fr 1fr; }
+  }
+  @media (max-width:640px) {
+    .c { padding:0 18px; }
+    .hd .c { height:64px; gap:12px; }
+    .brand span { display:none; }
+    .lang summary span { display:none; }
+    .sec { padding:64px 0; }
+    .sec-head { flex-direction:column; align-items:flex-start; }
+    .stage { height:560px; }
+    .stage .phone.back { display:none; }
+    .stage .phone.front { inset-inline-end:auto; left:50%; margin-left:-145px; }
+    .float.f1 { top:20px; left:0; }
+    .float.f2 { bottom:40px; right:0; left:auto; }
+    .float .fbar { width:110px; }
+    .feat-grid, .guides { grid-template-columns:1fr; }
+    .media-copy { padding:30px 24px 22px; }
+    .media-copy h3 { font-size:22px; }
+    .mini-phone.tall { width:270px; height:400px; }
+    .rail { grid-auto-columns:150px; gap:14px; }
+    .store-btn { min-width:0; flex:1 1 150px; padding:0 12px; gap:8px; }
+    .store-btn b { font-size:16px; }
+    .guide:nth-child(n+6) { display:none; }
+    .hero h1 { font-size:40px; }
+    .ft-grid { grid-template-columns:1fr; }
+  }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .sc-cover, .step, .guide, .store-btn { transition:none; } }
+`;
+
 function localizedHomeHtml(lang) {
   const l = labels[lang];
+  const ui = homeUi[lang];
+  const p = ui.phone;
   const homeImage = homeImages[lang];
   const copy = homeCopy[lang];
   const title = copy.title;
   const description = copy.description;
   const keywords = copy.keywords;
   const canonical = `${siteUrl}/${lang}/`;
-  const guideTitle = copy.guideTitle;
-  const guideSub = copy.guideSub;
-  const appTitle = copy.appTitle;
-  const appText = copy.appText;
-  const seoText = copy.seoText;
-  const trustChips = copy.trustChips;
-  const workflowItems = copy.workflowItems;
-  const painItems = copy.painItems;
   const searchLinks = copy.searchLinks;
-  const homeFaq = copy.homeFaq;
+  const homeFaq = [...copy.homeFaq, ui.fileFaq];
+  const stories = homeStories(lang, 12);
+  const guides = homeGuideTopics(lang, 9);
+  const steps = stepScreens(lang, stories);
+  const whyItems = [...copy.painItems, ui.extraWhy];
+  const featIcons = [homeIcons.headphones, homeIcons.speed, homeIcons.moon, homeIcons.download];
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -8573,234 +9841,254 @@ ${jsonScript({
 })}
 ${jsonScript(faqSchema)}
 ${analyticsTags}
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" />
 <link rel="stylesheet" href="${stylesheetHref("../assets/seo.css")}" />
-<style>
-  body { background:#fff7f0; }
-  .home-wrap { max-width:1180px; }
-  .home-nav { align-items:center; justify-content:space-between; margin-bottom:18px; }
-  .home-brand { display:flex; align-items:center; gap:12px; color:var(--ink); text-decoration:none; font-weight:900; }
-  .home-brand img { width:44px; height:44px; border-radius:12px; box-shadow:0 10px 24px rgba(247,78,5,.24); }
-  .home-actions { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
-  .hero-shell {
-    overflow:hidden;
-    border:1px solid rgba(247,78,5,.18);
-    border-radius:8px;
-    background:#fff;
-    box-shadow:0 28px 70px rgba(94,42,8,.14);
-  }
-  .hero-shell picture, .hero-shell img { display:block; width:100%; height:auto; }
-  .trust-strip {
-    display:flex;
-    flex-wrap:wrap;
-    gap:10px;
-    margin:16px 0 26px;
-  }
-  .trust-strip span {
-    display:inline-flex;
-    align-items:center;
-    min-height:34px;
-    padding:7px 12px;
-    border:1px solid rgba(247,78,5,.18);
-    border-radius:999px;
-    background:rgba(255,255,255,.82);
-    color:#5b3425;
-    font-size:13px;
-    font-weight:800;
-  }
-  .visually-hidden {
-    position:absolute;
-    width:1px;
-    height:1px;
-    padding:0;
-    margin:-1px;
-    overflow:hidden;
-    clip:rect(0,0,0,0);
-    white-space:nowrap;
-    border:0;
-  }
-  .home-links {
-    display:grid;
-    grid-template-columns:repeat(3,minmax(0,1fr));
-    gap:12px;
-    margin:16px 0 24px;
-  }
-  .home-links a {
-    position:relative;
-    min-height:86px;
-    padding:18px 18px 17px;
-    border:1px solid rgba(247,78,5,.18);
-    background:rgba(255,255,255,.82);
-    box-shadow:0 14px 34px rgba(94,42,8,.08);
-  }
-  .home-links a::after {
-    content:"";
-    position:absolute;
-    right:18px;
-    top:22px;
-    width:8px;
-    height:8px;
-    border-top:2px solid var(--accent);
-    border-right:2px solid var(--accent);
-    transform:rotate(45deg);
-    opacity:.72;
-  }
-  .home-links span { max-width:82%; }
-  .home-section {
-    margin:34px 0;
-  }
-  .home-section h2 {
-    max-width:760px;
-    margin-top:8px;
-  }
-  .home-section > p {
-    max-width:820px;
-    color:var(--muted);
-    font-size:17px;
-  }
-  .feature-grid {
-    display:grid;
-    grid-template-columns:repeat(3,minmax(0,1fr));
-    gap:12px;
-    margin-top:16px;
-  }
-  .feature-grid > div {
-    min-height:156px;
-    padding:20px;
-    border:1px solid rgba(247,78,5,.16);
-    border-radius:8px;
-    background:rgba(255,255,255,.88);
-    box-shadow:0 14px 34px rgba(94,42,8,.07);
-  }
-  .feature-grid h3 {
-    margin:0 0 8px;
-    font-size:18px;
-  }
-  .feature-grid p {
-    margin:0;
-    color:var(--muted);
-    line-height:1.55;
-  }
-  .search-grid {
-    display:flex;
-    flex-wrap:wrap;
-    gap:10px;
-    margin-top:16px;
-  }
-  .search-grid a {
-    display:inline-flex;
-    min-height:36px;
-    align-items:center;
-    padding:7px 12px;
-    border:1px solid rgba(247,78,5,.2);
-    border-radius:8px;
-    background:#fff;
-    color:var(--accent);
-    font-size:14px;
-    font-weight:800;
-    text-decoration:none;
-  }
-  .faq-list {
-    display:grid;
-    gap:12px;
-    margin-top:16px;
-  }
-  .faq-list details {
-    border:1px solid rgba(247,78,5,.16);
-    border-radius:8px;
-    background:#fff;
-    padding:16px 18px;
-  }
-  .faq-list summary {
-    cursor:pointer;
-    color:var(--ink);
-    font-weight:900;
-  }
-  .faq-list p {
-    margin:10px 0 0;
-    color:var(--muted);
-  }
-  .home-footer { margin-top:38px; }
-  @media (max-width:760px) {
-    .home-links { grid-template-columns:1fr; }
-    .feature-grid { grid-template-columns:1fr; }
-  }
-</style>${rtlStyleTag(lang)}
+<style>${homeCss}</style>${rtlStyleTag(lang)}
 </head>
-<body>
-  <div class="wrap home-wrap">
-    <nav class="nav home-nav">
-      <a class="home-brand" href="./"><img src="..${appIcon.src}" width="${appIcon.width}" height="${appIcon.height}" alt="" /><span>Watt Audio</span></a>
-      <div class="home-actions">
-        ${siteLanguages.filter((other) => other !== lang).map((other) => `<a href="../${other}/">${labels[other].languageName}</a>`).join("\n        ")}
+<body class="hp">
+  <header class="hd">
+    <div class="c">
+      <a class="brand" href="./"><img src="..${appIcon.src}" width="${appIcon.width}" height="${appIcon.height}" alt="" /><span>Watt Audio</span></a>
+      <nav class="hd-links" aria-label="${escapeHtml(copy.pagesLabel)}">
+        <a href="#how">${escapeHtml(ui.howEyebrow)}</a>
+        <a href="articles/">${escapeHtml(l.guides)}</a>
+        <a href="../about.html">${escapeHtml(ui.aboutNav)}</a>
+        <a href="../support.html">${escapeHtml(l.support)}</a>
+      </nav>
+      <div class="hd-right">
+        <details class="lang">
+          <summary aria-label="${escapeHtml(ui.footerLang)}">${homeIcons.globe}<span>${escapeHtml(l.languageName)}</span></summary>
+          <div class="lang-list">
+            ${siteLanguages.map((other) => `<a href="../${other}/" hreflang="${labels[other].hreflang}" lang="${labels[other].htmlLang}"${other === lang ? ` aria-current="page"` : ""}>${escapeHtml(labels[other].languageName)}</a>`).join("\n            ")}
+          </div>
+        </details>
         ${downloadButtonLinks(lang)}
       </div>
-    </nav>
-
-    <section class="hero-shell" aria-label="Watt Audio">
-      <picture>
-        <source media="(max-width: 760px)" srcset="..${homeImage.mobile}" width="${homeImage.mobileWidth}" height="${homeImage.mobileHeight}" />
-        <source media="(max-width: 1440px)" srcset="..${homeImage.desktop}" width="${homeImage.desktopWidth}" height="${homeImage.desktopHeight}" />
-        <img
-          src="..${homeImage.desktop}"
-          width="${homeImage.desktopWidth}"
-          height="${homeImage.desktopHeight}"
-          alt="${homeImage.alt}"
-          fetchpriority="high"
-          decoding="async" />
-      </picture>
-    </section>
-    <div class="trust-strip" aria-label="${escapeHtml(copy.trustLabel)}">
-      ${trustChips.map((chip) => `<span>${escapeHtml(chip)}</span>`).join("\n      ")}
     </div>
+  </header>
 
-    <main>
-      <h1 class="visually-hidden">${appTitle}</h1>
-      <p class="visually-hidden">${appText} ${seoText}</p>
-      <section class="home-section">
-        <div class="eyebrow">${escapeHtml(copy.heroEyebrow)}</div>
-        <h2>${escapeHtml(copy.heroHeading)}</h2>
-        <p>${escapeHtml(copy.heroText)}</p>
-        <div class="feature-grid">
-          ${workflowItems.map(([heading, text]) => `<div><h3>${escapeHtml(heading)}</h3><p>${escapeHtml(text)}</p></div>`).join("\n          ")}
+  <main>
+    <section class="hero">
+      <div class="c hero-grid">
+        <div class="hero-copy">
+          <span class="pill"><i></i>${escapeHtml(ui.heroBadge)}</span>
+          <h1>${escapeHtml(ui.heroTitleA)} <span>${escapeHtml(ui.heroTitleB)}</span></h1>
+          <p class="lead">${escapeHtml(ui.heroText)}</p>
+          <p class="visually-hidden">${escapeHtml(copy.appTitle)}. ${escapeHtml(copy.appText)} ${escapeHtml(copy.seoText)}</p>
+          ${storeButtons(lang)}
+          <div class="hero-note" aria-label="${escapeHtml(copy.trustLabel)}">
+            <span>${homeIcons.check}${escapeHtml(ui.heroNote)}</span>
+            ${copy.trustChips.slice(1, 4).map((chip) => `<span>${homeIcons.check}${escapeHtml(chip)}</span>`).join("\n            ")}
+          </div>
         </div>
-      </section>
-      <section class="home-section">
-        <div class="eyebrow">${escapeHtml(copy.whyEyebrow)}</div>
-        <h2>${escapeHtml(copy.whyHeading)}</h2>
-        <div class="feature-grid">
-          ${painItems.map(([heading, text]) => `<div><h3>${escapeHtml(heading)}</h3><p>${escapeHtml(text)}</p></div>`).join("\n          ")}
+        <div class="stage" aria-hidden="true">
+          <div class="phone back">${playerScreen(lang, stories[1] || stories[0])}</div>
+          <div class="phone front">${libraryScreen(lang, stories)}</div>
+          <div class="float f1"><span class="fi">${homeIcons.headphones}</span><div>${escapeHtml(p.converting)}<span class="fbar"><b></b></span></div></div>
+          <div class="float f2"><span class="fi">${homeIcons.moon}</span><div>${escapeHtml(p.sleepChip)}</div></div>
         </div>
-      </section>
-      <nav class="article-list home-links" aria-label="${escapeHtml(copy.pagesLabel)}">
-        <a href="articles/">${guideTitle}<span>${guideSub}</span></a>
-        <a href="../about.html">${escapeHtml(copy.aboutTitle)}<span>${escapeHtml(copy.aboutSub)}</span></a>
-        <a href="../support.html">${l.support}<span>${escapeHtml(copy.supportSub)}</span></a>
-      </nav>${searchLinks.length ? `
-      <section class="home-section">
-        <div class="eyebrow">${escapeHtml(copy.searchesEyebrow)}</div>
-        <h2>${escapeHtml(copy.searchesHeading)}</h2>
-        <div class="search-grid">
+      </div>
+    </section>
+
+    <section class="sec sec-media" aria-labelledby="media-h">
+      <div class="c">
+        <div class="sec-head center">
+          <div>
+            <span class="eyebrow">${escapeHtml(ui.mediaEyebrow)}</span>
+            <h2 class="h2" id="media-h">${escapeHtml(ui.mediaHeading)}</h2>
+            <p class="sub">${escapeHtml(ui.mediaText)}</p>
+          </div>
+        </div>
+        <div class="media-grid">
+          ${[[sourcesScreen(lang), ui.sourcesCard], [convertScreen(lang, stories), ui.mediaCards[0]], [fileScreen(lang), ui.mediaCards[1]]].map(([screen, [heading, text]]) => `<article class="media-card">
+            <div class="media-copy"><h3>${escapeHtml(heading)}</h3><p>${escapeHtml(text)}</p></div>
+            <div class="media-art" aria-hidden="true"><div class="mini-phone tall">${screen}</div></div>
+          </article>`).join("\n          ")}
+        </div>
+      </div>
+    </section>
+${stories.length ? `
+    <section class="sec" aria-labelledby="stories-h">
+      <div class="c">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">${escapeHtml(ui.storiesEyebrow)}</span>
+            <h2 class="h2" id="stories-h">${escapeHtml(ui.storiesHeading)}</h2>
+            <p class="sub">${escapeHtml(ui.storiesText)}</p>
+          </div>
+          <div class="sec-tools">
+            <a class="more" href="articles/">${escapeHtml(ui.seeMore)}${homeIcons.arrow}</a>
+            <button class="rail-btn prev" type="button" data-rail="stories" data-dir="-1" aria-label="${escapeHtml(ui.prev)}">${homeIcons.arrow}</button>
+            <button class="rail-btn next" type="button" data-rail="stories" data-dir="1" aria-label="${escapeHtml(ui.next)}">${homeIcons.arrow}</button>
+          </div>
+        </div>
+        <div class="rail" id="rail-stories">
+          ${stories.map((topic) => {
+            const genreLabel = storyGenreOf(topic).label[lang];
+            return `<a class="sc" href="articles/${topic.slug}.html">
+            <div class="cover sc-cover" style="${coverStyle(topic)}"><em>${escapeHtml(genreLabel)}</em><span class="cv-play">${homeIcons.playSolid}</span><span>${escapeHtml(topic.storyTitle)}</span></div>
+            <h3>${escapeHtml(topic.storyTitle)}</h3>
+            <p>${escapeHtml(ui.guideTag)}</p>
+          </a>`;
+          }).join("\n          ")}
+        </div>
+      </div>
+    </section>` : ""}
+
+    <section class="c" aria-labelledby="dyk-h">
+      <div class="dyk">
+        <div class="dyk-visual" aria-hidden="true">
+          <div class="phone">${playerScreen(lang, stories[0])}</div>
+        </div>
+        <div>
+          <span class="eyebrow">${escapeHtml(ui.dykEyebrow)}</span>
+          <h2 class="h2" id="dyk-h">${escapeHtml(ui.dykHeading)}</h2>
+          <p class="sub">${escapeHtml(ui.dykText)}</p>
+          <div class="feat-grid">
+            ${ui.playerFeatures.map(([heading, text], index) => `<div class="feat"><span class="fi">${featIcons[index]}</span><h3>${escapeHtml(heading)}</h3><p>${escapeHtml(text)}</p></div>`).join("\n            ")}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="how" aria-labelledby="how-h">
+      <div class="c">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">${escapeHtml(ui.howEyebrow)}</span>
+            <h2 class="h2" id="how-h">${escapeHtml(ui.howHeading)}</h2>
+            <p class="sub">${escapeHtml(copy.heroText)}</p>
+          </div>
+        </div>
+        <div class="steps">
+          ${copy.workflowItems.map(([heading, text], index) => `<article class="step">
+            <div class="step-art" aria-hidden="true"><div class="mini-phone">${steps[index]}</div></div>
+            <div class="step-body"><span class="step-num">${escapeHtml(ui.stepLabel)} ${index + 1}</span><h3>${escapeHtml(heading)}</h3><p>${escapeHtml(text)}</p></div>
+          </article>`).join("\n          ")}
+        </div>
+      </div>
+    </section>
+
+    <section class="c" id="download" aria-labelledby="why-h">
+      <div class="why">
+        <div>
+          <span class="eyebrow">${escapeHtml(copy.whyEyebrow)}</span>
+          <h2 class="h2" id="why-h">${escapeHtml(ui.whyHeading)}</h2>
+          <div class="checks">
+            ${whyItems.map(([heading, text]) => `<div class="check"><span>${homeIcons.check}</span><div><h3>${escapeHtml(heading)}</h3><p>${escapeHtml(text)}</p></div></div>`).join("\n            ")}
+          </div>
+        </div>
+        <div class="dl-card">
+          <span class="dl-badge">${escapeHtml(ui.cardBadge)}</span>
+          <img src="../assets/icons/app-icon-144.webp" width="144" height="144" alt="Watt Audio" loading="lazy" />
+          <h3>Watt Audio</h3>
+          <p class="dl-sub">${escapeHtml(ui.cardSub)} · ${escapeHtml(ui.cardPlatforms)}</p>
+          <div class="dl-list">
+            ${ui.playerFeatures.map(([heading]) => `<span>${homeIcons.check}${escapeHtml(heading)}</span>`).join("\n            ")}
+          </div>
+          ${storeButtons(lang)}
+          <p class="dl-note">${escapeHtml(ui.cardText)}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="guides-h">
+      <div class="c">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">${escapeHtml(copy.popularEyebrow)}</span>
+            <h2 class="h2" id="guides-h">${escapeHtml(copy.popularHeading)}</h2>
+          </div>
+          <div class="sec-tools"><a class="more" href="articles/">${escapeHtml(ui.allGuides)}${homeIcons.arrow}</a></div>
+        </div>
+        <div class="guides">
+          ${guides.map((topic) => `<a class="guide" href="articles/${topic.slug}.html"><span>${topic.kind === "story-title" ? homeIcons.headphones : homeIcons.book}</span><div><h3>${escapeHtml(topic[lang].title)}</h3><p>${escapeHtml(topic[lang].description)}</p></div></a>`).join("\n          ")}
+        </div>${searchLinks.length ? `
+        <div class="tags">
+          <b>${escapeHtml(copy.searchesEyebrow)}:</b>
           ${searchLinks.map(([label, href]) => `<a href="${href}">${escapeHtml(label)}</a>`).join("\n          ")}
-        </div>
-      </section>` : ""}
-      <section aria-label="${escapeHtml(copy.popularLabel)}">
-        <div class="eyebrow">${escapeHtml(copy.popularEyebrow)}</div>
-        <h2>${escapeHtml(copy.popularHeading)}</h2>
-        <div class="article-list home-links">
-          ${popularGuideLinks(lang, "articles/")}
-        </div>
-      </section>
-      <section class="home-section">
-        <div class="eyebrow">FAQ</div>
-        <h2>${escapeHtml(copy.faqHeading)}</h2>
-        <div class="faq-list">
-          ${homeFaq.map(([question, answer]) => `<details><summary>${escapeHtml(question)}</summary><p>${escapeHtml(answer)}</p></details>`).join("\n          ")}
-        </div>
-      </section>
-    </main>
+        </div>` : ""}
+      </div>
+    </section>
 
-    <footer class="home-footer">© 2026 Watt Audio</footer>
-  </div>
+    <section class="c" aria-labelledby="faq-h">
+      <div class="faq">
+        <div class="faq-side">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="h2" id="faq-h">${escapeHtml(copy.faqHeading)}</h2>
+          <p>${escapeHtml(ui.faqMore)}</p>
+          <a class="more" href="../support.html">${escapeHtml(ui.contactSupport)}${homeIcons.arrow}</a>
+        </div>
+        <div class="faq-list">
+          ${homeFaq.map(([question, answer], index) => `<details${index === 0 ? " open" : ""}><summary>${escapeHtml(question)}</summary><p>${escapeHtml(answer)}</p></details>`).join("\n          ")}
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="c">
+        <div class="cta-band">
+          <div>
+            <h2>${escapeHtml(ui.ctaHeading)}</h2>
+            <p>${escapeHtml(ui.ctaText)}</p>
+            ${storeButtons(lang, "light")}
+          </div>
+          <div class="cta-art" aria-hidden="true">
+            <img src="../assets/icons/app-icon-144.webp" width="144" height="144" alt="" loading="lazy" />
+            <i class="cv-wave">${waveBars(7, 1.6)}</i>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ft">
+    <div class="c">
+      <div class="ft-grid">
+        <div>
+          <a class="brand" href="./"><img src="..${appIcon.src}" width="${appIcon.width}" height="${appIcon.height}" alt="" loading="lazy" /><span>Watt Audio</span></a>
+          <p>${escapeHtml(ui.footerAbout)}</p>
+        </div>
+        <div>
+          <h3>${escapeHtml(ui.footerQuick)}</h3>
+          <div class="ft-links">
+            <a href="articles/">${escapeHtml(copy.guideTitle)}</a>
+            <a href="../about.html">${escapeHtml(copy.aboutTitle)}</a>
+            <a href="../support.html">${escapeHtml(l.support)}</a>
+            <a href="../privacy.html">${escapeHtml(l.privacy)}</a>
+          </div>
+        </div>
+        <div>
+          <h3>${escapeHtml(ui.footerApp)}</h3>
+          ${storeButtons(lang)}
+        </div>
+        <div>
+          <h3>${escapeHtml(ui.footerLang)}</h3>
+          <div class="ft-links">
+            ${siteLanguages.map((other) => `<a href="../${other}/" hreflang="${labels[other].hreflang}" lang="${labels[other].htmlLang}">${escapeHtml(labels[other].languageName)}</a>`).join("\n            ")}
+          </div>
+        </div>
+      </div>
+      <div class="ft-bottom"><span>© 2026 Watt Audio</span><a href="../privacy.html">${escapeHtml(l.privacy)}</a></div>
+    </div>
+  </footer>
+  <script>
+    document.querySelectorAll("[data-rail]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var rail = document.getElementById("rail-" + button.getAttribute("data-rail"));
+        if (!rail) return;
+        var dir = Number(button.getAttribute("data-dir")) * (document.documentElement.dir === "rtl" ? -1 : 1);
+        rail.scrollBy({ left: dir * rail.clientWidth * 0.8, behavior: "smooth" });
+      });
+    });
+    document.addEventListener("click", function (event) {
+      document.querySelectorAll("details.lang[open]").forEach(function (menu) {
+        if (!menu.contains(event.target)) menu.removeAttribute("open");
+      });
+    });
+  </script>
 </body>
 </html>
 `;
