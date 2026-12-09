@@ -124,18 +124,27 @@
   .hero-note span { display:inline-flex; align-items:center; gap:7px; font-size:14px; font-weight:500; color:#4f463f; }
   .hero-note svg { width:18px; height:18px; padding:3px; border-radius:50%; background:var(--o); color:#fff; }
   .stage { position:relative; height:640px; }
+  /* Desktop: keep hero + source strip inside the first viewport. */
+  @media (min-width:961px) {
+    .hero { padding:40px 0 16px; }
+    .hero h1 { margin:18px 0 18px; font-size:clamp(44px, 5vw, 70px); }
+    .hero .lead { font-size:19px; }
+    .hero .stores { margin-top:24px; }
+    .hero-note { margin-top:20px; }
+    .stage { zoom:.92; width:560px; max-width:100%; margin-inline:auto; }
+    .mq { padding-top:0; }
+  }
+  @media (min-width:961px) and (max-height:820px) {
+    .hero { padding-top:28px; }
+    .hero h1 { font-size:clamp(40px, 4.2vw, 58px); margin:12px 0 12px; }
+    .hero .lead { font-size:17px; }
+    .stage { zoom:.78; }
+    .mq-band { padding:18px 0; }
+  }
   .stage::before { content:""; position:absolute; inset:60px 20px 40px; border-radius:50%; background:radial-gradient(circle at 50% 45%, rgba(247,78,5,.32), rgba(247,78,5,0) 68%); filter:blur(8px); }
   .stage .phone.front { position:absolute; top:18px; inset-inline-end:36px; z-index:2; }
   .stage .phone.back { position:absolute; top:84px; inset-inline-start:4px; z-index:1; transform:rotate(-7deg) scale(.86); transform-origin:center; }
   [dir="rtl"] .stage .phone.back { transform:rotate(7deg) scale(.86); }
-  .float { position:absolute; z-index:3; display:flex; align-items:center; gap:12px; padding:12px 16px; border-radius:18px; background:#fff; box-shadow:0 20px 44px rgba(70,30,5,.18); font-size:13px; font-weight:500; color:var(--ink); }
-  .float small { display:block; font-weight:500; color:var(--mut); font-size:12px; }
-  .float .fi { width:38px; height:38px; border-radius:12px; display:grid; place-items:center; background:var(--cream); color:var(--o); flex:none; }
-  .float .fi svg { width:20px; height:20px; }
-  .float .fbar { display:block; width:150px; height:6px; margin-top:6px; border-radius:6px; background:#f3e6dc; overflow:hidden; }
-  .float .fbar b { display:block; width:78%; height:100%; background:linear-gradient(90deg, #ff8a3d, var(--o)); border-radius:6px; }
-  .float.f1 { top:26px; inset-inline-start:0; }
-  .float.f2 { bottom:0; inset-inline-start:20px; }
 
   /* Phone mockup */
   .phone { width:290px; height:600px; padding:11px; border-radius:48px; background:linear-gradient(145deg, #2b2b30, #0b0b0d); box-shadow:0 50px 90px rgba(80,30,0,.28), 0 0 0 1.5px #3a3a40 inset; }
@@ -279,6 +288,15 @@
   .sec-media { padding-bottom:24px; }
   .sec-head.center { justify-content:center; text-align:center; }
   .sec-head.center .sub { margin-inline:auto; }
+  .mq { padding:8px 0 24px; }
+  .mq-label { text-align:center; font-size:13px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--mut); margin:0 0 14px; }
+  .mq-band { display:flex; overflow:hidden; direction:ltr; background:#f8ead6; padding:26px 0; -webkit-mask-image:linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image:linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+  .mq-track { display:flex; flex:none; align-items:center; gap:64px; margin:0; padding:0 32px; list-style:none; animation:mq-scroll 140s linear infinite; }
+  .mq-band:hover .mq-track { animation-play-state:paused; }
+  .mq-track li { display:flex; align-items:center; gap:12px; flex:none; margin:0; padding:0; }
+  .mq-track img { width:32px; height:32px; border-radius:8px; background:#fff; object-fit:contain; filter:saturate(.85); }
+  .mq-track span { font-size:22px; font-weight:600; color:#3d342c; white-space:nowrap; letter-spacing:-.01em; }
+  @keyframes mq-scroll { to { transform:translateX(-100%); } }
   .media-grid { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:20px; }
   .media-card { margin:0; padding:0; display:flex; flex-direction:column; border-radius:32px; border:0; overflow:hidden; background:linear-gradient(165deg, #fff4ea 0%, #ffe0c9 100%); }
   .media-card:nth-child(1) { background:linear-gradient(165deg, #eef8f3 0%, #d3efe1 100%); }
@@ -291,18 +309,35 @@
   .ms-search { display:flex; align-items:center; gap:8px; height:38px; padding:0 12px; margin-bottom:14px; border-radius:11px; background:#17171d; border:1px solid #2a2a33; color:#8e8a94; }
   .ms-search svg { width:15px; height:15px; flex:none; }
   .ms-search span { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .src-grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; }
-  .src-tile { display:grid; justify-items:center; gap:7px; padding:12px 4px 10px; border-radius:12px; background:#15151a; text-align:center; min-width:0; }
-  .src-tile small { display:block; width:100%; font-size:10px; color:#c9c5cf; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .src-logo { width:36px; height:36px; border-radius:11px; display:grid; place-items:center; flex:none; color:#fff; }
-  .src-logo b { font-size:12px; font-weight:500; letter-spacing:.02em; }
-  .src-add .src-logo, .src-plus { background:#23232b; border:1px dashed #44444f; color:var(--o); font-size:18px; font-weight:500; }
-  .ap-web { margin-top:14px; }
-  .ap-web .ap-row small { color:var(--o); }
-  .ap-web-row { display:grid; grid-template-columns:repeat(6, 1fr); gap:4px; }
-  .ap-web-row > span { display:grid; justify-items:center; gap:5px; min-width:0; }
-  .ap-web-row .src-logo { width:34px; height:34px; border-radius:50%; }
-  .ap-web-row small { width:100%; text-align:center; font-size:8.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .src-logo { width:36px; height:36px; border-radius:11px; display:grid; place-items:center; flex:none; background:#fff; overflow:hidden; }
+  .src-logo img { width:70%; height:70%; object-fit:contain; }
+  .ex-head { display:flex; align-items:center; justify-content:space-between; margin:4px 2px 12px; }
+  .ex-head b { font-size:19px; }
+  .ex-count { padding:4px 10px; border-radius:999px; background:rgba(247,78,5,.16); color:#ff8a4c; font-size:11px; font-weight:500; }
+  .ph-screen .ms-search { margin-bottom:12px; }
+  .ex-chips { display:flex; gap:6px; margin-bottom:16px; overflow:hidden; }
+  .ex-chips span { padding:5px 11px; border-radius:999px; background:#1c1c23; border:1px solid #2a2a33; color:#c9c5cf; font-size:10.5px; white-space:nowrap; }
+  .ex-chips span.on { background:var(--o); border-color:var(--o); color:#fff; }
+  .ex-grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:14px 6px; }
+  .ex-tile { display:grid; justify-items:center; gap:6px; min-width:0; }
+  .ex-tile .src-logo { width:46px; height:46px; border-radius:14px; box-shadow:0 4px 12px rgba(0,0,0,.35); }
+  .ex-tile small { width:100%; text-align:center; font-size:9.5px; color:#c9c5cf; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin:0; }
+  .ex-more .src-logo { background:#23232b; border:1px dashed #4a4a56; color:#ff8a4c; font-size:12px; font-weight:600; }
+  .br-url { display:flex; align-items:center; gap:10px; margin-bottom:16px; color:#bdb9c3; }
+  .br-url > span { font-size:18px; }
+  .br-url > div { flex:1; display:flex; align-items:center; gap:7px; height:32px; padding:0 10px; border-radius:10px; background:#1c1c23; min-width:0; }
+  .br-url em { font-style:normal; font-size:11px; color:#d9d5dd; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; direction:ltr; }
+  .br-fav { width:16px; height:16px; border-radius:4px; background:#fff; display:grid; place-items:center; overflow:hidden; flex:none; }
+  .br-fav img { width:100%; height:100%; object-fit:contain; }
+  .br-story { display:flex; gap:12px; margin-bottom:12px; }
+  .br-story > div:last-child { flex:1; min-width:0; display:grid; align-content:start; gap:8px; }
+  .br-story b { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; font-size:12.5px; font-weight:500; line-height:1.35; }
+  .br-story i { display:block; height:6px; width:60%; border-radius:4px; background:#26262e; }
+  .br-story i + i { width:40%; }
+  .br-line { display:grid; gap:6px; padding:10px 0; border-bottom:1px solid #1d1d24; }
+  .br-line b { display:block; height:6px; border-radius:4px; background:#24242c; }
+  .br-line b + b { width:65%; background:#1c1c23; }
+  .mini-screen.tall .br-import { margin-top:16px; }
   .mini-screen.tall { padding:22px 16px 0; font-size:12px; }
   .ms-bar { display:flex; align-items:center; gap:10px; margin-bottom:16px; font-size:13px; }
   .ms-bar span { font-size:20px; line-height:1; color:#bdb9c3; }
@@ -357,6 +392,30 @@
   .dl-note { margin-top:18px; font-size:13px; }
 
   /* Guides */
+  .rv-stats { display:flex; flex-wrap:wrap; gap:16px; margin:-8px 0 28px; }
+  .rv-stat { display:grid; grid-template-columns:auto auto; grid-template-areas:"logo num" "logo stars" "meta meta"; column-gap:14px; row-gap:2px; align-items:center; justify-items:start; padding:18px 26px; border-radius:22px; background:#fff; border:1px solid var(--line); text-decoration:none; color:var(--ink); transition:border-color .15s ease, box-shadow .15s ease; }
+  .rv-stat:hover { border-color:rgba(247,78,5,.45); box-shadow:0 16px 36px rgba(70,30,5,.08); }
+  .rv-stat .rv-logo { grid-area:logo; width:44px; height:44px; border-radius:14px; background:var(--cream); display:grid; place-items:center; }
+  .rv-stat .rv-logo svg { width:24px; height:24px; }
+  .rv-stat b { grid-area:num; font-size:30px; font-weight:700; line-height:1; }
+  .rv-stat .stars { grid-area:stars; }
+  .rv-stat small { grid-area:meta; margin-top:10px; font-size:13px; color:var(--mut); }
+  .stars { display:inline-flex; gap:2px; color:#ffb400; }
+  .stars svg { width:16px; height:16px; }
+  .rv-rail { grid-auto-columns:340px; gap:18px; padding:6px 2px 24px; }
+  .rv-card { margin:0; scroll-snap-align:start; display:flex; flex-direction:column; gap:18px; padding:26px; border-radius:24px; background:#fff; border:1px solid var(--line); }
+  .rv-top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .rv-store { display:inline-flex; align-items:center; gap:6px; font-size:12px; font-weight:500; color:var(--mut); }
+  .rv-store svg { width:14px; height:14px; }
+  .rv-card blockquote { margin:0; flex:1; font-size:16px; line-height:1.6; color:var(--ink); text-align:start; }
+  .rv-card blockquote b { display:block; margin-bottom:6px; font-weight:600; }
+  .rv-card blockquote p { margin:0; color:#3b2f28; }
+  .rv-card blockquote p::before { content:"“"; } .rv-card blockquote p::after { content:"”"; }
+  .rv-card figcaption { display:flex; align-items:center; gap:12px; padding-top:18px; border-top:1px dashed var(--line); }
+  .rv-avatar { width:40px; height:40px; border-radius:50%; background:linear-gradient(135deg, #ff8a3d, #f74e05); color:#fff; display:grid; place-items:center; font-weight:600; flex:none; }
+  .rv-card figcaption b { display:block; font-size:15px; font-weight:600; }
+  .rv-card figcaption small { display:block; font-size:13px; color:var(--mut); }
+  .rv-sec p.rv-note { margin-top:8px; text-align:start; font-size:13px; color:var(--mut); }
   .guides { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:16px; }
   .guide { display:flex; gap:16px; padding:20px; border-radius:22px; border:1px solid var(--line); background:#fff; text-decoration:none; transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease; }
   .guide:hover { border-color:rgba(247,78,5,.45); box-shadow:0 16px 36px rgba(70,30,5,.08); transform:translateY(-2px); }
@@ -441,21 +500,23 @@
     .stage { height:560px; }
     .stage .phone.back { display:none; }
     .stage .phone.front { inset-inline-end:auto; left:50%; margin-left:-145px; }
-    .float.f1 { top:20px; left:0; }
-    .float.f2 { bottom:40px; right:0; left:auto; }
-    .float .fbar { width:110px; }
-    .feat-grid, .guides { grid-template-columns:1fr; }
+          .feat-grid, .guides { grid-template-columns:1fr; }
     .media-copy { padding:30px 24px 22px; }
     .media-copy h3 { font-size:22px; }
     .mini-phone.tall { width:270px; height:400px; }
     .rail { grid-auto-columns:150px; gap:14px; }
+    .rv-rail { grid-auto-columns:82%; }
+    .mq-band { padding:18px 0; }
+    .mq-track { gap:40px; padding:0 20px; }
+    .mq-track img { width:26px; height:26px; }
+    .mq-track span { font-size:18px; }
     .store-btn { min-width:0; flex:1 1 150px; padding:0 12px; gap:8px; }
     .store-btn b { font-size:16px; }
     .guide:nth-child(n+6) { display:none; }
     .hero h1 { font-size:40px; }
     .ft-grid { grid-template-columns:1fr; }
   }
-  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .sc-cover, .step, .guide, .store-btn { transition:none; } }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .sc-cover, .step, .guide, .store-btn { transition:none; } .mq-track { animation:none; } .mq-band { overflow-x:auto; } }
 </style>
 </head>
 <body class="hp">
@@ -504,9 +565,9 @@
         </div>
           <div class="hero-note" aria-label="Keunggulan Watt Audio">
             <span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.2 4.2L19 7"/></svg>Gratis diunduh</span>
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.2 4.2L19 7"/></svg>100+ sumber cerita</span>
             <span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.2 4.2L19 7"/></svg>Dengar per bab</span>
             <span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.2 4.2L19 7"/></svg>Pemutaran latar</span>
-            <span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.2 4.2L19 7"/></svg>iOS &amp; Android</span>
           </div>
         </div>
         <div class="stage" aria-hidden="true">
@@ -514,7 +575,7 @@
           <div class="ph-island"></div>
           <div class="ph-status"><span>9:41</span><span class="ph-sig"><i></i><i></i><i></i><i></i><em></em></span></div>
           <div class="pl-top"><span>⌄</span><span>⋯</span></div>
-          <div class="cover cv-lg" style="--c1:#f74e05;--c2:#7a1f00"><i class="cv-wave"><i style="height:71%"></i><i style="height:84%"></i><i style="height:57%"></i><i style="height:29%"></i><i style="height:37%"></i><i style="height:67%"></i><i style="height:72%"></i><i style="height:36%"></i><i style="height:61%"></i><i style="height:66%"></i><i style="height:39%"></i></i></div>
+          <div class="cover cv-lg" style="--c1:#f74e05;--c2:#7a1f00;background-image:url(../assets/covers/suspense.svg)"><i class="cv-wave"><i style="height:71%"></i><i style="height:84%"></i><i style="height:57%"></i><i style="height:29%"></i><i style="height:37%"></i><i style="height:67%"></i><i style="height:72%"></i><i style="height:36%"></i><i style="height:61%"></i><i style="height:66%"></i><i style="height:39%"></i></i></div>
           <div class="pl-title"><b>Great Sage of Humanity</b><small>Bab 12</small></div>
           <div class="pl-wave"><i style="height:78%" class="on"></i><i style="height:81%" class="on"></i><i style="height:41%" class="on"></i><i style="height:35%" class="on"></i><i style="height:42%" class="on"></i><i style="height:53%" class="on"></i><i style="height:41%" class="on"></i><i style="height:85%" class="on"></i><i style="height:76%" class="on"></i><i style="height:32%" class="on"></i><i style="height:38%" class="on"></i><i style="height:42%" class="on"></i><i style="height:45%" class="on"></i><i style="height:54%" class="on"></i><i style="height:89%" class="on"></i><i style="height:68%" class="on"></i><i style="height:33%"></i><i style="height:39%"></i><i style="height:42%"></i><i style="height:37%"></i><i style="height:65%"></i><i style="height:90%"></i><i style="height:57%"></i><i style="height:41%"></i><i style="height:40%"></i><i style="height:40%"></i><i style="height:29%"></i><i style="height:74%"></i><i style="height:87%"></i><i style="height:46%"></i><i style="height:49%"></i><i style="height:40%"></i><i style="height:38%"></i><i style="height:38%"></i></div>
           <div class="pl-time"><span>12:40</span><span>28:15</span></div>
@@ -524,30 +585,37 @@
           <div class="phone front"><div class="ph-screen">
           <div class="ph-island"></div>
           <div class="ph-status"><span>9:41</span><span class="ph-sig"><i></i><i></i><i></i><i></i><em></em></span></div>
-          <div class="ap-head">
-            <img src="../assets/icons/app-icon-96.webp" width="34" height="34" alt="" loading="lazy" />
-            <b>Watt Audio</b>
+          <div class="ex-head"><b>Jelajahi</b><span class="ex-count">100+ sumber</span></div>
+          <div class="ms-search"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></g></svg><span>Cari cerita atau tempel tautan</span></div>
+          <div class="ex-chips"><span class="on">Indonesia</span><span>English</span><span>Tiếng Việt</span><span>Lainnya</span></div>
+          <div class="ex-grid">
+            <div class="ex-tile"><span class="src-logo"><img src="../assets/sources/wattpad.com.png" width="64" height="64" alt="" loading="lazy" /></span><small>Wattpad</small></div>
+            <div class="ex-tile"><span class="src-logo"><img src="../assets/sources/id.wikisource.org.png" width="64" height="64" alt="" loading="lazy" /></span><small>Wikisumber</small></div>
+            <div class="ex-tile"><span class="src-logo"><img src="../assets/sources/royalroad.com.png" width="64" height="64" alt="" loading="lazy" /></span><small>Royal Road</small></div>
+            <div class="ex-tile"><span class="src-logo"><img src="../assets/sources/webnovel.com.png" width="64" height="64" alt="" loading="lazy" /></span><small>Webnovel</small></div>
+            <div class="ex-tile"><span class="src-logo"><img src="../assets/sources/stck.me.png" width="64" height="64" alt="" loading="lazy" /></span><small>Stck</small></div>
+            <div class="ex-tile"><span class="src-logo"><img src="../assets/sources/freewebnovel.com.png" width="64" height="64" alt="" loading="lazy" /></span><small>FreeWebNovel</small></div>
+            <div class="ex-tile"><span class="src-logo"><img src="../assets/sources/wtr-lab.com.png" width="64" height="64" alt="" loading="lazy" /></span><small>WTR-LAB</small></div>
+            <div class="ex-tile"><span class="src-logo"><img src="../assets/sources/teenfic.net.png" width="64" height="64" alt="" loading="lazy" /></span><small>TeenFic</small></div>
+            <div class="ex-tile"><span class="src-logo"><img src="../assets/sources/quotev.com.png" width="64" height="64" alt="" loading="lazy" /></span><small>Quotev</small></div>
+            <div class="ex-tile"><span class="src-logo"><img src="../assets/sources/fanfiction.net.png" width="64" height="64" alt="" loading="lazy" /></span><small>FanFiction.net</small></div>
+            <div class="ex-tile"><span class="src-logo"><img src="../assets/sources/readernovel.net.png" width="64" height="64" alt="" loading="lazy" /></span><small>ReaderNovel</small></div>
+            <div class="ex-tile"><span class="src-logo"><img src="../assets/sources/novellunar.com.png" width="64" height="64" alt="" loading="lazy" /></span><small>Novellunar</small></div>
+            <div class="ex-tile"><span class="src-logo"><img src="../assets/sources/standardebooks.org.png" width="64" height="64" alt="" loading="lazy" /></span><small>Standard Ebooks</small></div>
+            <div class="ex-tile"><span class="src-logo"><img src="../assets/sources/gutenberg.net.au.png" width="64" height="64" alt="" loading="lazy" /></span><small>Gutenberg AU</small></div>
+            <div class="ex-tile"><span class="src-logo"><img src="../assets/sources/authorama.com.png" width="64" height="64" alt="" loading="lazy" /></span><small>Authorama</small></div>
+            <div class="ex-tile ex-more"><span class="src-logo">100+</span><small>sumber</small></div>
           </div>
-          <div class="ap-add">+ Tambah cerita baru</div>
-          <div class="ap-row"><b>Pustaka</b></div>
-          
-            <div class="ap-card">
-              <div class="cover cv-sm" style="--c1:#f74e05;--c2:#7a1f00"></div>
-              <div><b>Aku Diselingkuhi Gara-gara Wajah Dan Tubuhku Berubah Setelah Lahiran. Ini Balasanku....!!?</b><small>97 bab</small><i class="ap-prog" style="--w:72%"></i></div>
-            </div>
-            <div class="ap-card">
-              <div class="cover cv-sm" style="--c1:#f74e05;--c2:#7a1f00"></div>
-              <div><b>Great Sage of Humanity</b><small>61 bab</small><i class="ap-prog" style="--w:35%"></i></div>
-            </div>
-            <div class="ap-card">
-              <div class="cover cv-sm" style="--c1:#ee0979;--c2:#ff6a00"></div>
-              <div><b>Diusir Ayah Kandung, 5 Tahun Kemudian Kembali Bersama Anak Kembar &amp; Bos Jatuh Cinta</b><small>42 bab</small><i class="ap-prog" style="--w:100%"></i></div>
-            </div>
-          <div class="ap-web"><div class="ap-row"><b>Cari cerita dari situs</b><small>Semua ›</small></div><div class="ap-web-row"><span><span class="src-logo cover" style="--c1:#134e5e;--c2:#4f9a6b"><b>W</b></span><small>Wattpad</small></span><span><span class="src-logo cover" style="--c1:#f74e05;--c2:#7a1f00"><b>NT</b></span><small>NovelToon</small></span><span><span class="src-logo cover" style="--c1:#2b5876;--c2:#4e4376"><b>F</b></span><small>Fizzo</small></span><span><span class="src-logo cover" style="--c1:#c33764;--c2:#1d2671"><b>C</b></span><small>Cabaca</small></span><span><span class="src-logo cover" style="--c1:#0f3443;--c2:#1f9e77"><b>KK</b></span><small>KaryaKarsa</small></span><span><span class="src-logo src-plus">+</span><small>&nbsp;</small></span></div></div>
         </div></div>
-          <div class="float f1"><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="5" height="7" rx="2" fill="currentColor"/><rect x="16" y="14" width="5" height="7" rx="2" fill="currentColor"/></svg></span><div>Membuat audio…<span class="fbar"><b></b></span></div></div>
-          <div class="float f2"><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 14.6A8.5 8.5 0 0 1 9.4 3.7a8.5 8.5 0 1 0 10.9 10.9z"/></svg></span><div>Timer 30 mnt</div></div>
         </div>
+      </div>
+    </section>
+
+    <section class="mq" aria-label="100+ sumber cerita">
+      <p class="mq-label">100+ sumber cerita</p>
+      <div class="mq-band">
+        <ul class="mq-track"><li><img src="../assets/sources/wattpad.com.png" width="32" height="32" alt="" loading="lazy" /><span>Wattpad</span></li><li><img src="../assets/sources/id.wikisource.org.png" width="32" height="32" alt="" loading="lazy" /><span>Wikisumber</span></li><li><img src="../assets/sources/royalroad.com.png" width="32" height="32" alt="" loading="lazy" /><span>Royal Road</span></li><li><img src="../assets/sources/webnovel.com.png" width="32" height="32" alt="" loading="lazy" /><span>Webnovel</span></li><li><img src="../assets/sources/stck.me.png" width="32" height="32" alt="" loading="lazy" /><span>Stck</span></li><li><img src="../assets/sources/freewebnovel.com.png" width="32" height="32" alt="" loading="lazy" /><span>FreeWebNovel</span></li><li><img src="../assets/sources/wtr-lab.com.png" width="32" height="32" alt="" loading="lazy" /><span>WTR-LAB</span></li><li><img src="../assets/sources/teenfic.net.png" width="32" height="32" alt="" loading="lazy" /><span>TeenFic</span></li><li><img src="../assets/sources/quotev.com.png" width="32" height="32" alt="" loading="lazy" /><span>Quotev</span></li><li><img src="../assets/sources/fanfiction.net.png" width="32" height="32" alt="" loading="lazy" /><span>FanFiction.net</span></li><li><img src="../assets/sources/readernovel.net.png" width="32" height="32" alt="" loading="lazy" /><span>ReaderNovel</span></li><li><img src="../assets/sources/novellunar.com.png" width="32" height="32" alt="" loading="lazy" /><span>Novellunar</span></li><li><img src="../assets/sources/standardebooks.org.png" width="32" height="32" alt="" loading="lazy" /><span>Standard Ebooks</span></li><li><img src="../assets/sources/gutenberg.net.au.png" width="32" height="32" alt="" loading="lazy" /><span>Gutenberg AU</span></li><li><img src="../assets/sources/authorama.com.png" width="32" height="32" alt="" loading="lazy" /><span>Authorama</span></li><li><img src="../assets/sources/en.wikisource.org.png" width="32" height="32" alt="" loading="lazy" /><span>Wikisource</span></li><li><img src="../assets/sources/truyenfull.live.png" width="32" height="32" alt="" loading="lazy" /><span>TruyenFull</span></li><li><img src="../assets/sources/xtruyen.vn.png" width="32" height="32" alt="" loading="lazy" /><span>XTruyen</span></li><li><img src="../assets/sources/wikicv.org.png" width="32" height="32" alt="" loading="lazy" /><span>Wikicv</span></li><li><img src="../assets/sources/metruyenchu.com.vn.png" width="32" height="32" alt="" loading="lazy" /><span>MeTruyenChu</span></li><li><img src="../assets/sources/truyenc.com.png" width="32" height="32" alt="" loading="lazy" /><span>TruyenC</span></li><li><img src="../assets/sources/truyendich.store.png" width="32" height="32" alt="" loading="lazy" /><span>TruyenDich</span></li><li><img src="../assets/sources/vn.sangtacviet.app.png" width="32" height="32" alt="" loading="lazy" /><span>SangTacViet</span></li><li><img src="../assets/sources/tieuthuyet.vn.png" width="32" height="32" alt="" loading="lazy" /><span>Tiểu Thuyết VN</span></li><li><img src="../assets/sources/truyenhub.net.png" width="32" height="32" alt="" loading="lazy" /><span>TruyệnHub</span></li><li><img src="../assets/sources/docln.sbs.png" width="32" height="32" alt="" loading="lazy" /><span>Docln</span></li><li><img src="../assets/sources/sstruyen.pics.png" width="32" height="32" alt="" loading="lazy" /><span>SSTruyen</span></li><li><img src="../assets/sources/webnovel.vn.png" width="32" height="32" alt="" loading="lazy" /><span>Webnovel.vn</span></li><li><img src="../assets/sources/hi.wikisource.org.png" width="32" height="32" alt="" loading="lazy" /><span>विकिस्रोत</span></li><li><img src="../assets/sources/ar.wikisource.org.png" width="32" height="32" alt="" loading="lazy" /><span>ويكي مصدر</span></li></ul>
+        <ul class="mq-track" aria-hidden="true"><li><img src="../assets/sources/wattpad.com.png" width="32" height="32" alt="" loading="lazy" /><span>Wattpad</span></li><li><img src="../assets/sources/id.wikisource.org.png" width="32" height="32" alt="" loading="lazy" /><span>Wikisumber</span></li><li><img src="../assets/sources/royalroad.com.png" width="32" height="32" alt="" loading="lazy" /><span>Royal Road</span></li><li><img src="../assets/sources/webnovel.com.png" width="32" height="32" alt="" loading="lazy" /><span>Webnovel</span></li><li><img src="../assets/sources/stck.me.png" width="32" height="32" alt="" loading="lazy" /><span>Stck</span></li><li><img src="../assets/sources/freewebnovel.com.png" width="32" height="32" alt="" loading="lazy" /><span>FreeWebNovel</span></li><li><img src="../assets/sources/wtr-lab.com.png" width="32" height="32" alt="" loading="lazy" /><span>WTR-LAB</span></li><li><img src="../assets/sources/teenfic.net.png" width="32" height="32" alt="" loading="lazy" /><span>TeenFic</span></li><li><img src="../assets/sources/quotev.com.png" width="32" height="32" alt="" loading="lazy" /><span>Quotev</span></li><li><img src="../assets/sources/fanfiction.net.png" width="32" height="32" alt="" loading="lazy" /><span>FanFiction.net</span></li><li><img src="../assets/sources/readernovel.net.png" width="32" height="32" alt="" loading="lazy" /><span>ReaderNovel</span></li><li><img src="../assets/sources/novellunar.com.png" width="32" height="32" alt="" loading="lazy" /><span>Novellunar</span></li><li><img src="../assets/sources/standardebooks.org.png" width="32" height="32" alt="" loading="lazy" /><span>Standard Ebooks</span></li><li><img src="../assets/sources/gutenberg.net.au.png" width="32" height="32" alt="" loading="lazy" /><span>Gutenberg AU</span></li><li><img src="../assets/sources/authorama.com.png" width="32" height="32" alt="" loading="lazy" /><span>Authorama</span></li><li><img src="../assets/sources/en.wikisource.org.png" width="32" height="32" alt="" loading="lazy" /><span>Wikisource</span></li><li><img src="../assets/sources/truyenfull.live.png" width="32" height="32" alt="" loading="lazy" /><span>TruyenFull</span></li><li><img src="../assets/sources/xtruyen.vn.png" width="32" height="32" alt="" loading="lazy" /><span>XTruyen</span></li><li><img src="../assets/sources/wikicv.org.png" width="32" height="32" alt="" loading="lazy" /><span>Wikicv</span></li><li><img src="../assets/sources/metruyenchu.com.vn.png" width="32" height="32" alt="" loading="lazy" /><span>MeTruyenChu</span></li><li><img src="../assets/sources/truyenc.com.png" width="32" height="32" alt="" loading="lazy" /><span>TruyenC</span></li><li><img src="../assets/sources/truyendich.store.png" width="32" height="32" alt="" loading="lazy" /><span>TruyenDich</span></li><li><img src="../assets/sources/vn.sangtacviet.app.png" width="32" height="32" alt="" loading="lazy" /><span>SangTacViet</span></li><li><img src="../assets/sources/tieuthuyet.vn.png" width="32" height="32" alt="" loading="lazy" /><span>Tiểu Thuyết VN</span></li><li><img src="../assets/sources/truyenhub.net.png" width="32" height="32" alt="" loading="lazy" /><span>TruyệnHub</span></li><li><img src="../assets/sources/docln.sbs.png" width="32" height="32" alt="" loading="lazy" /><span>Docln</span></li><li><img src="../assets/sources/sstruyen.pics.png" width="32" height="32" alt="" loading="lazy" /><span>SSTruyen</span></li><li><img src="../assets/sources/webnovel.vn.png" width="32" height="32" alt="" loading="lazy" /><span>Webnovel.vn</span></li><li><img src="../assets/sources/hi.wikisource.org.png" width="32" height="32" alt="" loading="lazy" /><span>विकिस्रोत</span></li><li><img src="../assets/sources/ar.wikisource.org.png" width="32" height="32" alt="" loading="lazy" /><span>ويكي مصدر</span></li></ul>
       </div>
     </section>
 
@@ -562,28 +630,19 @@
         </div>
         <div class="media-grid">
           <article class="media-card">
-            <div class="media-copy"><h3>Cari cerita dari banyak situs</h3><p>Jelajahi cerita dari situs baca favorit langsung di aplikasi, atau tambahkan situs yang sering kamu baca.</p></div>
+            <div class="media-copy"><h3>Jelajahi situs cerita di aplikasi</h3><p>Buka situs cerita favorit di dalam aplikasi, pilih cerita, lalu ketuk Tambah ke pustaka.</p></div>
             <div class="media-art" aria-hidden="true"><div class="mini-phone tall"><div class="mini-screen tall">
-              <div class="ms-bar"><span>‹</span><b>Sumber cerita</b></div>
-              <div class="ms-search"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></g></svg><span>Cari cerita atau tempel tautan</span></div>
-              <div class="src-grid">
-                <div class="src-tile"><span class="src-logo cover" style="--c1:#134e5e;--c2:#4f9a6b"><b>W</b></span><small>Wattpad</small></div>
-                <div class="src-tile"><span class="src-logo cover" style="--c1:#f74e05;--c2:#7a1f00"><b>NT</b></span><small>NovelToon</small></div>
-                <div class="src-tile"><span class="src-logo cover" style="--c1:#2b5876;--c2:#4e4376"><b>F</b></span><small>Fizzo</small></div>
-                <div class="src-tile"><span class="src-logo cover" style="--c1:#c33764;--c2:#1d2671"><b>C</b></span><small>Cabaca</small></div>
-                <div class="src-tile"><span class="src-logo cover" style="--c1:#0f3443;--c2:#1f9e77"><b>KK</b></span><small>KaryaKarsa</small></div>
-                <div class="src-tile"><span class="src-logo cover" style="--c1:#1d3557;--c2:#e63946"><b>GN</b></span><small>GoodNovel</small></div>
-                <div class="src-tile"><span class="src-logo cover" style="--c1:#ee0979;--c2:#ff6a00"><b>W</b></span><small>Webnovel</small></div>
-                <div class="src-tile"><span class="src-logo cover" style="--c1:#ff8a3d;--c2:#d1345b"><b>S</b></span><small>Storial</small></div>
-                <div class="src-tile src-add"><span class="src-logo">+</span><small>Tambah sumber</small></div>
-              </div>
+              <div class="br-url"><span>‹</span><div><span class="br-fav"><img src="../assets/sources/id.wikisource.org.png" width="64" height="64" alt="" loading="lazy" /></span><em>id.wikisource.org</em></div><span>⋯</span></div>
+              <div class="br-story"><div class="cover cv-md" style="--c1:#b24592;--c2:#f15f79;background-image:url(../assets/covers/suspense.svg)"></div><div><b>Dinikahkan Bukan Karena Cinta, Tetapi Karena Harta!!! Janji Manismu Bikin Aku.....!??</b><i></i><i></i></div></div>
+              <div class="br-line"><b></b><b></b></div><div class="br-line"><b></b><b></b></div><div class="br-line"><b></b><b></b></div><div class="br-line"><b></b><b></b></div>
+              <div class="ap-add br-import">+ Tambah ke pustaka</div>
             </div></div></div>
           </article>
           <article class="media-card">
             <div class="media-copy"><h3>Ubah cerita online jadi audio</h3><p>Pilih bab yang ingin didengar, Watt Audio membuat audio untuk setiap bab dan menyimpannya di pustaka.</p></div>
             <div class="media-art" aria-hidden="true"><div class="mini-phone tall"><div class="mini-screen tall">
               <div class="ms-bar"><span>‹</span><b>Ubah jadi audio</b></div>
-              <div class="ms-book"><div class="cover cv-md" style="--c1:#ee0979;--c2:#ff6a00"><i class="cv-wave"><i style="height:43%"></i><i style="height:55%"></i><i style="height:54%"></i><i style="height:39%"></i><i style="height:41%"></i></i></div><div><b>Diusir Ayah Kandung, 5 Tahun Kemudian Kembali Bersama Anak Kembar &amp; Bos Jatuh Cinta</b><small>36 bab</small></div></div>
+              <div class="ms-book"><div class="cover cv-md" style="--c1:#ee0979;--c2:#ff6a00;background-image:url(../assets/covers/suspense.svg)"><i class="cv-wave"><i style="height:43%"></i><i style="height:55%"></i><i style="height:54%"></i><i style="height:39%"></i><i style="height:41%"></i></i></div><div><b>Diusir Ayah Kandung, 5 Tahun Kemudian Kembali Bersama Anak Kembar &amp; Bos Jatuh Cinta</b><small>36 bab</small></div></div>
               <div class="ms-select"><span>Semua bab (36)</span><em>⌄</em></div>
               <div class="ms-conv">
                 <span class="ms-conv-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="5" height="7" rx="2" fill="currentColor"/><rect x="16" y="14" width="5" height="7" rx="2" fill="currentColor"/></svg></span>
@@ -627,62 +686,62 @@
         </div>
         <div class="rail" id="rail-stories">
           <a class="sc" href="articles/aku-diselingkuhi-gara-gara-wajah-dan-tubuhku-berubah-setelah-lahiran-ini-balasanku.html">
-            <div class="cover sc-cover" style="--c1:#f74e05;--c2:#7a1f00"><em>Romansa</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span><span>Aku Diselingkuhi Gara-gara Wajah Dan Tubuhku Berubah Setelah Lahiran. Ini Balasanku....!!?</span></div>
+            <div class="cover sc-cover" style="--c1:#f74e05;--c2:#7a1f00;background-image:url(../assets/covers/romance.svg)"><em>Romansa</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></div>
             <h3>Aku Diselingkuhi Gara-gara Wajah Dan Tubuhku Berubah Setelah Lahiran. Ini Balasanku....!!?</h3>
             <p>Panduan dengar</p>
           </a>
           <a class="sc" href="articles/great-sage-of-humanity.html">
-            <div class="cover sc-cover" style="--c1:#f74e05;--c2:#7a1f00"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span><span>Great Sage of Humanity</span></div>
+            <div class="cover sc-cover" style="--c1:#f74e05;--c2:#7a1f00;background-image:url(../assets/covers/suspense.svg)"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></div>
             <h3>Great Sage of Humanity</h3>
             <p>Panduan dengar</p>
           </a>
           <a class="sc" href="articles/diusir-ayah-kandung-5-tahun-kemudian-kembali-bersama-anak-kembar-bos-jatuh-cinta.html">
-            <div class="cover sc-cover" style="--c1:#ee0979;--c2:#ff6a00"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span><span>Diusir Ayah Kandung, 5 Tahun Kemudian Kembali Bersama Anak Kembar &amp; Bos Jatuh Cinta</span></div>
+            <div class="cover sc-cover" style="--c1:#ee0979;--c2:#ff6a00;background-image:url(../assets/covers/suspense.svg)"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></div>
             <h3>Diusir Ayah Kandung, 5 Tahun Kemudian Kembali Bersama Anak Kembar &amp; Bos Jatuh Cinta</h3>
             <p>Panduan dengar</p>
           </a>
           <a class="sc" href="articles/dinikahkan-bukan-karena-cinta-tetapi-karena-harta-janji-manismu-bikin-aku.html">
-            <div class="cover sc-cover" style="--c1:#b24592;--c2:#f15f79"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span><span>Dinikahkan Bukan Karena Cinta, Tetapi Karena Harta!!! Janji Manismu Bikin Aku.....!??</span></div>
+            <div class="cover sc-cover" style="--c1:#b24592;--c2:#f15f79;background-image:url(../assets/covers/suspense.svg)"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></div>
             <h3>Dinikahkan Bukan Karena Cinta, Tetapi Karena Harta!!! Janji Manismu Bikin Aku.....!??</h3>
             <p>Panduan dengar</p>
           </a>
           <a class="sc" href="articles/suami-diam-diam-izinkan-adiknya-pakai-rumahku-jadi-gudang-malam-itu-aku-panggil-3-truk.html">
-            <div class="cover sc-cover" style="--c1:#1d3557;--c2:#e63946"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span><span>Suami Diam-Diam Izinkan Adiknya Pakai Rumahku Jadi Gudang, Malam Itu Aku Panggil 3 Truk</span></div>
+            <div class="cover sc-cover" style="--c1:#1d3557;--c2:#e63946;background-image:url(../assets/covers/suspense.svg)"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></div>
             <h3>Suami Diam-Diam Izinkan Adiknya Pakai Rumahku Jadi Gudang, Malam Itu Aku Panggil 3 Truk</h3>
             <p>Panduan dengar</p>
           </a>
           <a class="sc" href="articles/my-heart-is-broken-kar.html">
-            <div class="cover sc-cover" style="--c1:#b24592;--c2:#f15f79"><em>Romansa</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span><span>My Heart Is Broken Kar,</span></div>
+            <div class="cover sc-cover" style="--c1:#b24592;--c2:#f15f79;background-image:url(../assets/covers/romance.svg)"><em>Romansa</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></div>
             <h3>My Heart Is Broken Kar,</h3>
             <p>Panduan dengar</p>
           </a>
           <a class="sc" href="articles/istri-sah-tapi-disembunyikan-ternyata-suami-cinta-adikku-satu-malam-mengubah-segalanya.html">
-            <div class="cover sc-cover" style="--c1:#134e5e;--c2:#4f9a6b"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span><span>Istri Sah Tapi Disembunyikan Ternyata Suami Cinta Adikku, Satu Malam Mengubah Segalanya</span></div>
+            <div class="cover sc-cover" style="--c1:#134e5e;--c2:#4f9a6b;background-image:url(../assets/covers/suspense.svg)"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></div>
             <h3>Istri Sah Tapi Disembunyikan Ternyata Suami Cinta Adikku, Satu Malam Mengubah Segalanya</h3>
             <p>Panduan dengar</p>
           </a>
           <a class="sc" href="articles/ini-alasan-utama-kenapa-ceritamu-di-nggak-pernah-viral-cari-tahu-yukk.html">
-            <div class="cover sc-cover" style="--c1:#c33764;--c2:#1d2671"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span><span>Ini Alasan Utama Kenapa Ceritamu Di Nggak Pernah Viral CARI TAHU YUKK!</span></div>
+            <div class="cover sc-cover" style="--c1:#c33764;--c2:#1d2671;background-image:url(../assets/covers/suspense.svg)"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></div>
             <h3>Ini Alasan Utama Kenapa Ceritamu Di Nggak Pernah Viral CARI TAHU YUKK!</h3>
             <p>Panduan dengar</p>
           </a>
           <a class="sc" href="articles/tawaran-yang-sulit-di-tolak-oleh-aldian-dari-pak-haji.html">
-            <div class="cover sc-cover" style="--c1:#f74e05;--c2:#7a1f00"><em>Romansa</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span><span>Tawaran Yang Sulit Di Tolak Oleh Aldian Dari Pak Haji</span></div>
+            <div class="cover sc-cover" style="--c1:#f74e05;--c2:#7a1f00;background-image:url(../assets/covers/romance.svg)"><em>Romansa</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></div>
             <h3>Tawaran Yang Sulit Di Tolak Oleh Aldian Dari Pak Haji</h3>
             <p>Panduan dengar</p>
           </a>
           <a class="sc" href="articles/ep14-takut-jadi-duda-rasa-perjaka.html">
-            <div class="cover sc-cover" style="--c1:#c33764;--c2:#1d2671"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span><span>Ep14 Takut Jadi Duda Rasa Perjaka</span></div>
+            <div class="cover sc-cover" style="--c1:#c33764;--c2:#1d2671;background-image:url(../assets/covers/suspense.svg)"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></div>
             <h3>Ep14 Takut Jadi Duda Rasa Perjaka</h3>
             <p>Panduan dengar</p>
           </a>
           <a class="sc" href="articles/widyaztr-baca-selengkapnya-di-kbm-app.html">
-            <div class="cover sc-cover" style="--c1:#0f3443;--c2:#1f9e77"><em>Romansa</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span><span>Widyaztr Baca Selengkapnya Di KBM App.</span></div>
+            <div class="cover sc-cover" style="--c1:#0f3443;--c2:#1f9e77;background-image:url(../assets/covers/romance.svg)"><em>Romansa</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></div>
             <h3>Widyaztr Baca Selengkapnya Di KBM App.</h3>
             <p>Panduan dengar</p>
           </a>
           <a class="sc" href="articles/bagaimana-cara-agar-kamu-sukses-menulis-di-novel-dan-di-tips-by-poppi-pertiwi.html">
-            <div class="cover sc-cover" style="--c1:#134e5e;--c2:#4f9a6b"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span><span>BAGAIMANA CARA AGAR KAMU SUKSES MENULIS DI NOVEL DAN DI ? (TIPS By Poppi Pertiwi)</span></div>
+            <div class="cover sc-cover" style="--c1:#134e5e;--c2:#4f9a6b;background-image:url(../assets/covers/suspense.svg)"><em>Misteri</em><span class="cv-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></span></div>
             <h3>BAGAIMANA CARA AGAR KAMU SUKSES MENULIS DI NOVEL DAN DI ? (TIPS By Poppi Pertiwi)</h3>
             <p>Panduan dengar</p>
           </a>
@@ -697,7 +756,7 @@
           <div class="ph-island"></div>
           <div class="ph-status"><span>9:41</span><span class="ph-sig"><i></i><i></i><i></i><i></i><em></em></span></div>
           <div class="pl-top"><span>⌄</span><span>⋯</span></div>
-          <div class="cover cv-lg" style="--c1:#f74e05;--c2:#7a1f00"><i class="cv-wave"><i style="height:71%"></i><i style="height:84%"></i><i style="height:57%"></i><i style="height:29%"></i><i style="height:37%"></i><i style="height:67%"></i><i style="height:72%"></i><i style="height:36%"></i><i style="height:61%"></i><i style="height:66%"></i><i style="height:39%"></i></i></div>
+          <div class="cover cv-lg" style="--c1:#f74e05;--c2:#7a1f00;background-image:url(../assets/covers/romance.svg)"><i class="cv-wave"><i style="height:71%"></i><i style="height:84%"></i><i style="height:57%"></i><i style="height:29%"></i><i style="height:37%"></i><i style="height:67%"></i><i style="height:72%"></i><i style="height:36%"></i><i style="height:61%"></i><i style="height:66%"></i><i style="height:39%"></i></i></div>
           <div class="pl-title"><b>Aku Diselingkuhi Gara-gara Wajah Dan Tubuhku Berubah Setelah Lahiran. Ini Balasanku....!!?</b><small>Bab 12</small></div>
           <div class="pl-wave"><i style="height:78%" class="on"></i><i style="height:81%" class="on"></i><i style="height:41%" class="on"></i><i style="height:35%" class="on"></i><i style="height:42%" class="on"></i><i style="height:53%" class="on"></i><i style="height:41%" class="on"></i><i style="height:85%" class="on"></i><i style="height:76%" class="on"></i><i style="height:32%" class="on"></i><i style="height:38%" class="on"></i><i style="height:42%" class="on"></i><i style="height:45%" class="on"></i><i style="height:54%" class="on"></i><i style="height:89%" class="on"></i><i style="height:68%" class="on"></i><i style="height:33%"></i><i style="height:39%"></i><i style="height:42%"></i><i style="height:37%"></i><i style="height:65%"></i><i style="height:90%"></i><i style="height:57%"></i><i style="height:41%"></i><i style="height:40%"></i><i style="height:40%"></i><i style="height:29%"></i><i style="height:74%"></i><i style="height:87%"></i><i style="height:46%"></i><i style="height:49%"></i><i style="height:40%"></i><i style="height:38%"></i><i style="height:38%"></i></div>
           <div class="pl-time"><span>12:40</span><span>28:15</span></div>
@@ -739,7 +798,7 @@
           </article>
           <article class="step">
             <div class="step-art" aria-hidden="true"><div class="mini-phone"><div class="mini-screen">
-              <div class="ms-story"><div class="cover cv-xs" style="--c1:#f74e05;--c2:#7a1f00"></div><b>Great Sage of Humanity</b></div>
+              <div class="ms-story"><div class="cover cv-xs" style="--c1:#f74e05;--c2:#7a1f00;background-image:url(../assets/covers/suspense.svg)"></div><b>Great Sage of Humanity</b></div>
               <div class="ms-ch"><span>Bab 1</span><em><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.2 4.2L19 7"/></svg></em></div>
               <div class="ms-ch"><span>Bab 2</span><em><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.2 4.2L19 7"/></svg></em></div>
               <div class="ms-ch ms-busy"><span>Bab 3</span><strong>78%</strong><i><b></b></i></div>
@@ -748,7 +807,7 @@
           </article>
           <article class="step">
             <div class="step-art" aria-hidden="true"><div class="mini-phone"><div class="mini-screen">
-              <div class="ms-player"><div class="cover cv-sm" style="--c1:#f74e05;--c2:#7a1f00"></div><b>Great Sage of Humanity</b></div>
+              <div class="ms-player"><div class="cover cv-sm" style="--c1:#f74e05;--c2:#7a1f00;background-image:url(../assets/covers/suspense.svg)"></div><b>Great Sage of Humanity</b></div>
               <div class="pl-wave"><i style="height:33%" class="on"></i><i style="height:38%" class="on"></i><i style="height:38%" class="on"></i><i style="height:33%" class="on"></i><i style="height:34%" class="on"></i><i style="height:48%" class="on"></i><i style="height:61%" class="on"></i><i style="height:68%" class="on"></i><i style="height:68%" class="on"></i><i style="height:57%" class="on"></i><i style="height:39%" class="on"></i><i style="height:41%" class="on"></i><i style="height:64%" class="on"></i><i style="height:81%" class="on"></i><i style="height:88%" class="on"></i><i style="height:83%" class="on"></i><i style="height:66%"></i><i style="height:41%"></i><i style="height:43%"></i><i style="height:67%"></i><i style="height:82%"></i><i style="height:86%"></i><i style="height:77%"></i><i style="height:60%"></i><i style="height:38%"></i><i style="height:40%"></i></div>
               <div class="pl-ctl"><span><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></g><text x="12" y="15.5" font-size="7.5" font-weight="700" text-anchor="middle" fill="currentColor" font-family="Arial">15</text></svg></span><span class="pl-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v4h-4"/></g><text x="12" y="15.5" font-size="7.5" font-weight="700" text-anchor="middle" fill="currentColor" font-family="Arial">15</text></svg></span></div>
             </div></div></div>
@@ -787,6 +846,123 @@
         </div>
           <p class="dl-note">Unduh aplikasinya dan coba bab pertamamu hari ini.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="sec rv-sec" aria-labelledby="rv-h">
+      <div class="c">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Ulasan asli</span>
+            <h2 class="h2" id="rv-h">Kata pendengar tentang Watt Audio</h2>
+          </div>
+          <div class="sec-tools">
+            <button class="rail-btn prev" type="button" data-rail="reviews" data-dir="-1" aria-label="Sebelumnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <button class="rail-btn next" type="button" data-rail="reviews" data-dir="1" aria-label="Berikutnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="rv-stats">
+          <a class="rv-stat" href="https://apps.apple.com/vn/app/watt-audio-%C4%91%E1%BB%8Dc-truy%E1%BB%87n-audio/id6775724279" rel="noopener"><span class="rv-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.36 1.93-3.5 2.02-3.55-1.1-1.61-2.81-1.83-3.42-1.85-1.45-.15-2.84.86-3.58.86-.74 0-1.88-.84-3.09-.82-1.59.02-3.06.93-3.88 2.35-1.66 2.87-.42 7.12 1.19 9.45.79 1.14 1.72 2.42 2.95 2.37 1.19-.05 1.63-.76 3.07-.76 1.43 0 1.83.76 3.08.74 1.28-.02 2.09-1.16 2.87-2.3.9-1.32 1.27-2.6 1.29-2.67-.03-.01-2.47-.95-2.5-3.8zM14.02 5.66c.65-.8 1.1-1.9.98-3-.95.04-2.1.64-2.77 1.42-.6.69-1.13 1.82-.99 2.89 1.06.08 2.13-.54 2.78-1.31z"/></svg></span><b>4,9</b><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span><small>App Store · 41 rating</small></a>
+          <a class="rv-stat" href="https://play.google.com/store/apps/details?id=com.supperking03.wattpadaudio" rel="noopener"><span class="rv-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg></span><b>4,8</b><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span><small>Google Play · 276 ulasan · <bdi dir="ltr">10rb+</bdi> unduhan</small></a>
+        </div>
+        <div class="rail rv-rail" id="rail-reviews">
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="en" dir="ltr"><p>this is an amazing text to speech app for Wattpad the voices are good from english</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">O</span><span><b>osmankhan</b><small>30 September 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="en" dir="ltr"><p>it's good I recommend it for listening to stories you can even import background music in the newest update thank you C:</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">G</span><span><b>Gracious Omogbai</b><small>9 Oktober 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="en" dir="ltr"><p>Amazing audio and immersive background music</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">I</span><span><b>Iceystorm</b><small>30 September 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="vi" dir="ltr"><p>quá đỉnh luôn, đây là app mà mình tìm kiếm lâu nay🥰 vì truyện chữ đa dạng nhưng mà lười đọc+đọc nhiều đau mắt,app này chỉ việc liên kết link của các nguồn đọc truyện chữ là nó đọc cho nghe rồi, có đủ thể loại giọng …</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">C</span><span><b>Chi Kim</b><small>24 September 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.36 1.93-3.5 2.02-3.55-1.1-1.61-2.81-1.83-3.42-1.85-1.45-.15-2.84.86-3.58.86-.74 0-1.88-.84-3.09-.82-1.59.02-3.06.93-3.88 2.35-1.66 2.87-.42 7.12 1.19 9.45.79 1.14 1.72 2.42 2.95 2.37 1.19-.05 1.63-.76 3.07-.76 1.43 0 1.83.76 3.08.74 1.28-.02 2.09-1.16 2.87-2.3.9-1.32 1.27-2.6 1.29-2.67-.03-.01-2.47-.95-2.5-3.8zM14.02 5.66c.65-.8 1.1-1.9.98-3-.95.04-2.1.64-2.77 1.42-.6.69-1.13 1.82-.99 2.89 1.06.08 2.13-.54 2.78-1.31z"/></svg>App Store</span></div>
+            <blockquote lang="vi" dir="ltr"><b>Cảm ơn người đã tạo ra app này</b><p>App quá tiện lợi,k quảng cáo,k mất phí,100 điểm</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">A</span><span><b>AudreyNguyen</b><small>25 Oktober 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="vi" dir="ltr"><p>1 tỷ điểm admin oiii, giải cứu đôi mắt sắp nổ của em 1 mạng, em cảm ơn nhiều lắm (update là thực sự kco mạng cũng nghe đc í yêu admin lắm cơooooooo)😭😭😭</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">H</span><span><b>Hai Hong</b><small>21 Agustus 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="vi" dir="ltr"><p>app hay nha, có nhiều nguồn để tìm truyện, hôm trước có nói app làm thêm phần nghe offline,hok ngờ app làm thật còn báo tui nữa, rất nhiệt tình nha hi vọng app tiếp tục phát triển như vậy, có 10* là tui cho luôn. …</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">P</span><span><b>Phuong Tran</b><small>29 September 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="vi" dir="ltr"><p>app nghe truyện đủ thể loại .tất cả trong một 👍👍👍👍👍</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">V</span><span><b>Vuive Ngocquyen</b><small>15 Oktober 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="vi" dir="ltr"><p>không quảng cáo không nạp tiền 1000đ cho admin chắc làm vì đam mê 🤣</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">Đ</span><span><b>Đăng Cao Trần Văn</b><small>22 November 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="vi" dir="ltr"><p>xịn phết. phù hợp vs người lười đọc như tôi</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">P</span><span><b>Phạm PyJ</b><small>31 Oktober 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="vi" dir="ltr"><p>App Rất Hay, Có Thể Sửa Lỗi Và Góp Ý,... Và App Đã Thực Hiện Rất Tốt, Đã Làm Được, Luôn Cập Nhật, Góp Ý Của Người Dùng Để Khắc Phục Lỗi,... Tuyệt. …</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">H</span><span><b>Hoàng Hưng Võ</b><small>12 September 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="vi" dir="ltr"><p>app hay,nếu tìm không ra truyện thì dán đường link,dễ tìm kiếm hơn</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">N</span><span><b>Nhi Nguyen</b><small>28 November 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="vi" dir="ltr"><p>Không ngờ có một ứng dụng tuyệt vời đến vậy</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">X</span><span><b>Xuân Đoàn Nguyễn</b><small>19 Agustus 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="vi" dir="ltr"><p>app nghe tốt ngon ko quảng cáo ko tính phí ko biết app kiếm tiền kiểu gì 😆 …</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">H</span><span><b>Huy Trần</b><small>5 November 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="vi" dir="ltr"><p>app rất nhanh,thao tác dể dàng,100 điểm không có nhưng</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">Đ</span><span><b>Đại Hoàng</b><small>15 September 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="vi" dir="ltr"><p>tìm được chân ái hihi😍</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">B</span><span><b>Bùi Trung Tính</b><small>5 November 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="vi" dir="ltr"><p>Xịn, tui thik con app này✨✨</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">H</span><span><b>Hoàng Dung</b><small>24 November 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="vi" dir="ltr"><p>siu siu đáng giá 10* lun</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">A</span><span><b>Anh Thư</b><small>2 Desember 2026</small></span></figcaption>
+          </figure>
+          <figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="5 dari 5 bintang"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg></span></span><span class="rv-store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z"/><path fill="#ffce00" d="M16.9 15.7l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z"/><path fill="#ff3a44" d="M17 15.6l-3.4-3.4-10 10c.4.4 1 .4 1.7.1L17 15.6"/><path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z"/></svg>Google Play</span></div>
+            <blockquote lang="vi" dir="ltr"><p>Trải nghiệm tuyệt vời👍👍👍</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">G</span><span><b>Gia Hân Nguyễn</b><small>27 Oktober 2026</small></span></figcaption>
+          </figure>
+        </div>
+        <p class="rv-note">Dikutip apa adanya dari ulasan bintang 5 di App Store dan Google Play.</p>
       </div>
     </section>
 

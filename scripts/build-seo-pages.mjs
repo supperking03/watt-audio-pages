@@ -9010,121 +9010,514 @@ for (const [lang, extra] of Object.entries(homeMediaCopy)) {
   Object.assign(homeUi[lang], { ...extra, phone: { ...homeUi[lang].phone, ...extra.phone } });
 }
 
-// Story sources shown in the mockups. Edit these lists to match the sources the app supports.
+// Story sources shown in the mockups, taken from the app (wattpad-audio lib/story-sites.ts).
+// Logos are the sites' favicons saved under assets/sources/<host>.png.
 const homeSourceCopy = {
   "en": {
     "sources": [
-      "Wattpad",
-      "Royal Road",
-      "Webnovel",
-      "Scribble Hub",
-      "AO3",
-      "FanFiction",
-      "Inkitt",
-      "Tapas"
+      [
+        "Wattpad",
+        "wattpad.com"
+      ],
+      [
+        "Royal Road",
+        "royalroad.com"
+      ],
+      [
+        "Webnovel",
+        "webnovel.com"
+      ],
+      [
+        "Stck",
+        "stck.me"
+      ],
+      [
+        "FreeWebNovel",
+        "freewebnovel.com"
+      ],
+      [
+        "WTR-LAB",
+        "wtr-lab.com"
+      ],
+      [
+        "TeenFic",
+        "teenfic.net"
+      ],
+      [
+        "Quotev",
+        "quotev.com"
+      ],
+      [
+        "FanFiction.net",
+        "fanfiction.net"
+      ],
+      [
+        "ReaderNovel",
+        "readernovel.net"
+      ],
+      [
+        "Novellunar",
+        "novellunar.com"
+      ],
+      [
+        "Standard Ebooks",
+        "standardebooks.org"
+      ],
+      [
+        "Gutenberg AU",
+        "gutenberg.net.au"
+      ],
+      [
+        "Wikisource",
+        "en.wikisource.org"
+      ],
+      [
+        "Authorama",
+        "authorama.com"
+      ]
     ],
-    "sourcesCard": [
-      "Find stories from websites",
-      "Browse stories from familiar reading sites right in the app, or add a site you read often."
+    "langChips": [
+      "English",
+      "Tiếng Việt",
+      "中文",
+      "Other"
+    ],
+    "sourcesCount": "100+ story sources",
+    "sourcesCountShort": "100+",
+    "browseCard": [
+      "Browse story sites in the app",
+      "Open a familiar story site inside the app, pick a story, and tap Add to library."
     ],
     "phone": {
-      "findFromWeb": "Find stories from websites",
-      "seeAll": "All",
-      "sourcesTitle": "Story sources",
-      "searchPlaceholder": "Search stories or paste a link"
+      "sourcesTitle": "Explore",
+      "searchPlaceholder": "Search stories or paste a link",
+      "importBtn": "Add to library",
+      "moreSources": "more"
     }
   },
   "vi": {
     "sources": [
-      "Wattpad",
-      "TruyenFull",
-      "MeTruyenCV",
-      "TruyenCV",
-      "SSTruyen",
-      "TangThuVien",
-      "Wikidich",
-      "WebTruyen"
+      [
+        "Wattpad",
+        "wattpad.com"
+      ],
+      [
+        "TruyenFull",
+        "truyenfull.live"
+      ],
+      [
+        "XTruyen",
+        "xtruyen.vn"
+      ],
+      [
+        "Wikicv",
+        "wikicv.org"
+      ],
+      [
+        "MeTruyenChu",
+        "metruyenchu.com.vn"
+      ],
+      [
+        "TruyenC",
+        "truyenc.com"
+      ],
+      [
+        "TruyenDich",
+        "truyendich.store"
+      ],
+      [
+        "SangTacViet",
+        "vn.sangtacviet.app"
+      ],
+      [
+        "Tiểu Thuyết VN",
+        "tieuthuyet.vn"
+      ],
+      [
+        "TruyệnHub",
+        "truyenhub.net"
+      ],
+      [
+        "Docln",
+        "docln.sbs"
+      ],
+      [
+        "SSTruyen",
+        "sstruyen.pics"
+      ],
+      [
+        "Webnovel.vn",
+        "webnovel.vn"
+      ],
+      [
+        "Royal Road",
+        "royalroad.com"
+      ],
+      [
+        "FanFiction.net",
+        "fanfiction.net"
+      ]
     ],
-    "sourcesCard": [
-      "Tìm truyện từ nhiều website",
-      "Duyệt truyện từ các trang đọc quen thuộc ngay trong app, hoặc thêm website bạn hay đọc."
+    "langChips": [
+      "Tiếng Việt",
+      "English",
+      "中文",
+      "Khác"
+    ],
+    "sourcesCount": "100+ nguồn truyện",
+    "sourcesCountShort": "100+",
+    "browseCard": [
+      "Duyệt web truyện ngay trong app",
+      "Mở trang truyện quen thuộc ngay trong app, chọn truyện và bấm Thêm vào thư viện."
     ],
     "phone": {
-      "findFromWeb": "Tìm truyện từ website",
-      "seeAll": "Tất cả",
-      "sourcesTitle": "Nguồn truyện",
-      "searchPlaceholder": "Tìm truyện hoặc dán link"
+      "sourcesTitle": "Khám phá",
+      "searchPlaceholder": "Tìm truyện hoặc dán link",
+      "importBtn": "Thêm vào thư viện",
+      "moreSources": "nguồn"
     }
   },
   "hi": {
     "sources": [
-      "Wattpad",
-      "Pratilipi",
-      "StoryMirror",
-      "Matrubharti",
-      "Webnovel",
-      "Royal Road",
-      "AO3",
-      "FanFiction"
+      [
+        "Wattpad",
+        "wattpad.com"
+      ],
+      [
+        "विकिस्रोत",
+        "hi.wikisource.org"
+      ],
+      [
+        "Royal Road",
+        "royalroad.com"
+      ],
+      [
+        "Webnovel",
+        "webnovel.com"
+      ],
+      [
+        "Stck",
+        "stck.me"
+      ],
+      [
+        "FreeWebNovel",
+        "freewebnovel.com"
+      ],
+      [
+        "WTR-LAB",
+        "wtr-lab.com"
+      ],
+      [
+        "TeenFic",
+        "teenfic.net"
+      ],
+      [
+        "Quotev",
+        "quotev.com"
+      ],
+      [
+        "FanFiction.net",
+        "fanfiction.net"
+      ],
+      [
+        "ReaderNovel",
+        "readernovel.net"
+      ],
+      [
+        "Novellunar",
+        "novellunar.com"
+      ],
+      [
+        "Standard Ebooks",
+        "standardebooks.org"
+      ],
+      [
+        "Gutenberg AU",
+        "gutenberg.net.au"
+      ],
+      [
+        "Authorama",
+        "authorama.com"
+      ]
     ],
-    "sourcesCard": [
-      "वेबसाइटों से कहानियाँ खोजें",
-      "ऐप में ही जानी-पहचानी रीडिंग साइटों से कहानियाँ देखें, या अपनी पसंदीदा साइट जोड़ें।"
+    "langChips": [
+      "हिन्दी",
+      "English",
+      "Tiếng Việt",
+      "अन्य"
+    ],
+    "sourcesCount": "100+ कहानी सोर्स",
+    "sourcesCountShort": "100+",
+    "browseCard": [
+      "ऐप में ही स्टोरी साइट ब्राउज़ करें",
+      "जानी-पहचानी स्टोरी साइट ऐप में खोलें, कहानी चुनें और लाइब्रेरी में जोड़ें पर टैप करें।"
     ],
     "phone": {
-      "findFromWeb": "वेबसाइट से कहानियाँ खोजें",
-      "seeAll": "सभी",
-      "sourcesTitle": "कहानी के सोर्स",
-      "searchPlaceholder": "कहानी खोजें या लिंक पेस्ट करें"
+      "sourcesTitle": "एक्सप्लोर",
+      "searchPlaceholder": "कहानी खोजें या लिंक पेस्ट करें",
+      "importBtn": "लाइब्रेरी में जोड़ें",
+      "moreSources": "सोर्स"
     }
   },
   "id": {
     "sources": [
-      "Wattpad",
-      "NovelToon",
-      "Fizzo",
-      "Cabaca",
-      "KaryaKarsa",
-      "GoodNovel",
-      "Webnovel",
-      "Storial"
+      [
+        "Wattpad",
+        "wattpad.com"
+      ],
+      [
+        "Wikisumber",
+        "id.wikisource.org"
+      ],
+      [
+        "Royal Road",
+        "royalroad.com"
+      ],
+      [
+        "Webnovel",
+        "webnovel.com"
+      ],
+      [
+        "Stck",
+        "stck.me"
+      ],
+      [
+        "FreeWebNovel",
+        "freewebnovel.com"
+      ],
+      [
+        "WTR-LAB",
+        "wtr-lab.com"
+      ],
+      [
+        "TeenFic",
+        "teenfic.net"
+      ],
+      [
+        "Quotev",
+        "quotev.com"
+      ],
+      [
+        "FanFiction.net",
+        "fanfiction.net"
+      ],
+      [
+        "ReaderNovel",
+        "readernovel.net"
+      ],
+      [
+        "Novellunar",
+        "novellunar.com"
+      ],
+      [
+        "Standard Ebooks",
+        "standardebooks.org"
+      ],
+      [
+        "Gutenberg AU",
+        "gutenberg.net.au"
+      ],
+      [
+        "Authorama",
+        "authorama.com"
+      ]
     ],
-    "sourcesCard": [
-      "Cari cerita dari banyak situs",
-      "Jelajahi cerita dari situs baca favorit langsung di aplikasi, atau tambahkan situs yang sering kamu baca."
+    "langChips": [
+      "Indonesia",
+      "English",
+      "Tiếng Việt",
+      "Lainnya"
+    ],
+    "sourcesCount": "100+ sumber cerita",
+    "sourcesCountShort": "100+",
+    "browseCard": [
+      "Jelajahi situs cerita di aplikasi",
+      "Buka situs cerita favorit di dalam aplikasi, pilih cerita, lalu ketuk Tambah ke pustaka."
     ],
     "phone": {
-      "findFromWeb": "Cari cerita dari situs",
-      "seeAll": "Semua",
-      "sourcesTitle": "Sumber cerita",
-      "searchPlaceholder": "Cari cerita atau tempel tautan"
+      "sourcesTitle": "Jelajahi",
+      "searchPlaceholder": "Cari cerita atau tempel tautan",
+      "importBtn": "Tambah ke pustaka",
+      "moreSources": "sumber"
     }
   },
   "ar": {
     "sources": [
-      "Wattpad",
-      "Webnovel",
-      "Royal Road",
-      "AO3",
-      "FanFiction",
-      "Inkitt",
-      "Tapas",
-      "Scribble Hub"
+      [
+        "Wattpad",
+        "wattpad.com"
+      ],
+      [
+        "ويكي مصدر",
+        "ar.wikisource.org"
+      ],
+      [
+        "Royal Road",
+        "royalroad.com"
+      ],
+      [
+        "Webnovel",
+        "webnovel.com"
+      ],
+      [
+        "Stck",
+        "stck.me"
+      ],
+      [
+        "FreeWebNovel",
+        "freewebnovel.com"
+      ],
+      [
+        "WTR-LAB",
+        "wtr-lab.com"
+      ],
+      [
+        "TeenFic",
+        "teenfic.net"
+      ],
+      [
+        "Quotev",
+        "quotev.com"
+      ],
+      [
+        "FanFiction.net",
+        "fanfiction.net"
+      ],
+      [
+        "ReaderNovel",
+        "readernovel.net"
+      ],
+      [
+        "Novellunar",
+        "novellunar.com"
+      ],
+      [
+        "Standard Ebooks",
+        "standardebooks.org"
+      ],
+      [
+        "Gutenberg AU",
+        "gutenberg.net.au"
+      ],
+      [
+        "Authorama",
+        "authorama.com"
+      ]
     ],
-    "sourcesCard": [
-      "ابحث عن روايات من مواقع كثيرة",
-      "تصفّح الروايات من مواقع القراءة المعروفة داخل التطبيق، أو أضف موقعاً تقرأ منه كثيراً."
+    "langChips": [
+      "العربية",
+      "English",
+      "Tiếng Việt",
+      "أخرى"
+    ],
+    "sourcesCount": "أكثر من 100 مصدر للروايات",
+    "sourcesCountShort": "100+",
+    "browseCard": [
+      "تصفّح مواقع الروايات داخل التطبيق",
+      "افتح موقع روايات مألوفاً داخل التطبيق، واختر رواية، ثم اضغط إضافة إلى المكتبة."
     ],
     "phone": {
-      "findFromWeb": "ابحث عن روايات من المواقع",
-      "seeAll": "الكل",
-      "sourcesTitle": "مصادر الروايات",
-      "searchPlaceholder": "ابحث عن رواية أو ألصق رابطاً"
+      "sourcesTitle": "استكشاف",
+      "searchPlaceholder": "ابحث عن رواية أو ألصق رابطاً",
+      "importBtn": "إضافة إلى المكتبة",
+      "moreSources": "مصدر"
     }
   }
 };
 for (const [lang, extra] of Object.entries(homeSourceCopy)) {
   Object.assign(homeUi[lang], { ...extra, phone: { ...homeUi[lang].phone, ...extra.phone } });
+}
+
+// Real store data, read from the public listings on 2026-12-09:
+// App Store (VN) 4.95 from 41 ratings; Google Play 4.8 from 276 reviews, 10K+ downloads.
+// Quotes are 5-star reviews copied word for word; do not edit or translate them.
+const storeStats = { appStore: 4.9, appStoreCount: 41, googlePlay: 4.8, googlePlayCount: 276, downloads: 10000 };
+// 5-star reviews copied word for word from the App Store and Google Play (2026-12-09).
+// Only reviews that praise the app; long ones are cut where marked with "…", never reworded.
+const storeReviews = [
+  { store: "googlePlay", lang: "vi", name: "Chi Kim", date: "2026-09-24", text: "quá đỉnh luôn, đây là app mà mình tìm kiếm lâu nay🥰 vì truyện chữ đa dạng nhưng mà lười đọc+đọc nhiều đau mắt,app này chỉ việc liên kết link của các nguồn đọc truyện chữ là nó đọc cho nghe rồi, có đủ thể loại giọng …" },
+  { store: "appStore", lang: "vi", name: "AudreyNguyen", date: "2026-10-25", title: "Cảm ơn người đã tạo ra app này", text: "App quá tiện lợi,k quảng cáo,k mất phí,100 điểm" },
+  { store: "googlePlay", lang: "vi", name: "Hai Hong", date: "2026-08-21", text: "1 tỷ điểm admin oiii, giải cứu đôi mắt sắp nổ của em 1 mạng, em cảm ơn nhiều lắm (update là thực sự kco mạng cũng nghe đc í yêu admin lắm cơooooooo)😭😭😭" },
+  { store: "googlePlay", lang: "vi", name: "Phuong Tran", date: "2026-09-29", text: "app hay nha, có nhiều nguồn để tìm truyện, hôm trước có nói app làm thêm phần nghe offline,hok ngờ app làm thật còn báo tui nữa, rất nhiệt tình nha hi vọng app tiếp tục phát triển như vậy, có 10* là tui cho luôn. …" },
+  { store: "googlePlay", lang: "vi", name: "Vuive Ngocquyen", date: "2026-10-15", text: "app nghe truyện đủ thể loại .tất cả trong một 👍👍👍👍👍" },
+  { store: "googlePlay", lang: "vi", name: "Đăng Cao Trần Văn", date: "2026-11-22", text: "không quảng cáo không nạp tiền 1000đ cho admin chắc làm vì đam mê 🤣" },
+  { store: "googlePlay", lang: "vi", name: "Phạm PyJ", date: "2026-10-31", text: "xịn phết. phù hợp vs người lười đọc như tôi" },
+  { store: "googlePlay", lang: "vi", name: "Hoàng Hưng Võ", date: "2026-09-12", text: "App Rất Hay, Có Thể Sửa Lỗi Và Góp Ý,... Và App Đã Thực Hiện Rất Tốt, Đã Làm Được, Luôn Cập Nhật, Góp Ý Của Người Dùng Để Khắc Phục Lỗi,... Tuyệt. …" },
+  { store: "googlePlay", lang: "vi", name: "Nhi Nguyen", date: "2026-11-28", text: "app hay,nếu tìm không ra truyện thì dán đường link,dễ tìm kiếm hơn" },
+  { store: "googlePlay", lang: "vi", name: "Xuân Đoàn Nguyễn", date: "2026-08-19", text: "Không ngờ có một ứng dụng tuyệt vời đến vậy" },
+  { store: "googlePlay", lang: "vi", name: "Huy Trần", date: "2026-11-05", text: "app nghe tốt ngon ko quảng cáo ko tính phí ko biết app kiếm tiền kiểu gì 😆 …" },
+  { store: "googlePlay", lang: "vi", name: "Đại Hoàng", date: "2026-09-15", text: "app rất nhanh,thao tác dể dàng,100 điểm không có nhưng" },
+  { store: "googlePlay", lang: "vi", name: "Bùi Trung Tính", date: "2026-11-05", text: "tìm được chân ái hihi😍" },
+  { store: "googlePlay", lang: "vi", name: "Hoàng Dung", date: "2026-11-24", text: "Xịn, tui thik con app này✨✨" },
+  { store: "googlePlay", lang: "vi", name: "Anh Thư", date: "2026-12-02", text: "siu siu đáng giá 10* lun" },
+  { store: "googlePlay", lang: "vi", name: "Gia Hân Nguyễn", date: "2026-10-27", text: "Trải nghiệm tuyệt vời👍👍👍" },
+  { store: "googlePlay", lang: "en", name: "osmankhan", date: "2026-09-30", text: "this is an amazing text to speech app for Wattpad the voices are good from english" },
+  { store: "googlePlay", lang: "en", name: "Gracious Omogbai", date: "2026-10-09", text: "it's good I recommend it for listening to stories you can even import background music in the newest update thank you C:" },
+  { store: "googlePlay", lang: "en", name: "Iceystorm", date: "2026-09-30", text: "Amazing audio and immersive background music" }
+];
+const homeReviewCopy = {
+  en: { eyebrow: "Real reviews", heading: "What listeners say about Watt Audio", note: "Quoted word for word from 5-star reviews on the App Store and Google Play.", ratings: "ratings", reviews: "reviews", downloads: "downloads", stars: "5 out of 5 stars" },
+  vi: { eyebrow: "Đánh giá thật", heading: "Người nghe nói gì về Watt Audio", note: "Trích nguyên văn đánh giá 5 sao trên App Store và Google Play.", ratings: "lượt đánh giá", reviews: "đánh giá", downloads: "lượt tải", stars: "5 trên 5 sao" },
+  hi: { eyebrow: "असली रिव्यू", heading: "सुनने वाले Watt Audio के बारे में क्या कहते हैं", note: "App Store और Google Play की 5-स्टार रिव्यू, बिना किसी बदलाव के।", ratings: "रेटिंग", reviews: "रिव्यू", downloads: "डाउनलोड", stars: "5 में से 5 स्टार" },
+  id: { eyebrow: "Ulasan asli", heading: "Kata pendengar tentang Watt Audio", note: "Dikutip apa adanya dari ulasan bintang 5 di App Store dan Google Play.", ratings: "rating", reviews: "ulasan", downloads: "unduhan", stars: "5 dari 5 bintang" },
+  ar: { eyebrow: "تقييمات حقيقية", heading: "ماذا يقول المستمعون عن Watt Audio", note: "منقولة كما هي من تقييمات 5 نجوم على App Store وGoogle Play.", ratings: "تقييم", reviews: "مراجعة", downloads: "تنزيل", stars: "5 من 5 نجوم" }
+};
+const numberLocale = { en: "en-US", vi: "vi-VN", hi: "en-IN", id: "id-ID", ar: "en-US" };
+const starRow = `<span class="stars" aria-hidden="true">${'<svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg>'.repeat(5)}</span>`;
+
+// Auto-scrolling strip of supported story sources under the hero: this page's
+// sources first, then the ones the other languages list, without repeats.
+function sourceMarquee(lang) {
+  const seen = new Set();
+  const order = [lang, ...Object.keys(homeSourceCopy).filter((other) => other !== lang)];
+  const sources = order.flatMap((code) => homeSourceCopy[code].sources).filter(([, host]) => !seen.has(host) && seen.add(host));
+  const items = sources.map(([name, host]) => `<li><img src="../assets/sources/${host}.png" width="32" height="32" alt="" loading="lazy" /><span>${escapeHtml(name)}</span></li>`).join("");
+  return `<section class="mq" aria-label="${escapeHtml(homeUi[lang].sourcesCount)}">
+      <p class="mq-label">${escapeHtml(homeUi[lang].sourcesCount)}</p>
+      <div class="mq-band">
+        <ul class="mq-track">${items}</ul>
+        <ul class="mq-track" aria-hidden="true">${items}</ul>
+      </div>
+    </section>`;
+}
+
+function reviewsSection(lang) {
+  const c = homeReviewCopy[lang];
+  const loc = numberLocale[lang];
+  const num = (n, digits = 1) => n.toLocaleString(loc, { minimumFractionDigits: digits, maximumFractionDigits: digits });
+  const downloads = new Intl.NumberFormat(loc, { notation: "compact" }).format(storeStats.downloads).replace(/\s/g, "") + "+";
+  const date = (iso) => new Intl.DateTimeFormat(lang === "ar" ? "ar" : loc, { day: "numeric", month: "long", year: "numeric" }).format(new Date(iso + "T12:00:00Z"));
+  // Readers of this page's language see a review in their language first.
+  const first = lang === "vi" ? "vi" : "en";
+  const reviews = [...storeReviews].sort((a, b) => (b.lang === first) - (a.lang === first));
+  const storeIcon = { appStore: homeIcons.apple, googlePlay: homeIcons.play };
+  const storeName = { appStore: "App Store", googlePlay: "Google Play" };
+  return `<section class="sec rv-sec" aria-labelledby="rv-h">
+      <div class="c">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">${escapeHtml(c.eyebrow)}</span>
+            <h2 class="h2" id="rv-h">${escapeHtml(c.heading)}</h2>
+          </div>
+          <div class="sec-tools">
+            <button class="rail-btn prev" type="button" data-rail="reviews" data-dir="-1" aria-label="${escapeHtml(homeUi[lang].prev)}">${homeIcons.arrow}</button>
+            <button class="rail-btn next" type="button" data-rail="reviews" data-dir="1" aria-label="${escapeHtml(homeUi[lang].next)}">${homeIcons.arrow}</button>
+          </div>
+        </div>
+        <div class="rv-stats">
+          <a class="rv-stat" href="${iosUrl}" rel="noopener"><span class="rv-logo">${homeIcons.apple}</span><b>${num(storeStats.appStore)}</b>${starRow}<small>App Store · ${num(storeStats.appStoreCount, 0)} ${escapeHtml(c.ratings)}</small></a>
+          <a class="rv-stat" href="${androidUrl}" rel="noopener"><span class="rv-logo">${homeIcons.play}</span><b>${num(storeStats.googlePlay)}</b>${starRow}<small>Google Play · ${num(storeStats.googlePlayCount, 0)} ${escapeHtml(c.reviews)} · <bdi dir="ltr">${downloads}</bdi> ${escapeHtml(c.downloads)}</small></a>
+        </div>
+        <div class="rail rv-rail" id="rail-reviews">
+          ${reviews.map((r) => `<figure class="rv-card">
+            <div class="rv-top"><span role="img" aria-label="${escapeHtml(c.stars)}">${starRow}</span><span class="rv-store">${storeIcon[r.store]}${storeName[r.store]}</span></div>
+            <blockquote lang="${r.lang}" dir="ltr">${r.title ? `<b>${escapeHtml(r.title)}</b>` : ""}<p>${escapeHtml(r.text)}</p></blockquote>
+            <figcaption><span class="rv-avatar" aria-hidden="true">${escapeHtml(r.name.trim()[0].toUpperCase())}</span><span><b>${escapeHtml(r.name)}</b><small>${date(r.date)}</small></span></figcaption>
+          </figure>`).join("\n          ")}
+        </div>
+        <p class="rv-note">${escapeHtml(c.note)}</p>
+      </div>
+    </section>`;
 }
 
 const coverPalettes = [
@@ -9150,7 +9543,7 @@ function coverVars(key) {
 }
 
 // Story genres for homepage covers. Each story is matched to one genre from its motif and title;
-// the cover art lives at assets/covers/<key>.webp (falls back to a gradient when missing).
+// the cover art lives at assets/covers/<key>.svg (falls back to a gradient when missing).
 const storyGenres = [
   { key: "transmigration", test: /transmigrat|xuyên sách|xuyên không|xuyên vào|xuyên thành/i, label: { en: "Transmigration", vi: "Xuyên sách", hi: "दूसरी दुनिया", id: "Transmigrasi", ar: "انتقال بين العوالم" } },
   { key: "rebirth", test: /rebirth|reborn|reincarnat|regress|second life|trọng sinh|tái sinh|sống lại|làm lại cuộc đời/i, label: { en: "Rebirth", vi: "Trọng sinh", hi: "पुनर्जन्म", id: "Terlahir kembali", ar: "ولادة جديدة" } },
@@ -9176,7 +9569,7 @@ function storyGenreOf(topic) {
 const coverImageCache = new Map();
 function genreCoverPath(key) {
   if (!coverImageCache.has(key)) {
-    const rel = `/assets/covers/${key}.webp`;
+    const rel = `/assets/covers/${key}.svg`;
     coverImageCache.set(key, fs.existsSync(path.join(process.cwd(), rel)) ? rel : "");
   }
   return coverImageCache.get(key);
@@ -9249,27 +9642,6 @@ function phoneStatusBar() {
           <div class="ph-status"><span>9:41</span><span class="ph-sig"><i></i><i></i><i></i><i></i><em></em></span></div>`;
 }
 
-function libraryScreen(lang, stories) {
-  const p = homeUi[lang].phone;
-  const chapterCounts = [97, 61, 42];
-  const rows = stories.slice(0, 3).map((topic, index) => `
-            <div class="ap-card">
-              <div class="cover cv-sm" style="${coverStyle(topic)}"></div>
-              <div><b>${escapeHtml(topic.storyTitle)}</b><small>${chapterCounts[index]} ${escapeHtml(p.chaptersUnit)}</small><i class="ap-prog" style="--w:${[72, 35, 100][index]}%"></i></div>
-            </div>`).join("");
-  return `<div class="ph-screen">
-          ${phoneStatusBar()}
-          <div class="ap-head">
-            <img src="..${appIcon.src}" width="34" height="34" alt="" loading="lazy" />
-            <b>Watt Audio</b>
-          </div>
-          <div class="ap-add">+ ${escapeHtml(p.addStory)}</div>
-          <div class="ap-row"><b>${escapeHtml(p.library)}</b></div>
-          ${rows}
-          <div class="ap-web"><div class="ap-row"><b>${escapeHtml(p.findFromWeb)}</b><small>${escapeHtml(p.seeAll)} ›</small></div><div class="ap-web-row">${homeUi[lang].sources.slice(0, 5).map((name) => `<span>${sourceLogo(name)}<small>${escapeHtml(name)}</small></span>`).join("")}<span><span class="src-logo src-plus">+</span><small>&nbsp;</small></span></div></div>
-        </div>`;
-}
-
 function playerScreen(lang, story) {
   const p = homeUi[lang].phone;
   const title = story ? story.storyTitle : "Watt Audio";
@@ -9312,25 +9684,42 @@ function stepScreens(lang, stories) {
   ];
 }
 
-function sourceInitials(name) {
-  const caps = name.match(/[A-Z0-9]/g) || [];
-  return (caps.slice(0, 2).join("") || name.charAt(0)).toUpperCase();
+// Real favicon of a story source, saved under assets/sources/<host>.png.
+function sourceLogo([name, host], cls = "src-logo") {
+  return `<span class="${cls}"><img src="../assets/sources/${host}.png" width="64" height="64" alt="" loading="lazy" /></span>`;
 }
 
-function sourceLogo(name, cls = "src-logo") {
-  return `<span class="${cls} cover" style="${coverVars(name)}"><b>${escapeHtml(sourceInitials(name))}</b></span>`;
-}
+const searchIcon = `<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></g></svg>`;
 
-function sourcesScreen(lang) {
+// Hero screen: the Explore page with the story-source grid (the product's key selling point).
+function exploreScreen(lang) {
   const ui = homeUi[lang];
   const p = ui.phone;
+  return `<div class="ph-screen">
+          ${phoneStatusBar()}
+          <div class="ex-head"><b>${escapeHtml(p.sourcesTitle)}</b><span class="ex-count">${escapeHtml(ui.sourcesCountShort)} ${escapeHtml(p.moreSources)}</span></div>
+          <div class="ms-search">${searchIcon}<span>${escapeHtml(p.searchPlaceholder)}</span></div>
+          <div class="ex-chips">${ui.langChips.map((chip, index) => `<span${index === 0 ? ` class="on"` : ""}>${escapeHtml(chip)}</span>`).join("")}</div>
+          <div class="ex-grid">
+            ${ui.sources.map((source) => `<div class="ex-tile">${sourceLogo(source)}<small>${escapeHtml(source[0])}</small></div>`).join("\n            ")}
+            <div class="ex-tile ex-more"><span class="src-logo">${escapeHtml(ui.sourcesCountShort)}</span><small>${escapeHtml(p.moreSources)}</small></div>
+          </div>
+        </div>`;
+}
+
+// Demo card: a story site opened in the in-app browser, ready to import.
+function browseScreen(lang, stories) {
+  const ui = homeUi[lang];
+  const p = ui.phone;
+  const site = ui.sources[1] || ui.sources[0];
+  const story = stories[3] || stories[0];
+  const title = story ? story.storyTitle : "Watt Audio";
+  const skeleton = `<div class="br-line"><b></b><b></b></div>`;
   return `<div class="mini-screen tall">
-              <div class="ms-bar"><span>‹</span><b>${escapeHtml(p.sourcesTitle)}</b></div>
-              <div class="ms-search"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></g></svg><span>${escapeHtml(p.searchPlaceholder)}</span></div>
-              <div class="src-grid">
-                ${ui.sources.map((name) => `<div class="src-tile">${sourceLogo(name)}<small>${escapeHtml(name)}</small></div>`).join("\n                ")}
-                <div class="src-tile src-add"><span class="src-logo">+</span><small>${escapeHtml(p.addSource)}</small></div>
-              </div>
+              <div class="br-url"><span>‹</span><div>${sourceLogo(site, "br-fav")}<em>${escapeHtml(site[1])}</em></div><span>⋯</span></div>
+              <div class="br-story"><div class="cover cv-md" style="${story ? coverStyle(story) : coverVars("browse")}"></div><div><b>${escapeHtml(title)}</b><i></i><i></i></div></div>
+              ${skeleton}${skeleton}${skeleton}${skeleton}
+              <div class="ap-add br-import">+ ${escapeHtml(p.importBtn)}</div>
             </div>`;
 }
 
@@ -9436,18 +9825,27 @@ const homeCss = `
   .hero-note span { display:inline-flex; align-items:center; gap:7px; font-size:14px; font-weight:500; color:#4f463f; }
   .hero-note svg { width:18px; height:18px; padding:3px; border-radius:50%; background:var(--o); color:#fff; }
   .stage { position:relative; height:640px; }
+  /* Desktop: keep hero + source strip inside the first viewport. */
+  @media (min-width:961px) {
+    .hero { padding:40px 0 16px; }
+    .hero h1 { margin:18px 0 18px; font-size:clamp(44px, 5vw, 70px); }
+    .hero .lead { font-size:19px; }
+    .hero .stores { margin-top:24px; }
+    .hero-note { margin-top:20px; }
+    .stage { zoom:.92; width:560px; max-width:100%; margin-inline:auto; }
+    .mq { padding-top:0; }
+  }
+  @media (min-width:961px) and (max-height:820px) {
+    .hero { padding-top:28px; }
+    .hero h1 { font-size:clamp(40px, 4.2vw, 58px); margin:12px 0 12px; }
+    .hero .lead { font-size:17px; }
+    .stage { zoom:.78; }
+    .mq-band { padding:18px 0; }
+  }
   .stage::before { content:""; position:absolute; inset:60px 20px 40px; border-radius:50%; background:radial-gradient(circle at 50% 45%, rgba(247,78,5,.32), rgba(247,78,5,0) 68%); filter:blur(8px); }
   .stage .phone.front { position:absolute; top:18px; inset-inline-end:36px; z-index:2; }
   .stage .phone.back { position:absolute; top:84px; inset-inline-start:4px; z-index:1; transform:rotate(-7deg) scale(.86); transform-origin:center; }
   [dir="rtl"] .stage .phone.back { transform:rotate(7deg) scale(.86); }
-  .float { position:absolute; z-index:3; display:flex; align-items:center; gap:12px; padding:12px 16px; border-radius:18px; background:#fff; box-shadow:0 20px 44px rgba(70,30,5,.18); font-size:13px; font-weight:500; color:var(--ink); }
-  .float small { display:block; font-weight:500; color:var(--mut); font-size:12px; }
-  .float .fi { width:38px; height:38px; border-radius:12px; display:grid; place-items:center; background:var(--cream); color:var(--o); flex:none; }
-  .float .fi svg { width:20px; height:20px; }
-  .float .fbar { display:block; width:150px; height:6px; margin-top:6px; border-radius:6px; background:#f3e6dc; overflow:hidden; }
-  .float .fbar b { display:block; width:78%; height:100%; background:linear-gradient(90deg, #ff8a3d, var(--o)); border-radius:6px; }
-  .float.f1 { top:26px; inset-inline-start:0; }
-  .float.f2 { bottom:0; inset-inline-start:20px; }
 
   /* Phone mockup */
   .phone { width:290px; height:600px; padding:11px; border-radius:48px; background:linear-gradient(145deg, #2b2b30, #0b0b0d); box-shadow:0 50px 90px rgba(80,30,0,.28), 0 0 0 1.5px #3a3a40 inset; }
@@ -9591,6 +9989,15 @@ const homeCss = `
   .sec-media { padding-bottom:24px; }
   .sec-head.center { justify-content:center; text-align:center; }
   .sec-head.center .sub { margin-inline:auto; }
+  .mq { padding:8px 0 24px; }
+  .mq-label { text-align:center; font-size:13px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--mut); margin:0 0 14px; }
+  .mq-band { display:flex; overflow:hidden; direction:ltr; background:#f8ead6; padding:26px 0; -webkit-mask-image:linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image:linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+  .mq-track { display:flex; flex:none; align-items:center; gap:64px; margin:0; padding:0 32px; list-style:none; animation:mq-scroll 140s linear infinite; }
+  .mq-band:hover .mq-track { animation-play-state:paused; }
+  .mq-track li { display:flex; align-items:center; gap:12px; flex:none; margin:0; padding:0; }
+  .mq-track img { width:32px; height:32px; border-radius:8px; background:#fff; object-fit:contain; filter:saturate(.85); }
+  .mq-track span { font-size:22px; font-weight:600; color:#3d342c; white-space:nowrap; letter-spacing:-.01em; }
+  @keyframes mq-scroll { to { transform:translateX(-100%); } }
   .media-grid { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:20px; }
   .media-card { margin:0; padding:0; display:flex; flex-direction:column; border-radius:32px; border:0; overflow:hidden; background:linear-gradient(165deg, #fff4ea 0%, #ffe0c9 100%); }
   .media-card:nth-child(1) { background:linear-gradient(165deg, #eef8f3 0%, #d3efe1 100%); }
@@ -9603,18 +10010,35 @@ const homeCss = `
   .ms-search { display:flex; align-items:center; gap:8px; height:38px; padding:0 12px; margin-bottom:14px; border-radius:11px; background:#17171d; border:1px solid #2a2a33; color:#8e8a94; }
   .ms-search svg { width:15px; height:15px; flex:none; }
   .ms-search span { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .src-grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; }
-  .src-tile { display:grid; justify-items:center; gap:7px; padding:12px 4px 10px; border-radius:12px; background:#15151a; text-align:center; min-width:0; }
-  .src-tile small { display:block; width:100%; font-size:10px; color:#c9c5cf; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .src-logo { width:36px; height:36px; border-radius:11px; display:grid; place-items:center; flex:none; color:#fff; }
-  .src-logo b { font-size:12px; font-weight:500; letter-spacing:.02em; }
-  .src-add .src-logo, .src-plus { background:#23232b; border:1px dashed #44444f; color:var(--o); font-size:18px; font-weight:500; }
-  .ap-web { margin-top:14px; }
-  .ap-web .ap-row small { color:var(--o); }
-  .ap-web-row { display:grid; grid-template-columns:repeat(6, 1fr); gap:4px; }
-  .ap-web-row > span { display:grid; justify-items:center; gap:5px; min-width:0; }
-  .ap-web-row .src-logo { width:34px; height:34px; border-radius:50%; }
-  .ap-web-row small { width:100%; text-align:center; font-size:8.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .src-logo { width:36px; height:36px; border-radius:11px; display:grid; place-items:center; flex:none; background:#fff; overflow:hidden; }
+  .src-logo img { width:70%; height:70%; object-fit:contain; }
+  .ex-head { display:flex; align-items:center; justify-content:space-between; margin:4px 2px 12px; }
+  .ex-head b { font-size:19px; }
+  .ex-count { padding:4px 10px; border-radius:999px; background:rgba(247,78,5,.16); color:#ff8a4c; font-size:11px; font-weight:500; }
+  .ph-screen .ms-search { margin-bottom:12px; }
+  .ex-chips { display:flex; gap:6px; margin-bottom:16px; overflow:hidden; }
+  .ex-chips span { padding:5px 11px; border-radius:999px; background:#1c1c23; border:1px solid #2a2a33; color:#c9c5cf; font-size:10.5px; white-space:nowrap; }
+  .ex-chips span.on { background:var(--o); border-color:var(--o); color:#fff; }
+  .ex-grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:14px 6px; }
+  .ex-tile { display:grid; justify-items:center; gap:6px; min-width:0; }
+  .ex-tile .src-logo { width:46px; height:46px; border-radius:14px; box-shadow:0 4px 12px rgba(0,0,0,.35); }
+  .ex-tile small { width:100%; text-align:center; font-size:9.5px; color:#c9c5cf; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin:0; }
+  .ex-more .src-logo { background:#23232b; border:1px dashed #4a4a56; color:#ff8a4c; font-size:12px; font-weight:600; }
+  .br-url { display:flex; align-items:center; gap:10px; margin-bottom:16px; color:#bdb9c3; }
+  .br-url > span { font-size:18px; }
+  .br-url > div { flex:1; display:flex; align-items:center; gap:7px; height:32px; padding:0 10px; border-radius:10px; background:#1c1c23; min-width:0; }
+  .br-url em { font-style:normal; font-size:11px; color:#d9d5dd; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; direction:ltr; }
+  .br-fav { width:16px; height:16px; border-radius:4px; background:#fff; display:grid; place-items:center; overflow:hidden; flex:none; }
+  .br-fav img { width:100%; height:100%; object-fit:contain; }
+  .br-story { display:flex; gap:12px; margin-bottom:12px; }
+  .br-story > div:last-child { flex:1; min-width:0; display:grid; align-content:start; gap:8px; }
+  .br-story b { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; font-size:12.5px; font-weight:500; line-height:1.35; }
+  .br-story i { display:block; height:6px; width:60%; border-radius:4px; background:#26262e; }
+  .br-story i + i { width:40%; }
+  .br-line { display:grid; gap:6px; padding:10px 0; border-bottom:1px solid #1d1d24; }
+  .br-line b { display:block; height:6px; border-radius:4px; background:#24242c; }
+  .br-line b + b { width:65%; background:#1c1c23; }
+  .mini-screen.tall .br-import { margin-top:16px; }
   .mini-screen.tall { padding:22px 16px 0; font-size:12px; }
   .ms-bar { display:flex; align-items:center; gap:10px; margin-bottom:16px; font-size:13px; }
   .ms-bar span { font-size:20px; line-height:1; color:#bdb9c3; }
@@ -9669,6 +10093,30 @@ const homeCss = `
   .dl-note { margin-top:18px; font-size:13px; }
 
   /* Guides */
+  .rv-stats { display:flex; flex-wrap:wrap; gap:16px; margin:-8px 0 28px; }
+  .rv-stat { display:grid; grid-template-columns:auto auto; grid-template-areas:"logo num" "logo stars" "meta meta"; column-gap:14px; row-gap:2px; align-items:center; justify-items:start; padding:18px 26px; border-radius:22px; background:#fff; border:1px solid var(--line); text-decoration:none; color:var(--ink); transition:border-color .15s ease, box-shadow .15s ease; }
+  .rv-stat:hover { border-color:rgba(247,78,5,.45); box-shadow:0 16px 36px rgba(70,30,5,.08); }
+  .rv-stat .rv-logo { grid-area:logo; width:44px; height:44px; border-radius:14px; background:var(--cream); display:grid; place-items:center; }
+  .rv-stat .rv-logo svg { width:24px; height:24px; }
+  .rv-stat b { grid-area:num; font-size:30px; font-weight:700; line-height:1; }
+  .rv-stat .stars { grid-area:stars; }
+  .rv-stat small { grid-area:meta; margin-top:10px; font-size:13px; color:var(--mut); }
+  .stars { display:inline-flex; gap:2px; color:#ffb400; }
+  .stars svg { width:16px; height:16px; }
+  .rv-rail { grid-auto-columns:340px; gap:18px; padding:6px 2px 24px; }
+  .rv-card { margin:0; scroll-snap-align:start; display:flex; flex-direction:column; gap:18px; padding:26px; border-radius:24px; background:#fff; border:1px solid var(--line); }
+  .rv-top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .rv-store { display:inline-flex; align-items:center; gap:6px; font-size:12px; font-weight:500; color:var(--mut); }
+  .rv-store svg { width:14px; height:14px; }
+  .rv-card blockquote { margin:0; flex:1; font-size:16px; line-height:1.6; color:var(--ink); text-align:start; }
+  .rv-card blockquote b { display:block; margin-bottom:6px; font-weight:600; }
+  .rv-card blockquote p { margin:0; color:#3b2f28; }
+  .rv-card blockquote p::before { content:"“"; } .rv-card blockquote p::after { content:"”"; }
+  .rv-card figcaption { display:flex; align-items:center; gap:12px; padding-top:18px; border-top:1px dashed var(--line); }
+  .rv-avatar { width:40px; height:40px; border-radius:50%; background:linear-gradient(135deg, #ff8a3d, #f74e05); color:#fff; display:grid; place-items:center; font-weight:600; flex:none; }
+  .rv-card figcaption b { display:block; font-size:15px; font-weight:600; }
+  .rv-card figcaption small { display:block; font-size:13px; color:var(--mut); }
+  .rv-sec p.rv-note { margin-top:8px; text-align:start; font-size:13px; color:var(--mut); }
   .guides { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:16px; }
   .guide { display:flex; gap:16px; padding:20px; border-radius:22px; border:1px solid var(--line); background:#fff; text-decoration:none; transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease; }
   .guide:hover { border-color:rgba(247,78,5,.45); box-shadow:0 16px 36px rgba(70,30,5,.08); transform:translateY(-2px); }
@@ -9753,21 +10201,23 @@ const homeCss = `
     .stage { height:560px; }
     .stage .phone.back { display:none; }
     .stage .phone.front { inset-inline-end:auto; left:50%; margin-left:-145px; }
-    .float.f1 { top:20px; left:0; }
-    .float.f2 { bottom:40px; right:0; left:auto; }
-    .float .fbar { width:110px; }
-    .feat-grid, .guides { grid-template-columns:1fr; }
+          .feat-grid, .guides { grid-template-columns:1fr; }
     .media-copy { padding:30px 24px 22px; }
     .media-copy h3 { font-size:22px; }
     .mini-phone.tall { width:270px; height:400px; }
     .rail { grid-auto-columns:150px; gap:14px; }
+    .rv-rail { grid-auto-columns:82%; }
+    .mq-band { padding:18px 0; }
+    .mq-track { gap:40px; padding:0 20px; }
+    .mq-track img { width:26px; height:26px; }
+    .mq-track span { font-size:18px; }
     .store-btn { min-width:0; flex:1 1 150px; padding:0 12px; gap:8px; }
     .store-btn b { font-size:16px; }
     .guide:nth-child(n+6) { display:none; }
     .hero h1 { font-size:40px; }
     .ft-grid { grid-template-columns:1fr; }
   }
-  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .sc-cover, .step, .guide, .store-btn { transition:none; } }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .sc-cover, .step, .guide, .store-btn { transition:none; } .mq-track { animation:none; } .mq-band { overflow-x:auto; } }
 `;
 
 function localizedHomeHtml(lang) {
@@ -9880,17 +10330,17 @@ ${analyticsTags}
           ${storeButtons(lang)}
           <div class="hero-note" aria-label="${escapeHtml(copy.trustLabel)}">
             <span>${homeIcons.check}${escapeHtml(ui.heroNote)}</span>
-            ${copy.trustChips.slice(1, 4).map((chip) => `<span>${homeIcons.check}${escapeHtml(chip)}</span>`).join("\n            ")}
+            ${[ui.sourcesCount, ...copy.trustChips.slice(1, 3)].map((chip) => `<span>${homeIcons.check}${escapeHtml(chip)}</span>`).join("\n            ")}
           </div>
         </div>
         <div class="stage" aria-hidden="true">
           <div class="phone back">${playerScreen(lang, stories[1] || stories[0])}</div>
-          <div class="phone front">${libraryScreen(lang, stories)}</div>
-          <div class="float f1"><span class="fi">${homeIcons.headphones}</span><div>${escapeHtml(p.converting)}<span class="fbar"><b></b></span></div></div>
-          <div class="float f2"><span class="fi">${homeIcons.moon}</span><div>${escapeHtml(p.sleepChip)}</div></div>
+          <div class="phone front">${exploreScreen(lang)}</div>
         </div>
       </div>
     </section>
+
+    ${sourceMarquee(lang)}
 
     <section class="sec sec-media" aria-labelledby="media-h">
       <div class="c">
@@ -9902,7 +10352,7 @@ ${analyticsTags}
           </div>
         </div>
         <div class="media-grid">
-          ${[[sourcesScreen(lang), ui.sourcesCard], [convertScreen(lang, stories), ui.mediaCards[0]], [fileScreen(lang), ui.mediaCards[1]]].map(([screen, [heading, text]]) => `<article class="media-card">
+          ${[[browseScreen(lang, stories), ui.browseCard], [convertScreen(lang, stories), ui.mediaCards[0]], [fileScreen(lang), ui.mediaCards[1]]].map(([screen, [heading, text]]) => `<article class="media-card">
             <div class="media-copy"><h3>${escapeHtml(heading)}</h3><p>${escapeHtml(text)}</p></div>
             <div class="media-art" aria-hidden="true"><div class="mini-phone tall">${screen}</div></div>
           </article>`).join("\n          ")}
@@ -9928,7 +10378,7 @@ ${stories.length ? `
           ${stories.map((topic) => {
             const genreLabel = storyGenreOf(topic).label[lang];
             return `<a class="sc" href="articles/${topic.slug}.html">
-            <div class="cover sc-cover" style="${coverStyle(topic)}"><em>${escapeHtml(genreLabel)}</em><span class="cv-play">${homeIcons.playSolid}</span><span>${escapeHtml(topic.storyTitle)}</span></div>
+            <div class="cover sc-cover" style="${coverStyle(topic)}"><em>${escapeHtml(genreLabel)}</em><span class="cv-play">${homeIcons.playSolid}</span></div>
             <h3>${escapeHtml(topic.storyTitle)}</h3>
             <p>${escapeHtml(ui.guideTag)}</p>
           </a>`;
@@ -9993,6 +10443,8 @@ ${stories.length ? `
         </div>
       </div>
     </section>
+
+    ${reviewsSection(lang)}
 
     <section class="sec" aria-labelledby="guides-h">
       <div class="c">
