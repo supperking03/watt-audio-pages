@@ -7568,6 +7568,36 @@ const topics = [
     idMotif: "romansa sekolah",
     arMotif: "رومانسية المدرسة",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "the-deal-with-romanov",
+    title: "The Deal With Romanov",
+    enMotif: "suspense and mystery",
+    viMotif: "kinh dị bí ẩn",
+    hiMotif: "सस्पेंस और रहस्य",
+    idMotif: "misteri dan ketegangan",
+    arMotif: "التشويق والغموض",
+    languages: ["en"]
+  }),
+  storyTitleTopic({
+    slug: "trung-sinh-toi-mac-ke-tra-xanh-bo-thi-dai-hoc-cuoi-bai-thien",
+    title: "Trùng Sinh Tôi Mặc Kệ Trà Xanh Bỏ Thi Đại Học Cưới Bái Thiến",
+    enMotif: "green tea rival, marriage drama and school romance",
+    viMotif: "trà xanh, cưới gả và vườn trường",
+    hiMotif: "छल भरी प्रतिद्वंद्वी, शादी का ड्रामा और कॉलेज रोमांस",
+    idMotif: "rival bermuka dua, drama pernikahan dan romansa sekolah",
+    arMotif: "المنافسة الماكرة, دراما الزواج و رومانسية المدرسة",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "ngay-dau-thuong-nhat-co-gap-nguoi-dan-ong-se-yeu-co-ca-mot-doi",
+    title: "Ngày Đau Thương Nhất, Cô Gặp Người Đàn Ông Sẽ Yêu Cô Cả Một Đời",
+    enMotif: "emotional angst",
+    viMotif: "ngược tâm",
+    hiMotif: "दर्द भरी कहानी",
+    idMotif: "kisah pilu",
+    arMotif: "الحكايات الموجعة",
+    languages: ["vi"]
   })
 ];
 
