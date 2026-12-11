@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:00:05.290Z",
+  "generatedAt": "2026-12-11T13:00:04.779Z",
   "date": "2026-12-11",
   "mode": "network",
   "languages": [
@@ -9,19 +9,49 @@
     "id",
     "ar"
   ],
-  "sourceCount": 1210,
+  "sourceCount": 1165,
   "scoring": "v4-multi-market-opportunity-demand-minus-audio-competition",
   "candidates": [
     {
-      "title": "Two Months of Tutoring",
-      "slug": "two-months-of-tutoring",
+      "title": "Tôi Càng Né Tránh, Ảnh Đế Tiêu Càng Bám Dính Không Buông",
+      "slug": "toi-cang-ne-tranh-anh-de-tieu-cang-bam-dinh-khong-buong",
+      "language": "vi",
+      "score": 70,
+      "demandScore": 68,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 1,
+      "audioCompetitionLevel": "low",
+      "opportunityScore": 70,
+      "enMotif": "Vietnamese web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "vi",
+          "query": "truyện wattpad audio full",
+          "text": "[Truyện Audio] Tôi Càng Né Tránh, Ảnh Đế Tiêu Càng Bám Dính Không Buông | Mèo Cưng Audio"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Tôi Càng Né Tránh, Ảnh Đế Tiêu Càng Bám Dính Không Buông\" \"truyện audio\"",
+          "text": "[Truyện Audio] Tôi Càng Né Tránh, Ảnh Đế Tiêu Càng Bám Dính Không Buông | Mèo Cưng Audio"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "Road Trip and Deception",
+      "slug": "road-trip-and-deception",
       "language": "en",
-      "score": 78,
-      "demandScore": 67,
+      "score": 69,
+      "demandScore": 64,
       "audioSignalScore": 11,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "none",
-      "opportunityScore": 78,
+      "audioCompetitionScore": 1,
+      "audioCompetitionLevel": "low",
+      "opportunityScore": 69,
       "enMotif": "web fiction and romance drama",
       "viMotif": "truyện mạng Việt và romance drama",
       "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
@@ -32,58 +62,58 @@
           "source": "youtube-search",
           "language": "en",
           "query": "wattpad story audio",
-          "text": "Two months of tutoring"
+          "text": "Road trip and deception"
         },
         {
           "source": "youtube-search",
-          "language": "id",
-          "query": "cerita wattpad audio lengkap",
-          "text": "Two months of tutoring"
+          "language": "en",
+          "query": "wattpad read aloud romance",
+          "text": "Road trip and deception"
         },
         {
           "source": "competition-error",
-          "query": "\"Two Months of Tutoring\" \"read aloud\"",
+          "query": "\"Road Trip and Deception\" \"read aloud\"",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"Two Months of Tutoring\" audio",
+          "query": "\"Road Trip and Deception\" audio",
           "text": "fetch failed"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Road Trip and Deception\" audiobook",
+          "text": "The Road Trip Survival Guide: Tips and Tricks… by Rob Taylor · Audiobook preview"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "Trùng Sinh Ngày Cha Mẹ Ly Hôn, Em Gái Đổi Lựa Chọn Còn Tôi Đổi Đời",
-      "slug": "trung-sinh-ngay-cha-me-ly-hon-em-gai-doi-lua-chon-con-toi-doi-doi",
+      "title": "Tôi Bị Kẻ Thù Của Anh Trai Mukbang Đến Phát Khóc",
+      "slug": "toi-bi-ke-thu-cua-anh-trai-mukbang-den-phat-khoc",
       "language": "vi",
-      "score": 64,
-      "demandScore": 62,
+      "score": 66,
+      "demandScore": 64,
       "audioSignalScore": 8,
       "audioCompetitionScore": 1,
       "audioCompetitionLevel": "low",
-      "opportunityScore": 64,
-      "enMotif": "rebirth and family drama",
-      "viMotif": "trọng sinh và gia đình",
-      "hiMotif": "पुनर्जन्म और पारिवारिक ड्रामा",
-      "idMotif": "terlahir kembali dan drama keluarga",
-      "arMotif": "العودة إلى الماضي و دراما عائلية",
+      "opportunityScore": 66,
+      "enMotif": "emotional angst",
+      "viMotif": "ngược tâm",
+      "hiMotif": "दर्द भरी कहानी",
+      "idMotif": "kisah pilu",
+      "arMotif": "الحكايات الموجعة",
       "evidence": [
         {
           "source": "youtube-search",
           "language": "vi",
-          "query": "truyện trọng sinh audio",
-          "text": "Full Audio | Trùng Sinh Ngày Cha Mẹ Ly Hôn, Em Gái Đổi Lựa Chọn Còn Tôi Đổi Đời | Bít Tết Audio"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Trùng Sinh Ngày Cha Mẹ Ly Hôn, Em Gái Đổi Lựa Chọn Còn Tôi Đổi Đời\" \"truyện audio\"",
-          "text": "fetch failed"
+          "query": "truyện wattpad audio full",
+          "text": "[Audio] Tôi Bị Kẻ Thù Của Anh Trai Mukbang Đến Phát Khóc | Mắc Cỡ Audio "
         },
         {
           "source": "youtube-audio-competition",
-          "query": "\"Trùng Sinh Ngày Cha Mẹ Ly Hôn, Em Gái Đổi Lựa Chọn Còn Tôi Đổi Đời\" audio",
-          "text": "Full Audio | Trùng Sinh Ngày Cha Mẹ Ly Hôn, Em Gái Đổi Lựa Chọn Còn Tôi Đổi Đời | Bít Tết Audio"
+          "query": "\"Tôi Bị Kẻ Thù Của Anh Trai Mukbang Đến Phát Khóc\" \"truyện audio\"",
+          "text": "[Audio] Tôi Bị Kẻ Thù Của Anh Trai Mukbang Đến Phát Khóc | Mắc Cỡ Audio "
         }
       ],
       "status": "draft"
@@ -118,76 +148,6 @@
         {
           "source": "competition-error",
           "query": "\"Trùng Sinh, Tôi Không Cản Cả Nhà Chị Dâu Nhặt Đồ Ôi Thiu Về Ăn\" \"truyện audio\"",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Trùng Sinh, Tôi Mặc Kệ Chị Họ Ngâm Bể Phốt Để Gả Vào Hào Môn",
-      "slug": "trung-sinh-toi-mac-ke-chi-ho-ngam-be-phot-de-ga-vao-hao-mon",
-      "language": "vi",
-      "score": 58,
-      "demandScore": 62,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 58,
-      "enMotif": "rebirth and rich-family romance",
-      "viMotif": "trọng sinh và hào môn",
-      "hiMotif": "पुनर्जन्म और अमीर परिवार की रोमांस",
-      "idMotif": "terlahir kembali dan romansa keluarga kaya",
-      "arMotif": "العودة إلى الماضي و رومانسية العائلات الثرية",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "vi",
-          "query": "truyện trọng sinh audio",
-          "text": "Full Audio | Trùng Sinh, Tôi Mặc Kệ Chị Họ Ngâm Bể Phốt Để Gả Vào Hào Môn | Bít Tết Audio"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Trùng Sinh, Tôi Mặc Kệ Chị Họ Ngâm Bể Phốt Để Gả Vào Hào Môn\" audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Trùng Sinh, Tôi Mặc Kệ Chị Họ Ngâm Bể Phốt Để Gả Vào Hào Môn\" \"truyện audio\"",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Trùng Sinh Trước Nồi Thịt Mốc, Tôi Nhìn Cả Nhà Ăn Đến Tuyệt Hậu",
-      "slug": "trung-sinh-truoc-noi-thit-moc-toi-nhin-ca-nha-an-den-tuyet-hau",
-      "language": "vi",
-      "score": 58,
-      "demandScore": 62,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 58,
-      "enMotif": "rebirth",
-      "viMotif": "trọng sinh",
-      "hiMotif": "पुनर्जन्म",
-      "idMotif": "terlahir kembali",
-      "arMotif": "العودة إلى الماضي",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "vi",
-          "query": "truyện trọng sinh audio",
-          "text": "Full Audio | Trùng Sinh Trước Nồi Thịt Mốc, Tôi Nhìn Cả Nhà Ăn Đến Tuyệt Hậu | Bít Tết Audio"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Trùng Sinh Trước Nồi Thịt Mốc, Tôi Nhìn Cả Nhà Ăn Đến Tuyệt Hậu\" audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Trùng Sinh Trước Nồi Thịt Mốc, Tôi Nhìn Cả Nhà Ăn Đến Tuyệt Hậu\" \"truyện audio\"",
           "text": "fetch failed"
         }
       ],
@@ -229,15 +189,50 @@
       "status": "draft"
     },
     {
-      "title": "Road Trip and Deception",
-      "slug": "road-trip-and-deception",
+      "title": "Trùng Sinh Ngày Cha Mẹ Ly Hôn, Em Gái Đổi Lựa Chọn Còn Tôi Đổi Đời",
+      "slug": "trung-sinh-ngay-cha-me-ly-hon-em-gai-doi-lua-chon-con-toi-doi-doi",
+      "language": "vi",
+      "score": 58,
+      "demandScore": 62,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "unknown",
+      "opportunityScore": 58,
+      "enMotif": "rebirth and family drama",
+      "viMotif": "trọng sinh và gia đình",
+      "hiMotif": "पुनर्जन्म और पारिवारिक ड्रामा",
+      "idMotif": "terlahir kembali dan drama keluarga",
+      "arMotif": "العودة إلى الماضي و دراما عائلية",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "vi",
+          "query": "truyện trọng sinh audio",
+          "text": "Full Audio | Trùng Sinh Ngày Cha Mẹ Ly Hôn, Em Gái Đổi Lựa Chọn Còn Tôi Đổi Đời | Bít Tết Audio"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"Trùng Sinh Ngày Cha Mẹ Ly Hôn, Em Gái Đổi Lựa Chọn Còn Tôi Đổi Đời\" audio",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"Trùng Sinh Ngày Cha Mẹ Ly Hôn, Em Gái Đổi Lựa Chọn Còn Tôi Đổi Đời\" \"truyện audio\"",
+          "text": "fetch failed"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "Defend Me, Attorney By Josh Gonzales (Part 1)",
+      "slug": "defend-me-attorney-by-josh-gonzales-part-1",
       "language": "en",
-      "score": 57,
-      "demandScore": 64,
-      "audioSignalScore": 11,
-      "audioCompetitionScore": 2,
-      "audioCompetitionLevel": "medium",
-      "opportunityScore": 57,
+      "score": 54,
+      "demandScore": 58,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "unknown",
+      "opportunityScore": 54,
       "enMotif": "web fiction and romance drama",
       "viMotif": "truyện mạng Việt và romance drama",
       "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
@@ -248,67 +243,21 @@
           "source": "youtube-search",
           "language": "en",
           "query": "wattpad story audio",
-          "text": "Road trip and deception"
-        },
-        {
-          "source": "youtube-search",
-          "language": "en",
-          "query": "wattpad read aloud romance",
-          "text": "Road trip and deception"
+          "text": "Law Series 1: Defend Me, Attorney by Josh Gonzales (Part 1)"
         },
         {
           "source": "competition-error",
-          "query": "\"Road Trip and Deception\" audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Road Trip and Deception\" audiobook",
-          "text": "The Road Trip Survival Guide: Tips and Tricks… by Rob Taylor · Audiobook preview"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Road Trip and Deception\" audiobook",
-          "text": "Let the Road Trip and Fun Begin Audiobook by Robert L. McHenry PhD"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "​طلقني بسبب زن أخته وتأخير حملي.. مكانوش يتوقعوا اللي هيحصل!",
-      "slug": "tlqny-bsbb-zn-akhth-wtakhyr-hmly-mkanwsh-ytwqawa-ally-hyhsl",
-      "language": "ar",
-      "score": 54,
-      "demandScore": 58,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 54,
-      "enMotif": "Vietnamese web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "ar",
-          "query": "رواية رومانسية صوتية كاملة",
-          "text": "​طلقني بسبب زن أخته وتأخير حملي.. مكانوش يتوقعوا اللي هيحصل! | الرزاق (القصة كاملة)"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"​طلقني بسبب زن أخته وتأخير حملي.. مكانوش يتوقعوا اللي هيحصل!\" صوتية",
+          "query": "\"Defend Me, Attorney By Josh Gonzales (Part 1)\" audiobook",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"​طلقني بسبب زن أخته وتأخير حملي.. مكانوش يتوقعوا اللي هيحصل!\" رواية صوتية",
+          "query": "\"Defend Me, Attorney By Josh Gonzales (Part 1)\" \"read aloud\"",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"​طلقني بسبب زن أخته وتأخير حملي.. مكانوش يتوقعوا اللي هيحصل!\" audio",
+          "query": "\"Defend Me, Attorney By Josh Gonzales (Part 1)\" audio",
           "text": "fetch failed"
         }
       ],
@@ -435,40 +384,40 @@
       "status": "draft"
     },
     {
-      "title": "قصة كاملة:غلطت فالكافي كنت كنتسنى عارض الأزياء الفقيروتزوجت بأول واحد دخل..طلع الملياردير مول الشركة",
-      "slug": "qsh-kamlh-ghltt-falkafy-knt-kntsna-aard-alazya-alfqyrwtzwjt-bawl-wahd-dkhl-tla-almlyardyr-mw",
-      "language": "ar",
+      "title": "Aftermath of the Attack",
+      "slug": "aftermath-of-the-attack",
+      "language": "id",
       "score": 52,
       "demandScore": 56,
       "audioSignalScore": 8,
       "audioCompetitionScore": 0,
       "audioCompetitionLevel": "unknown",
       "opportunityScore": 52,
-      "enMotif": "rich-family romance",
-      "viMotif": "hào môn",
-      "hiMotif": "अमीर परिवार की रोमांस",
-      "idMotif": "romansa keluarga kaya",
-      "arMotif": "رومانسية العائلات الثرية",
+      "enMotif": "suspense and mystery",
+      "viMotif": "kinh dị bí ẩn",
+      "hiMotif": "सस्पेंस और रहस्य",
+      "idMotif": "misteri dan ketegangan",
+      "arMotif": "التشويق والغموض",
       "evidence": [
         {
           "source": "youtube-search",
-          "language": "ar",
-          "query": "رواية رومانسية صوتية كاملة",
-          "text": "قصة كاملة:غلطت فالكافي😱كنت كنتسنى عارض الأزياء الفقيروتزوجت بأول واحد دخل..طلع الملياردير مول الشركة"
+          "language": "id",
+          "query": "cerita wattpad audio lengkap",
+          "text": "Aftermath of the attack"
         },
         {
           "source": "competition-error",
-          "query": "\"قصة كاملة:غلطت فالكافي كنت كنتسنى عارض الأزياء الفقيروتزوجت بأول واحد دخل..طلع الملياردير مول الشركة\" صوتية",
+          "query": "\"Aftermath of the Attack\" audio",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"قصة كاملة:غلطت فالكافي كنت كنتسنى عارض الأزياء الفقيروتزوجت بأول واحد دخل..طلع الملياردير مول الشركة\" رواية صوتية",
+          "query": "\"Aftermath of the Attack\" cerita audio",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"قصة كاملة:غلطت فالكافي كنت كنتسنى عارض الأزياء الفقيروتزوجت بأول واحد دخل..طلع الملياردير مول الشركة\" audio",
+          "query": "\"Aftermath of the Attack\" audiobook",
           "text": "fetch failed"
         }
       ],
@@ -595,48 +544,48 @@
       "status": "draft"
     },
     {
-      "title": "Cerita Cinta Bertepuk Sebelah Tangan",
-      "slug": "cerita-cinta-bertepuk-sebelah-tangan",
-      "language": "id",
-      "score": 50,
-      "demandScore": 62,
-      "audioSignalScore": 0,
+      "title": "I Could Not Stop Wanting Her",
+      "slug": "i-could-not-stop-wanting-her",
+      "language": "en",
+      "score": 48,
+      "demandScore": 52,
+      "audioSignalScore": 8,
       "audioCompetitionScore": 0,
       "audioCompetitionLevel": "unknown",
-      "opportunityScore": 50,
-      "enMotif": "web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "opportunityScore": 48,
+      "enMotif": "suspense and mystery",
+      "viMotif": "kinh dị bí ẩn",
+      "hiMotif": "सस्पेंस और रहस्य",
+      "idMotif": "misteri dan ketegangan",
+      "arMotif": "التشويق والغموض",
       "evidence": [
         {
-          "source": "google-demand-suggest",
-          "language": "id",
-          "query": "cerita wattpad cinta",
-          "text": "cerita wattpad cinta bertepuk sebelah tangan"
+          "source": "youtube-search",
+          "language": "en",
+          "query": "wattpad read aloud romance",
+          "text": "I Could Not Stop Wanting Her | Lesbian Romance Audiobook (WLW Love Story)"
         },
         {
           "source": "competition-error",
-          "query": "\"Cerita Cinta Bertepuk Sebelah Tangan\" audio",
+          "query": "\"I Could Not Stop Wanting Her\" audiobook",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"Cerita Cinta Bertepuk Sebelah Tangan\" cerita audio",
+          "query": "\"I Could Not Stop Wanting Her\" \"read aloud\"",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"Cerita Cinta Bertepuk Sebelah Tangan\" audiobook",
+          "query": "\"I Could Not Stop Wanting Her\" audio",
           "text": "fetch failed"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "I Don't Wanna Live Forever",
-      "slug": "i-don-t-wanna-live-forever",
+      "title": "Ruthless Marriage By Bella King",
+      "slug": "ruthless-marriage-by-bella-king",
       "language": "en",
       "score": 46,
       "demandScore": 50,
@@ -644,71 +593,71 @@
       "audioCompetitionScore": 0,
       "audioCompetitionLevel": "unknown",
       "opportunityScore": 46,
-      "enMotif": "web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "enMotif": "marriage drama and suspense and mystery",
+      "viMotif": "cưới gả và kinh dị bí ẩn",
+      "hiMotif": "शादी का ड्रामा और सस्पेंस और रहस्य",
+      "idMotif": "drama pernikahan dan misteri dan ketegangan",
+      "arMotif": "دراما الزواج و التشويق والغموض",
       "evidence": [
         {
           "source": "youtube-search",
           "language": "en",
-          "query": "wattpad fanfiction audio",
-          "text": "i don't wanna live forever"
+          "query": "wattpad read aloud romance",
+          "text": "Ruthless Marriage by Bella King - Full Mafia Romance Audiobook"
         },
         {
           "source": "competition-error",
-          "query": "\"I Don't Wanna Live Forever\" audiobook",
+          "query": "\"Ruthless Marriage By Bella King\" audiobook",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"I Don't Wanna Live Forever\" \"read aloud\"",
+          "query": "\"Ruthless Marriage By Bella King\" \"read aloud\"",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"I Don't Wanna Live Forever\" audio",
+          "query": "\"Ruthless Marriage By Bella King\" audio",
           "text": "fetch failed"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "Fate/Juggernaut (Action, Overpowered, Fantasy, Fate Stay Night Fanfiction) Webnovel",
-      "slug": "fate-juggernaut-action-overpowered-fantasy-fate-stay-night-fanfiction-webnovel",
-      "language": "en",
+      "title": "واتباد ضابط ابو صكر الكاتبة غدير بارت(21) تفاعلكم #",
+      "slug": "watbad-dabt-abw-skr-alkatbh-ghdyr-bart-21-tfaalkm",
+      "language": "ar",
       "score": 46,
       "demandScore": 50,
       "audioSignalScore": 8,
       "audioCompetitionScore": 0,
       "audioCompetitionLevel": "unknown",
       "opportunityScore": 46,
-      "enMotif": "fantasy adventure",
-      "viMotif": "tiên hiệp fantasy",
-      "hiMotif": "फ़ैंटेसी एडवेंचर",
-      "idMotif": "petualangan fantasi",
-      "arMotif": "مغامرات خيالية",
+      "enMotif": "suspense and mystery",
+      "viMotif": "kinh dị bí ẩn",
+      "hiMotif": "सस्पेंस और रहस्य",
+      "idMotif": "misteri dan ketegangan",
+      "arMotif": "التشويق والغموض",
       "evidence": [
         {
           "source": "youtube-search",
-          "language": "en",
-          "query": "webnovel audiobook",
-          "text": "Fate/Juggernaut (Action, Overpowered, Fantasy, Fate Stay Night Fanfiction) Webnovel Audiobook"
+          "language": "ar",
+          "query": "قصص واتباد صوتية",
+          "text": "واتباد ضابط ابو صكر الكاتبة غدير بارت(21) تفاعلكم#واتباد #اكسبلور #animation #قصص #واتباديات  "
         },
         {
           "source": "competition-error",
-          "query": "\"Fate/Juggernaut (Action, Overpowered, Fantasy, Fate Stay Night Fanfiction) Webnovel\" audiobook",
+          "query": "\"واتباد ضابط ابو صكر الكاتبة غدير بارت(21) تفاعلكم #\" صوتية",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"Fate/Juggernaut (Action, Overpowered, Fantasy, Fate Stay Night Fanfiction) Webnovel\" \"read aloud\"",
+          "query": "\"واتباد ضابط ابو صكر الكاتبة غدير بارت(21) تفاعلكم #\" رواية صوتية",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"Fate/Juggernaut (Action, Overpowered, Fantasy, Fate Stay Night Fanfiction) Webnovel\" audio",
+          "query": "\"واتباد ضابط ابو صكر الكاتبة غدير بارت(21) تفاعلكم #\" audio",
           "text": "fetch failed"
         }
       ],
@@ -755,9 +704,55 @@
       "status": "draft"
     },
     {
-      "title": "दिल को छू लेने वाली सच्ची लव स्टोरी",
-      "slug": "dil-ko-chhu-lene-vali-sachchi-lav-stori",
-      "language": "hi",
+      "title": "رواية مزرعة الحيوان كاملة",
+      "slug": "rwayh-mzrah-alhywan-kamlh",
+      "language": "ar",
+      "score": 44,
+      "demandScore": 45,
+      "audioSignalScore": 11,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "unknown",
+      "opportunityScore": 44,
+      "enMotif": "Vietnamese web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "ar",
+          "query": "رواية صوتية كاملة",
+          "text": "رواية مزرعة الحيوان كاملة – جورج أورويل | النسخة الصوتية الكاملة | بصوت اسلام عادل"
+        },
+        {
+          "source": "youtube-search",
+          "language": "ar",
+          "query": "روايات عربية صوتية",
+          "text": "رواية مزرعة الحيوان كاملة – جورج أورويل | النسخة الصوتية الكاملة | بصوت اسلام عادل"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"رواية مزرعة الحيوان كاملة\" صوتية",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"رواية مزرعة الحيوان كاملة\" رواية صوتية",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"رواية مزرعة الحيوان كاملة\" audio",
+          "text": "fetch failed"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "قراءة لرواية احببتك أكثر مما ينبغي",
+      "slug": "qrah-lrwayh-ahbbtk-akthr-mma-ynbghy",
+      "language": "ar",
       "score": 44,
       "demandScore": 48,
       "audioSignalScore": 8,
@@ -772,23 +767,23 @@
       "evidence": [
         {
           "source": "youtube-search",
-          "language": "hi",
-          "query": "हिंदी प्रेम कहानी ऑडियो",
-          "text": "प्रेम कहानी ❤️ | दिल को छू लेने वाली सच्ची लव स्टोरी | Emotional Hindi Story | True Love Story"
+          "language": "ar",
+          "query": "رواية رومانسية صوتية كاملة",
+          "text": "قراءة لرواية احببتك أكثر مما ينبغي"
         },
         {
           "source": "competition-error",
-          "query": "\"दिल को छू लेने वाली सच्ची लव स्टोरी\" ऑडियो",
+          "query": "\"قراءة لرواية احببتك أكثر مما ينبغي\" صوتية",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"दिल को छू लेने वाली सच्ची लव स्टोरी\" कहानी",
+          "query": "\"قراءة لرواية احببتك أكثر مما ينبغي\" رواية صوتية",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"दिल को छू लेने वाली सच्ची लव स्टोरी\" audio story",
+          "query": "\"قراءة لرواية احببتك أكثر مما ينبغي\" audio",
           "text": "fetch failed"
         }
       ],
@@ -915,8 +910,8 @@
       "status": "draft"
     },
     {
-      "title": "شرارة ال عربيد بارت( الاول )كامل #",
-      "slug": "shrarh-al-arbyd-bart-alawl-kaml",
+      "title": "لغز الجريمة والغموض النفسي (كاملة)",
+      "slug": "lghz-aljrymh-walghmwd-alnfsy-kamlh",
       "language": "ar",
       "score": 42,
       "demandScore": 46,
@@ -924,6 +919,46 @@
       "audioCompetitionScore": 0,
       "audioCompetitionLevel": "unknown",
       "opportunityScore": 42,
+      "enMotif": "suspense and mystery",
+      "viMotif": "kinh dị bí ẩn",
+      "hiMotif": "सस्पेंस और रहस्य",
+      "idMotif": "misteri dan ketegangan",
+      "arMotif": "التشويق والغموض",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "ar",
+          "query": "رواية صوتية كاملة",
+          "text": "رواية صديقي السيكوباتي - لغز الجريمة والغموض النفسي (كاملة)"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"لغز الجريمة والغموض النفسي (كاملة)\" صوتية",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"لغز الجريمة والغموض النفسي (كاملة)\" رواية صوتية",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"لغز الجريمة والغموض النفسي (كاملة)\" audio",
+          "text": "fetch failed"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "आधी रात की परछाईं",
+      "slug": "aadhi-rat-ki-parachhain",
+      "language": "hi",
+      "score": 40,
+      "demandScore": 44,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "unknown",
+      "opportunityScore": 40,
       "enMotif": "Vietnamese web fiction and romance drama",
       "viMotif": "truyện mạng Việt và romance drama",
       "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
@@ -932,63 +967,23 @@
       "evidence": [
         {
           "source": "youtube-search",
-          "language": "ar",
-          "query": "قصص واتباد صوتية",
-          "text": "شرارة ال عربيد بارت( الاول )كامل #بصوتى #قصص #واتباد "
+          "language": "hi",
+          "query": "हिंदी कहानी ऑडियो पूरी",
+          "text": "आधी रात की परछाईं"
         },
         {
           "source": "competition-error",
-          "query": "\"شرارة ال عربيد بارت( الاول )كامل #\" صوتية",
+          "query": "\"आधी रात की परछाईं\" ऑडियो",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"شرارة ال عربيد بارت( الاول )كامل #\" رواية صوتية",
+          "query": "\"आधी रात की परछाईं\" कहानी",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"شرارة ال عربيد بارت( الاول )كامل #\" audio",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "رواية الأقدار القاسية هل ستحبه بعدما اجبرها هلى الزواج منه",
-      "slug": "rwayh-alaqdar-alqasyh-hl-sthbh-badma-ajbrha-hla-alzwaj-mnh",
-      "language": "ar",
-      "score": 42,
-      "demandScore": 46,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 42,
-      "enMotif": "marriage drama",
-      "viMotif": "cưới gả",
-      "hiMotif": "शादी का ड्रामा",
-      "idMotif": "drama pernikahan",
-      "arMotif": "دراما الزواج",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "ar",
-          "query": "رواية رومانسية صوتية كاملة",
-          "text": "رواية الأقدار القاسية 💔🥀هل ستحبه بعدما اجبرها هلى الزواج منه 🥀رواية رومانسية شيقة كاملة "
-        },
-        {
-          "source": "competition-error",
-          "query": "\"رواية الأقدار القاسية هل ستحبه بعدما اجبرها هلى الزواج منه\" صوتية",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"رواية الأقدار القاسية هل ستحبه بعدما اجبرها هلى الزواج منه\" رواية صوتية",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"رواية الأقدار القاسية هل ستحبه بعدما اجبرها هلى الزواج منه\" audio",
+          "query": "\"आधी रात की परछाईं\" audio story",
           "text": "fetch failed"
         }
       ],
