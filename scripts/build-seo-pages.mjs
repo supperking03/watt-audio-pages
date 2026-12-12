@@ -7638,6 +7638,26 @@ const topics = [
     idMotif: "kisah pilu",
     arMotif: "الحكايات الموجعة",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "betrayed-he-awakened-a-villain-system-and-stole-his-enemy-s-billionaire-wife",
+    title: "Betrayed? He Awakened A Villain System And Stole His Enemy's Billionaire Wife!",
+    enMotif: "rich-family romance",
+    viMotif: "hào môn",
+    hiMotif: "अमीर परिवार की रोमांस",
+    idMotif: "romansa keluarga kaya",
+    arMotif: "رومانسية العائلات الثرية",
+    languages: ["en"]
+  }),
+  storyTitleTopic({
+    slug: "toi-ngung-chuc-ngu-ngon-dai-ca-truong-hoang-roi",
+    title: "Tôi Ngừng Chúc Ngủ Ngon, Đại Ca Trường Hoảng Rồi",
+    enMotif: "school romance",
+    viMotif: "vườn trường",
+    hiMotif: "कॉलेज रोमांस",
+    idMotif: "romansa sekolah",
+    arMotif: "رومانسية المدرسة",
+    languages: ["vi"]
   })
 ];
 
