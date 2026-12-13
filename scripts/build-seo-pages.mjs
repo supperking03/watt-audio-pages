@@ -7678,6 +7678,26 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["id"]
+  }),
+  storyTitleTopic({
+    slug: "buku-bl-seharusnya-aku-yang-jadi-tokoh-antagonis-jadi-kenapa-tokoh-utama-pria-terobsesi-deng",
+    title: "[Buku BL] Seharusnya Aku Yang Jadi Tokoh Antagonis, Jadi Kenapa Tokoh Utama Pria Terobsesi Denganku!?",
+    enMotif: "suspense and mystery",
+    viMotif: "kinh dị bí ẩn",
+    hiMotif: "सस्पेंस और रहस्य",
+    idMotif: "misteri dan ketegangan",
+    arMotif: "التشويق والغموض",
+    languages: ["id"]
+  }),
+  storyTitleTopic({
+    slug: "reborn-i-accepted-the-love-letter-from-that-worst-student-everyone-was-mocking-me-but-unexpe",
+    title: "Reborn,I Accepted The Love Letter From That Worst Student.Everyone Was Mocking Me,but Unexpectedly…",
+    enMotif: "web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["en"]
   })
 ];
 
