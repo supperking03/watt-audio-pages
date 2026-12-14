@@ -7728,6 +7728,16 @@ const topics = [
     idMotif: "rival bermuka dua",
     arMotif: "المنافسة الماكرة",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "trung-sinh-toi-khong-can-ca-nha-chi-dau-nhat-do-oi-thiu-ve-an",
+    title: "Trùng Sinh, Tôi Không Cản Cả Nhà Chị Dâu Nhặt Đồ Ôi Thiu Về Ăn",
+    enMotif: "rebirth",
+    viMotif: "trọng sinh",
+    hiMotif: "पुनर्जन्म",
+    idMotif: "terlahir kembali",
+    arMotif: "العودة إلى الماضي",
+    languages: ["vi"]
   })
 ];
 
