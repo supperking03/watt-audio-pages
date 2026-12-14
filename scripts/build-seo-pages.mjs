@@ -7738,6 +7738,26 @@ const topics = [
     idMotif: "terlahir kembali",
     arMotif: "العودة إلى الماضي",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "chay-ka-kap-aur-dosti-ki-shuruaat",
+    title: "चाय का कप और दोस्ती की शुरुआत",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["hi"]
+  }),
+  storyTitleTopic({
+    slug: "savan-ki-barish-aur-sudha-ka-saval",
+    title: "सावन की बारिश और सुधा का सवाल",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["hi"]
   })
 ];
 
