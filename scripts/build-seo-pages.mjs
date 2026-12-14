@@ -7708,6 +7708,26 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["en"]
+  }),
+  storyTitleTopic({
+    slug: "toi-im-lang-mac-ke-tieu-tam-hieu-nham-me-chong-la-giup-viec",
+    title: "Tôi Im Lặng Mặc Kệ Tiểu Tam Hiểu Nhầm Mẹ Chồng là Giúp Việc",
+    enMotif: "family drama",
+    viMotif: "gia đình",
+    hiMotif: "पारिवारिक ड्रामा",
+    idMotif: "drama keluarga",
+    arMotif: "دراما عائلية",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "toi-tung-tung-den-muc-tra-xanh-tram-cam",
+    title: "Tôi Tưng Tửng Đến Mức Trà Xanh Trầm Cảm",
+    enMotif: "green tea rival",
+    viMotif: "trà xanh",
+    hiMotif: "छल भरी प्रतिद्वंद्वी",
+    idMotif: "rival bermuka dua",
+    arMotif: "المنافسة الماكرة",
+    languages: ["vi"]
   })
 ];
 
