@@ -7758,6 +7758,36 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["hi"]
+  }),
+  storyTitleTopic({
+    slug: "ilahabad-do-shukla-aur-sudha",
+    title: "इलाहाबाद, डॉ. शुक्ला और सुधा",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["hi"]
+  }),
+  storyTitleTopic({
+    slug: "trung-sinh-ngay-chon-chong-chi-toi-gianh-ga-luu-manh-mo-lam-dai-gia",
+    title: "Trùng Sinh Ngày Chọn Chồng, Chị Tôi Giành Gã Lưu Manh Mơ Làm Đại Gia",
+    enMotif: "rebirth and suspense and mystery",
+    viMotif: "trọng sinh và kinh dị bí ẩn",
+    hiMotif: "पुनर्जन्म और सस्पेंस और रहस्य",
+    idMotif: "terlahir kembali dan misteri dan ketegangan",
+    arMotif: "العودة إلى الماضي و التشويق والغموض",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "chay-tron-bat-thanh-bi-ban-than-bat-ve-lam-vo",
+    title: "Chạy Trốn Bất Thành, Bị Bạn Thân Bắt Về Làm Vợ",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
   })
 ];
 
