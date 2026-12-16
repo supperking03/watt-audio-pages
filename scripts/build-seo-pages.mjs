@@ -7908,6 +7908,36 @@ const topics = [
     idMotif: "kisah pilu",
     arMotif: "الحكايات الموجعة",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "chandar-ka-aparadh-bodh-aur-duri",
+    title: "चंदर का अपराध बोध और दूरी",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["hi"]
+  }),
+  storyTitleTopic({
+    slug: "con-ruot-theo-tieu-tam-toi-yeu-luon-ban-chong-mot-so-63",
+    title: "Con Ruột Theo Tiểu Tam Tôi Yêu Luôn Bạn Chồng ~ Mót Số 63",
+    enMotif: "family drama",
+    viMotif: "gia đình",
+    hiMotif: "पारिवारिक ड्रामा",
+    idMotif: "drama keluarga",
+    arMotif: "دراما عائلية",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "sudha-ki-shadi-ka-phaisala",
+    title: "सुधा की शादी का फैसला",
+    enMotif: "marriage drama",
+    viMotif: "cưới gả",
+    hiMotif: "शादी का ड्रामा",
+    idMotif: "drama pernikahan",
+    arMotif: "دراما الزواج",
+    languages: ["hi"]
   })
 ];
 
