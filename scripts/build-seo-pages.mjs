@@ -7958,6 +7958,56 @@ const topics = [
     idMotif: "misteri dan ketegangan",
     arMotif: "التشويق والغموض",
     languages: ["id"]
+  }),
+  storyTitleTopic({
+    slug: "seluruh-keluarga-makan-seafood-merayakan-promosi-suamiku-saat-pulang-mereka-dibuat-terkejut",
+    title: "Seluruh Keluarga Makan Seafood Merayakan Promosi Suamiku. Saat Pulang, Mereka Dibuat Terkejut",
+    enMotif: "family drama and suspense and mystery",
+    viMotif: "gia đình và kinh dị bí ẩn",
+    hiMotif: "पारिवारिक ड्रामा और सस्पेंस और रहस्य",
+    idMotif: "drama keluarga dan misteri dan ketegangan",
+    arMotif: "دراما عائلية و التشويق والغموض",
+    languages: ["id"]
+  }),
+  storyTitleTopic({
+    slug: "hkayat-ala-alsnh-alhywanat-talmk-fnwn-alhyah-walsyash",
+    title: "حكايات على ألسنة الحيوانات تُعلمك فنون الحياة والسياسة",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["ar"]
+  }),
+  storyTitleTopic({
+    slug: "saat-melihat-calon-istrinya-aku-tertawa-ngakak-karena",
+    title: "Saat Melihat Calon Istrinya Aku Tertawa Ngakak Karena",
+    enMotif: "suspense and mystery",
+    viMotif: "kinh dị bí ẩn",
+    hiMotif: "सस्पेंस और रहस्य",
+    idMotif: "misteri dan ketegangan",
+    arMotif: "التشويق والغموض",
+    languages: ["id"]
+  }),
+  storyTitleTopic({
+    slug: "nghe-noi-toi-thich-con-trai-thai-tu-gia-ghen-dien-roi",
+    title: "Nghe Nói Tôi Thích Con Trai, Thái Tử Gia Ghen Điên Rồi",
+    enMotif: "family drama",
+    viMotif: "gia đình",
+    hiMotif: "पारिवारिक ड्रामा",
+    idMotif: "drama keluarga",
+    arMotif: "دراما عائلية",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "altrhyb-walmdkhl-ila-alqsh",
+    title: "الترحيب والمدخل إلى القصة",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["ar"]
   })
 ];
 
