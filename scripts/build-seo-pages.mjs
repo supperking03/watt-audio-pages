@@ -7938,6 +7938,26 @@ const topics = [
     idMotif: "drama pernikahan",
     arMotif: "دراما الزواج",
     languages: ["hi"]
+  }),
+  storyTitleTopic({
+    slug: "mayake-men-sudha-aur-chandar-ki-mulakat",
+    title: "मायके में सुधा और चंदर की मुलाकात",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["hi"]
+  }),
+  storyTitleTopic({
+    slug: "seorang-pria-yang-melalui-duka-dengan-mencuci-piring",
+    title: "Seorang Pria Yang Melalui Duka Dengan Mencuci Piring",
+    enMotif: "suspense and mystery",
+    viMotif: "kinh dị bí ẩn",
+    hiMotif: "सस्पेंस और रहस्य",
+    idMotif: "misteri dan ketegangan",
+    arMotif: "التشويق والغموض",
+    languages: ["id"]
   })
 ];
 
