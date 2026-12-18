@@ -8018,6 +8018,26 @@ const topics = [
     idMotif: "romansa sekolah",
     arMotif: "رومانسية المدرسة",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "novelnya-sempat-saya-remehkan-tapi-ternyata-carpe-diem-that-is-hard-to-find",
+    title: "Novelnya Sempat Saya Remehkan, Tapi Ternyata. Carpe Diem That Is Hard To Find",
+    enMotif: "web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["id"]
+  }),
+  storyTitleTopic({
+    slug: "hoa-khoi-bat-ca-lop-di-duong-vong-qua-ban-minh",
+    title: "Hoa Khôi Bắt Cả Lớp Đi Đường Vòng Qua Bàn Mình",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
   })
 ];
 
