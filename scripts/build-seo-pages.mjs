@@ -8058,6 +8058,26 @@ const topics = [
     idMotif: "drama pernikahan",
     arMotif: "دراما الزواج",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "ikut-aku-nyonya-anda-akan-tau-kebenarannya-ucap-sopirku",
+    title: "Ikut Aku Nyonya, Anda Akan Tau Kebenarannya Ucap Sopirku",
+    enMotif: "web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["id"]
+  }),
+  storyTitleTopic({
+    slug: "dinner-with-the-blackwoods",
+    title: "Dinner With the Blackwoods",
+    enMotif: "web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["en"]
   })
 ];
 
