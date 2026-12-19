@@ -8038,6 +8038,26 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "trong-sinh-ve-nam-nhat-toi-chu-dong-to-tinh-voi-anh-trai-ke-lanh-lung",
+    title: "Trọng Sinh Về Năm Nhất, Tôi Chủ Động Tỏ Tình Với Anh Trai Kế Lạnh Lùng",
+    enMotif: "rebirth",
+    viMotif: "trọng sinh",
+    hiMotif: "पुनर्जन्म",
+    idMotif: "terlahir kembali",
+    arMotif: "العودة إلى الماضي",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "toi-ngung-bam-nguoi-phan-dien-lai-doi-cuoi-toi-mot-so-65",
+    title: "Tôi Ngừng Bám Người Phản Diện Lại Đòi Cưới Tôi~ Mót Số 65",
+    enMotif: "marriage drama",
+    viMotif: "cưới gả",
+    hiMotif: "शादी का ड्रामा",
+    idMotif: "drama pernikahan",
+    arMotif: "دراما الزواج",
+    languages: ["vi"]
   })
 ];
 
