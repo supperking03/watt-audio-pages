@@ -8078,6 +8078,36 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["en"]
+  }),
+  storyTitleTopic({
+    slug: "vo-cung-nuoi-tu-be-cua-ong-trum-bac-kinh",
+    title: "Vợ Cưng Nuôi Từ Bé Của Ông Trùm Bắc Kinh",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "jis-bahu-ko-naukarani-samajha-vahi-nikali-700-karor-ki-malakin-phir-jo-huaa",
+    title: "जिस बहु को नौकरानी समझा, वही निकली 700 करोड़ की मालकिन! फिर जो हुआ",
+    enMotif: "palace drama",
+    viMotif: "cổ trang",
+    hiMotif: "राजमहल ड्रामा",
+    idMotif: "drama kerajaan",
+    arMotif: "دراما القصور",
+    languages: ["hi"]
+  }),
+  storyTitleTopic({
+    slug: "you-re-a-celebrity-reading-fanfiction-stories-about-you-on",
+    title: "You're A Celebrity Reading Fanfiction Stories About You On",
+    enMotif: "web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["en"]
   })
 ];
 
