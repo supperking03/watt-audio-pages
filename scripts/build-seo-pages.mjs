@@ -8172,6 +8172,36 @@ const topics = [
     idMotif: "misteri dan ketegangan",
     arMotif: "التشويق والغموض",
     languages: ["id"]
+  }),
+  storyTitleTopic({
+    slug: "ghar-se-nikali-gai-anath-bahanon-ne-pani-puri-bechakar-badal-di-apani-kismat",
+    title: "घर से निकाली गई अनाथ बहनों ने पानी पूरी बेचकर बदल दी अपनी किस्मत",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["hi"]
+  }),
+  storyTitleTopic({
+    slug: "sghyrh-hzt-kyan-almrshdy-qsh-drama-rwmansyh-kamlh-mn-arwa-ma-ykwn",
+    title: "صغيره هزت كيان المرشدي قصه دراما رومانسيه كامله من أروع ما يكون",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["ar"]
+  }),
+  storyTitleTopic({
+    slug: "kyfyh-alhswl-ala-myzh-thwyl-alns-ila-klam-ala-mnsh-watbad-khtwh-bkhtwh",
+    title: "كيفية الحصول على ميزة تحويل النص إلى كلام على منصة واتباد (خطوة بخطوة)",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["ar"]
   })
 ];
 
