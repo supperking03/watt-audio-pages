@@ -1,5 +1,13 @@
 import fs from "node:fs";
 import path from "node:path";
+import {
+  guideOnlyLanguages,
+  guideOnlyLabels,
+  guideOnlyImageAlt,
+  guideOnlyIndexKeywords,
+  guideOnlySectionTitles,
+  localizedGuideTopics
+} from "./localized-guides/index.mjs";
 
 const iosUrl = "https://apps.apple.com/vn/app/watt-audio-%C4%91%E1%BB%8Dc-truy%E1%BB%87n-audio/id6775724279";
 const androidUrl = "https://play.google.com/store/apps/details?id=com.supperking03.wattpadaudio";
@@ -10,6 +18,9 @@ const siteUrl = "https://wattaudios.com";
 // markets fed by the automated SEO bot.
 const siteLanguages = ["en", "vi", "hi", "id", "ar"];
 const storyOnlyLanguages = ["hi", "id", "ar"];
+// Every language with a /<lang>/articles/ directory. The guide-only languages
+// (scripts/localized-guides) have guides but no localized homepage yet.
+const guideLanguages = [...siteLanguages, ...guideOnlyLanguages];
 const lastModified = "2026-07-15";
 const gaMeasurementId = "G-CPTTPW88BP";
 const cssVersion = "20260715-mobile-app";
@@ -70,6 +81,9 @@ for (const lang of storyOnlyLanguages) {
     ar: "صورة الصفحة الرئيسية لتطبيق Watt Audio وهو يحوّل الروايات إلى صوت"
   }[lang];
   homeImages[lang] = { ...homeImages.en, alt };
+}
+for (const lang of guideOnlyLanguages) {
+  homeImages[lang] = { ...homeImages.en, alt: guideOnlyImageAlt[lang] };
 }
 const faviconTags = `<link rel="icon" href="/favicon.ico" sizes="any" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png" />
@@ -8409,6 +8423,12 @@ const labels = {
   }
 };
 
+Object.assign(labels, guideOnlyLabels);
+
+// Market-specific evergreen guides live in their own module so the story-title bot,
+// which inserts topics at the end of the array above, never has to touch them.
+topics.push(...localizedGuideTopics);
+
 const popularGuideSlugs = [
   "wattpad-bi-chan-vpn",
   "wattpad-khong-vao-duoc",
@@ -8455,7 +8475,13 @@ function fill(template, page) {
 }
 
 function relPrefix(lang) {
-  return siteLanguages.includes(lang) ? "../" : "";
+  return guideLanguages.includes(lang) ? "../" : "";
+}
+
+// Where "Home" points from /<lang>/articles/: the language homepage, or the root
+// page for guide-only languages that have no homepage yet.
+function homeHref(lang) {
+  return siteLanguages.includes(lang) ? "../index.html" : "../../index.html";
 }
 
 function articleUrl(lang, slug) {
@@ -8463,7 +8489,7 @@ function articleUrl(lang, slug) {
 }
 
 function topicLanguages(topic) {
-  return siteLanguages.filter((lang) => topic[lang]);
+  return guideLanguages.filter((lang) => topic[lang]);
 }
 
 function absoluteUrl(pathname) {
@@ -8510,6 +8536,7 @@ function downloadNavLinks(lang) {
 }
 
 function articleTags(topic, lang) {
+  if (topic.kind === "localized-guide") return ["Watt Audio", ...topic[lang].keywords];
   const shared = ["Watt Audio", "Wattpad audio", "listen to Wattpad audio", "nghe audio trên Wattpad", "nghe audio Wattpad", "text to speech", "text to speech app", "TTS reader", "AI voice", "story audio"];
   const bySlug = {
     "wattpad-bi-chan-vpn": ["Wattpad bị chặn", "Wattpad VPN", "Wattpad blocked", "Wattpad không vào được", "Wattpad DNS"],
@@ -8652,6 +8679,32 @@ function popularGuideLinks(lang, prefix = "articles/") {
     .join("\n");
 }
 
+// Body for pages that carry their own sections (the localized guides): the page's own
+// headings and paragraphs, then the shared step / tip structure, instead of the
+// boilerplate paragraphs every other guide in that language shares.
+function customArticleBody(page, l) {
+  const sections = page.sections.map((section) => {
+    const paragraphs = (section.p || []).map((text) => `      <p>${escapeHtml(text)}</p>`).join("\n");
+    const list = section.ul?.length
+      ? `      <ul>\n${section.ul.map((item) => `        <li>${escapeHtml(item)}</li>`).join("\n")}\n      </ul>`
+      : "";
+    return [`      <h2>${escapeHtml(section.h)}</h2>`, paragraphs, list].filter(Boolean).join("\n");
+  }).join("\n\n");
+  return `
+${sections}
+
+      <h2>${l.stepHeading}</h2>
+      <ol>
+        ${page.steps.map((step) => `<li>${escapeHtml(step)}</li>`).join("\n        ")}
+      </ol>
+
+      <h2>${l.tipsHeading}</h2>
+      <ul>
+        ${page.tips.map((tip) => `<li>${escapeHtml(tip)}</li>`).join("\n        ")}
+      </ul>
+`;
+}
+
 function articleHtml(topic, lang) {
   const page = topic[lang];
   const l = labels[lang];
@@ -8776,7 +8829,7 @@ ${analyticsTags}
       <b>Watt Audio</b>
     </div>
     <nav class="nav">
-      <a href="../index.html">${l.home}</a>
+      <a href="${homeHref(lang)}">${l.home}</a>
       <a href="index.html">${l.guides}</a>
       <a href="../../support.html">${l.support}</a>
       ${languageSwitchLink}
@@ -8786,7 +8839,7 @@ ${analyticsTags}
     <article>
       <div class="eyebrow">${l.guide}</div>
       <h1>${escapeHtml(page.title)}</h1>
-      <p class="intro">${escapeHtml(page.description)} ${l.audienceLead} ${escapeHtml(page.audience)}.</p>${topStoryCta}
+      <p class="intro">${page.lead ? escapeHtml(page.lead) : `${escapeHtml(page.description)} ${l.audienceLead} ${escapeHtml(page.audience)}.`}</p>${topStoryCta}
 
       <figure class="blog-figure blog-figure-top">
         <picture>
@@ -8807,7 +8860,7 @@ ${analyticsTags}
         ${tags.slice(0, 8).map((tag) => `<a href="index.html">${escapeHtml(hashtagText(tag))}</a>`).join("\n        ")}
       </div>
 
-      <p>${escapeHtml(fill(l.introA, page))}</p>
+${page.sections ? customArticleBody(page, l) : `      <p>${escapeHtml(fill(l.introA, page))}</p>
       <p>${escapeHtml(fill(l.introB, page))}</p>
 
       <h2>${l.whyHeading}</h2>
@@ -8831,7 +8884,7 @@ ${analyticsTags}
       <h2>${l.usefulHeading}</h2>
       <p>${escapeHtml(l.usefulA)}</p>
       <p>${escapeHtml(l.usefulB)}</p>
-
+`}
       <h2>${l.faqHeading}</h2>
       ${faq}
 
@@ -8863,7 +8916,8 @@ function guidesIndexHtml(lang) {
     en: ["Watt Audio", "listen to Wattpad audio", "Wattpad audio", "story audio guides", "text to speech", "text to speech app", "Speechify alternative", "TTS reader", "AI voice"],
     hi: ["Watt Audio", "ऑडियो कहानी", "हिंदी कहानी ऑडियो", "Wattpad ऑडियो", "टेक्स्ट टू स्पीच", "AI आवाज़", "वेब स्टोरी ऑडियो", "कहानी सुनें"],
     id: ["Watt Audio", "cerita audio", "audio Wattpad", "novel audio", "text to speech", "suara AI", "dengar cerita online", "cerita bersambung"],
-    ar: ["Watt Audio", "رواية صوتية", "روايات صوتية", "Wattpad صوت", "تحويل النص إلى كلام", "صوت الذكاء الاصطناعي", "استماع للروايات", "روايات إلكترونية"]
+    ar: ["Watt Audio", "رواية صوتية", "روايات صوتية", "Wattpad صوت", "تحويل النص إلى كلام", "صوت الذكاء الاصطناعي", "استماع للروايات", "روايات إلكترونية"],
+    ...guideOnlyIndexKeywords
   }[lang];
   const list = topics.filter((topic) => topic[lang]).map((topic) => {
     const page = topic[lang];
@@ -8886,7 +8940,7 @@ ${baseMeta({
   type: "website",
   keywords
 })}
-${siteLanguages.map((other) => `<link rel="alternate" hreflang="${labels[other].hreflang}" href="${siteUrl}/${other}/articles/" />`).join("\n")}
+${guideLanguages.map((other) => `<link rel="alternate" hreflang="${labels[other].hreflang}" href="${siteUrl}/${other}/articles/" />`).join("\n")}
 <link rel="alternate" hreflang="x-default" href="${siteUrl}/en/articles/" />
 ${jsonScript({
   "@context": "https://schema.org",
@@ -8907,9 +8961,9 @@ ${analyticsTags}
       <b>Watt Audio</b>
     </div>
     <nav class="nav">
-      <a href="../index.html">${l.home}</a>
+      <a href="${homeHref(lang)}">${l.home}</a>
       <a href="../../support.html">${l.support}</a>
-      ${siteLanguages.filter((other) => other !== lang).map((other) => `<a href="../../${other}/articles/">${labels[other].languageName}</a>`).join("\n      ")}
+      ${guideLanguages.filter((other) => other !== lang).map((other) => `<a href="../../${other}/articles/">${labels[other].languageName}</a>`).join("\n      ")}
       ${downloadNavLinks(lang)}
     </nav>
     <article>
@@ -11431,7 +11485,7 @@ function sitemapXml() {
     { loc: `${siteUrl}/about.html`, priority: "0.8", changefreq: "monthly" },
     { loc: `${siteUrl}/support.html`, priority: "0.5", changefreq: "monthly" },
     { loc: `${siteUrl}/privacy.html`, priority: "0.4", changefreq: "yearly" },
-    ...siteLanguages.map((lang) => ({ loc: `${siteUrl}/${lang}/articles/`, priority: "0.8", changefreq: "weekly" })),
+    ...guideLanguages.map((lang) => ({ loc: `${siteUrl}/${lang}/articles/`, priority: "0.8", changefreq: "weekly" })),
     ...topics.flatMap((topic) => topicLanguages(topic).map((lang) => ({
       loc: articleUrl(lang, topic.slug),
       priority: "0.7",
@@ -11452,8 +11506,8 @@ function llmsTxt() {
   }).join("\n");
   const englishArticles = guideList("en");
   const vietnameseArticles = guideList("vi");
-  const sectionTitles = { hi: "Hindi Guides", id: "Indonesian Guides", ar: "Arabic Guides" };
-  const extraSections = storyOnlyLanguages
+  const sectionTitles = { hi: "Hindi Guides", id: "Indonesian Guides", ar: "Arabic Guides", ...guideOnlySectionTitles };
+  const extraSections = [...storyOnlyLanguages, ...guideOnlyLanguages]
     .filter((lang) => topics.some((topic) => topic[lang]))
     .map((lang) => `\n## ${sectionTitles[lang]}\n${guideList(lang)}`)
     .join("\n");
@@ -11818,13 +11872,21 @@ function writeJsonFile(filePath, data) {
   fs.writeFileSync(filePath, `${JSON.stringify(data, null, 2)}\n`);
 }
 
-for (const dir of [...siteLanguages, "articles"]) {
+for (const dir of [...guideLanguages, "articles"]) {
   fs.rmSync(path.join(process.cwd(), dir), { recursive: true, force: true });
 }
 
-for (const lang of siteLanguages) {
+// The story-title markets' homepages had no evergreen searches to show; point them at
+// their localized guides.
+for (const lang of storyOnlyLanguages) {
+  homeCopy[lang].searchLinks = localizedGuideTopics
+    .filter((topic) => topic[lang])
+    .map((topic) => [topic[lang].title, `articles/${topic.slug}.html`]);
+}
+
+for (const lang of guideLanguages) {
   fs.mkdirSync(path.join(process.cwd(), lang, "articles"), { recursive: true });
-  fs.writeFileSync(path.join(process.cwd(), lang, "index.html"), localizedHomeHtml(lang));
+  if (siteLanguages.includes(lang)) fs.writeFileSync(path.join(process.cwd(), lang, "index.html"), localizedHomeHtml(lang));
   fs.writeFileSync(path.join(process.cwd(), lang, "articles", "index.html"), guidesIndexHtml(lang));
   for (const topic of topics.filter((item) => item[lang])) {
     fs.writeFileSync(path.join(process.cwd(), lang, "articles", `${topic.slug}.html`), articleHtml(topic, lang));
@@ -11938,6 +12000,20 @@ for (const lang of storyOnlyLanguages) {
   }));
 }
 
+for (const lang of guideOnlyLanguages) {
+  fs.writeFileSync(path.join(process.cwd(), lang, "articles", "index.md"), pageMarkdown({
+    title: labels[lang].indexTitle,
+    description: labels[lang].indexDescription,
+    canonical: `${siteUrl}/${lang}/articles/`,
+    lang: labels[lang].schemaLang,
+    links: topics.filter((topic) => topic[lang]).map((topic) => ({
+      title: topic[lang].title,
+      href: articleUrl(lang, topic.slug),
+      description: topic[lang].description
+    }))
+  }));
+}
+
 fs.mkdirSync(path.join(process.cwd(), ".well-known"), { recursive: true });
 fs.writeFileSync(path.join(process.cwd(), ".well-known", "ai.txt"), agentAiTxt());
 writeJsonFile(path.join(process.cwd(), ".well-known", "ai.json"), agentAiJson());
@@ -11985,7 +12061,7 @@ fs.writeFileSync(path.join(process.cwd(), "site.webmanifest"), JSON.stringify({
   ]
 }, null, 2) + "\n");
 
-const perLanguageCounts = siteLanguages
+const perLanguageCounts = guideLanguages
   .map((lang) => `${lang}=${topics.filter((topic) => topic[lang]).length}`)
   .join(" ");
-console.log(`Generated ${topics.length} topics across ${siteLanguages.length} languages (${perLanguageCounts}).`);
+console.log(`Generated ${topics.length} topics across ${guideLanguages.length} languages (${perLanguageCounts}).`);
