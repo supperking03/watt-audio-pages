@@ -8202,6 +8202,26 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["ar"]
+  }),
+  storyTitleTopic({
+    slug: "toi-bong-nhien-ne-tranh-thai-tu-gia-lai-ghen-phat-dien-roi",
+    title: "Tôi Bỗng Nhiên Né Tránh, Thái Tử Gia Lại Ghen Phát Điên Rồi",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "uong-say-to-tinh-dai-ca-truong-toi-duoc-anh-cung-chieu-het-muc",
+    title: "Uống Say Tỏ Tình Đại Ca Trường, Tôi Được Anh Cưng Chiều Hết Mực",
+    enMotif: "school romance",
+    viMotif: "vườn trường",
+    hiMotif: "कॉलेज रोमांस",
+    idMotif: "romansa sekolah",
+    arMotif: "رومانسية المدرسة",
+    languages: ["vi"]
   })
 ];
 
