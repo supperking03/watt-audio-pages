@@ -8222,6 +8222,16 @@ const topics = [
     idMotif: "romansa sekolah",
     arMotif: "رومانسية المدرسة",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "hoc-ba-mo-hon-nha-toi-la-cun-con-rat-hay-ghen",
+    title: "Học Bá Mỏ Hỗn Nhà Tôi Là Cún Con Rất Hay Ghen",
+    enMotif: "school romance and family drama",
+    viMotif: "vườn trường và gia đình",
+    hiMotif: "कॉलेज रोमांस और पारिवारिक ड्रामा",
+    idMotif: "romansa sekolah dan drama keluarga",
+    arMotif: "رومانسية المدرسة و دراما عائلية",
+    languages: ["vi"]
   })
 ];
 
