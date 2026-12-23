@@ -8252,6 +8252,16 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "trum-truong-to-tinh-nham-em-gai-sinh-doi-mot-so-68",
+    title: "Trùm Trường Tỏ Tình Nhầm Em Gái Sinh Đôi ~ Mót Số 68",
+    enMotif: "school romance",
+    viMotif: "vườn trường",
+    hiMotif: "कॉलेज रोमांस",
+    idMotif: "romansa sekolah",
+    arMotif: "رومانسية المدرسة",
+    languages: ["vi"]
   })
 ];
 
