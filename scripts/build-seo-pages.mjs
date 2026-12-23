@@ -8232,6 +8232,26 @@ const topics = [
     idMotif: "romansa sekolah dan drama keluarga",
     arMotif: "رومانسية المدرسة و دراما عائلية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "vo-cung-yeu-duoi-cua-trum-phan-dien-hoa-ra-la-sat-thu-cap-s",
+    title: "Vợ Cưng Yếu Đuối của Trùm Phản Diện Hóa Ra là Sát Thủ Cấp S",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "ta-tong-mat-tri-nho-tuong-toi-la-bao-boi-cua-anh",
+    title: "Tạ Tổng Mất Trí Nhớ Tưởng Tôi Là Bảo Bối Của Anh",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
   })
 ];
 
