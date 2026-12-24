@@ -8312,6 +8312,16 @@ const topics = [
     idMotif: "terlahir kembali dan drama pernikahan",
     arMotif: "العودة إلى الماضي و دراما الزواج",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "tra-xanh-tuong-bo-dung-nham-bao-boi-cua-ca-nha-thai-tu-gia",
+    title: "Trà Xanh Tưởng Bở Đụng Nhầm Bảo Bối Của Cả Nhà Thái Tử Gia",
+    enMotif: "green tea rival",
+    viMotif: "trà xanh",
+    hiMotif: "छल भरी प्रतिद्वंद्वी",
+    idMotif: "rival bermuka dua",
+    arMotif: "المنافسة الماكرة",
+    languages: ["vi"]
   })
 ];
 
