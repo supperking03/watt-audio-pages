@@ -8282,6 +8282,36 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "usai-dibentak-mertua-dibuang-suami-di-rest-area-diam-diam-kubekukan-4-kartu-kredit-paginya",
+    title: "Usai Dibentak Mertua & Dibuang Suami Di Rest Area, Diam-diam Kubekukan 4 Kartu Kredit. Paginya...!!?",
+    enMotif: "family drama",
+    viMotif: "gia đình",
+    hiMotif: "पारिवारिक ड्रामा",
+    idMotif: "drama keluarga",
+    arMotif: "دراما عائلية",
+    languages: ["id"]
+  }),
+  storyTitleTopic({
+    slug: "toi-khong-theo-duoi-nua-ban-than-anh-trai-hoang-sap-khoc-roi",
+    title: "Tôi Không Theo Đuổi Nữa, Bạn Thân Anh Trai Hoảng Sắp Khóc Rồi",
+    enMotif: "emotional angst",
+    viMotif: "ngược tâm",
+    hiMotif: "दर्द भरी कहानी",
+    idMotif: "kisah pilu",
+    arMotif: "الحكايات الموجعة",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "cuoi-truoc-yeu-sau-voi-thai-tu-gia-hac-bang",
+    title: "Cưới Trước Yêu Sau Với Thái Tử Gia Hắc Bang",
+    enMotif: "rebirth and marriage drama",
+    viMotif: "trọng sinh và cưới gả",
+    hiMotif: "पुनर्जन्म और शादी का ड्रामा",
+    idMotif: "terlahir kembali dan drama pernikahan",
+    arMotif: "العودة إلى الماضي و دراما الزواج",
+    languages: ["vi"]
   })
 ];
 
