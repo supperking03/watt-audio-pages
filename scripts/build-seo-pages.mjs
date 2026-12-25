@@ -8332,6 +8332,36 @@ const topics = [
     idMotif: "romansa keluarga kaya",
     arMotif: "رومانسية العائلات الثرية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "saat-keluarga-liburan-tanpaku-aku-memilih-pergi-malam-itu-kepulangan-mereka-berubah-jadi-pen",
+    title: "Saat Keluarga Liburan Tanpaku Aku Memilih Pergi. Malam Itu Kepulangan Mereka Berubah Jadi Penyesalan",
+    enMotif: "family drama and suspense and mystery",
+    viMotif: "gia đình và kinh dị bí ẩn",
+    hiMotif: "पारिवारिक ड्रामा और सस्पेंस और रहस्य",
+    idMotif: "drama keluarga dan misteri dan ketegangan",
+    arMotif: "دراما عائلية و التشويق والغموض",
+    languages: ["id"]
+  }),
+  storyTitleTopic({
+    slug: "the-honeymoon-and-aftermath",
+    title: "The Honeymoon and Aftermath",
+    enMotif: "suspense and mystery",
+    viMotif: "kinh dị bí ẩn",
+    hiMotif: "सस्पेंस और रहस्य",
+    idMotif: "misteri dan ketegangan",
+    arMotif: "التشويق والغموض",
+    languages: ["en"]
+  }),
+  storyTitleTopic({
+    slug: "a-christmas-happy-ending",
+    title: "A Christmas Happy Ending",
+    enMotif: "suspense and mystery",
+    viMotif: "kinh dị bí ẩn",
+    hiMotif: "सस्पेंस और रहस्य",
+    idMotif: "misteri dan ketegangan",
+    arMotif: "التشويق والغموض",
+    languages: ["en"]
   })
 ];
 
