@@ -8322,6 +8322,16 @@ const topics = [
     idMotif: "rival bermuka dua",
     arMotif: "المنافسة الماكرة",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "ga-thay-chi-gai-toi-tro-thanh-cuc-cung-cua-ca-nha-hao-mon",
+    title: "Gả Thay Chị Gái, Tôi Trở Thành Cục Cưng Của Cả Nhà Hào Môn",
+    enMotif: "rich-family romance",
+    viMotif: "hào môn",
+    hiMotif: "अमीर परिवार की रोमांस",
+    idMotif: "romansa keluarga kaya",
+    arMotif: "رومانسية العائلات الثرية",
+    languages: ["vi"]
   })
 ];
 
