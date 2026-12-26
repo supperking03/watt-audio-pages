@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:00:05.594Z",
+  "generatedAt": "2026-12-26T13:00:02.240Z",
   "date": "2026-12-26",
   "mode": "network",
   "languages": [
@@ -9,19 +9,19 @@
     "id",
     "ar"
   ],
-  "sourceCount": 1208,
+  "sourceCount": 1219,
   "scoring": "v4-multi-market-opportunity-demand-minus-audio-competition",
   "candidates": [
     {
-      "title": "Bạn Thân 15 Năm Bất Ngờ Lộ Bản Chất Điên Cuồng, Muốn Độc Chiếm Tôi",
-      "slug": "ban-than-15-nam-bat-ngo-lo-ban-chat-dien-cuong-muon-doc-chiem-toi",
+      "title": "Tham Gia Show Quân Đội Tôi Vô Tình Phá Hỏng Kịch Bản của Nữ Thần",
+      "slug": "tham-gia-show-quan-doi-toi-vo-tinh-pha-hong-kich-ban-cua-nu-than",
       "language": "vi",
-      "score": 74,
-      "demandScore": 72,
+      "score": 66,
+      "demandScore": 70,
       "audioSignalScore": 8,
-      "audioCompetitionScore": 1,
-      "audioCompetitionLevel": "low",
-      "opportunityScore": 74,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "unknown",
+      "opportunityScore": 66,
       "enMotif": "Vietnamese web fiction and romance drama",
       "viMotif": "truyện mạng Việt và romance drama",
       "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
@@ -31,123 +31,32 @@
         {
           "source": "youtube-search",
           "language": "vi",
-          "query": "wattpad story audio",
-          "text": "Audio truyện Bl || BẠN THÂN 15 NĂM BẤT NGỜ LỘ BẢN CHẤT ĐIÊN CUỒNG, MUỐN ĐỘC CHIẾM TÔI"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Bạn Thân 15 Năm Bất Ngờ Lộ Bản Chất Điên Cuồng, Muốn Độc Chiếm Tôi\" \"truyện audio\"",
-          "text": "fetch failed"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Bạn Thân 15 Năm Bất Ngờ Lộ Bản Chất Điên Cuồng, Muốn Độc Chiếm Tôi\" audio",
-          "text": "Audio truyện Bl || BẠN THÂN 15 NĂM BẤT NGỜ LỘ BẢN CHẤT ĐIÊN CUỒNG, MUỐN ĐỘC CHIẾM TÔI"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Trà Xanh Ảo Tưởng Mình Là Ngoại Lệ Của Thái Tử Gia Nhà Tôi",
-      "slug": "tra-xanh-ao-tuong-minh-la-ngoai-le-cua-thai-tu-gia-nha-toi",
-      "language": "vi",
-      "score": 72,
-      "demandScore": 70,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 1,
-      "audioCompetitionLevel": "low",
-      "opportunityScore": 72,
-      "enMotif": "green tea rival",
-      "viMotif": "trà xanh",
-      "hiMotif": "छल भरी प्रतिद्वंद्वी",
-      "idMotif": "rival bermuka dua",
-      "arMotif": "المنافسة الماكرة",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "vi",
-          "query": "cerita audio indonesia full",
-          "text": "[Audio Full] Trà Xanh Ảo Tưởng Mình Là Ngoại Lệ Của Thái Tử Gia Nhà Tôi || DuDu TSR Số 179"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Trà Xanh Ảo Tưởng Mình Là Ngoại Lệ Của Thái Tử Gia Nhà Tôi\" \"truyện audio\"",
-          "text": "fetch failed"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Trà Xanh Ảo Tưởng Mình Là Ngoại Lệ Của Thái Tử Gia Nhà Tôi\" audio",
-          "text": "[Audio Full] Trà Xanh Ảo Tưởng Mình Là Ngoại Lệ Của Thái Tử Gia Nhà Tôi || DuDu TSR Số 179"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Kết Hôn Giả Tạ Tổng Yêu Thật",
-      "slug": "ket-hon-gia-ta-tong-yeu-that",
-      "language": "vi",
-      "score": 68,
-      "demandScore": 75,
-      "audioSignalScore": 11,
-      "audioCompetitionScore": 4,
-      "audioCompetitionLevel": "medium",
-      "opportunityScore": 68,
-      "enMotif": "rebirth and marriage drama",
-      "viMotif": "trọng sinh và cưới gả",
-      "hiMotif": "पुनर्जन्म और शादी का ड्रामा",
-      "idMotif": "terlahir kembali dan drama pernikahan",
-      "arMotif": "العودة إلى الماضي و دراما الزواج",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "vi",
           "query": "truyện wattpad audio full",
-          "text": "[Audio Full] Kết Hôn Giả Tạ Tổng Yêu Thật || DuDu Trọng Sinh Rồi"
-        },
-        {
-          "source": "youtube-search",
-          "language": "vi",
-          "query": "cerita audio indonesia full",
-          "text": "[Audio Full] Kết Hôn Giả Tạ Tổng Yêu Thật || DuDu Trọng Sinh Rồi"
+          "text": "Truyện audio: THAM GIA SHOW QUÂN ĐỘI TÔI VÔ TÌNH PHÁ HỎNG KỊCH BẢN CỦA NỮ THẦN | cuốn audio"
         },
         {
           "source": "competition-error",
-          "query": "\"Kết Hôn Giả Tạ Tổng Yêu Thật\" \"truyện audio\"",
+          "query": "\"Tham Gia Show Quân Đội Tôi Vô Tình Phá Hỏng Kịch Bản của Nữ Thần\" audio",
           "text": "fetch failed"
         },
         {
-          "source": "youtube-audio-competition",
-          "query": "\"Kết Hôn Giả Tạ Tổng Yêu Thật\" audio",
-          "text": "[Audio Full] Kết Hôn Giả Tạ Tổng Yêu Thật || DuDu Trọng Sinh Rồi"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Kết Hôn Giả Tạ Tổng Yêu Thật\" audio",
-          "text": "[Truyện Audio] | Kết Hôn Giả Nhưng Hạ Tổng Yêu Tôi Thật | DuDu Audio"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Kết Hôn Giả Tạ Tổng Yêu Thật\" audio",
-          "text": "TRUYỆN AUDIO | GIẢ VỜ KẾT HÔN NHƯNG HẠ TỔNG LẠNH LÙNG LẠI THẬT LÒNG YÊU TÔI (FULL) #truyenaudio"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Kết Hôn Giả Tạ Tổng Yêu Thật\" audio",
-          "text": "Kết Hôn Giả, Tạ Tổng Yêu Thật | Truyện ngôn tình Audio"
+          "source": "competition-error",
+          "query": "\"Tham Gia Show Quân Đội Tôi Vô Tình Phá Hỏng Kịch Bản của Nữ Thần\" \"truyện audio\"",
+          "text": "fetch failed"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "Saya Dulunya Seorang Penulis Terkenal…",
-      "slug": "saya-dulunya-seorang-penulis-terkenal",
+      "title": "Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan",
+      "slug": "rekomendasi-cerita-cinta-bertepuk-sebelah-tangan",
       "language": "id",
-      "score": 66,
-      "demandScore": 58,
-      "audioSignalScore": 8,
+      "score": 64,
+      "demandScore": 64,
+      "audioSignalScore": 0,
       "audioCompetitionScore": 0,
       "audioCompetitionLevel": "none",
-      "opportunityScore": 66,
+      "opportunityScore": 64,
       "enMotif": "web fiction and romance drama",
       "viMotif": "truyện mạng Việt và romance drama",
       "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
@@ -155,19 +64,19 @@
       "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
       "evidence": [
         {
-          "source": "youtube-search",
+          "source": "google-demand-suggest",
           "language": "id",
-          "query": "cerita wattpad audio lengkap",
-          "text": "Saya dulunya seorang penulis Wattpad terkenal… #booktok #reading"
+          "query": "cerita wattpad cinta",
+          "text": "rekomendasi cerita wattpad cinta bertepuk sebelah tangan"
         },
         {
           "source": "competition-error",
-          "query": "\"Saya Dulunya Seorang Penulis Terkenal…\" audio",
+          "query": "\"Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan\" audio",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"Saya Dulunya Seorang Penulis Terkenal…\" audiobook",
+          "query": "\"Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan\" cerita audio",
           "text": "fetch failed"
         }
       ],
@@ -209,41 +118,6 @@
       "status": "draft"
     },
     {
-      "title": "Trùng Sinh, Tôi Mặc Kệ Chị Dâu Ăn Phân Bón Để Sinh Con Trai",
-      "slug": "trung-sinh-toi-mac-ke-chi-dau-an-phan-bon-de-sinh-con-trai",
-      "language": "vi",
-      "score": 58,
-      "demandScore": 62,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 58,
-      "enMotif": "rebirth and family drama",
-      "viMotif": "trọng sinh và gia đình",
-      "hiMotif": "पुनर्जन्म और पारिवारिक ड्रामा",
-      "idMotif": "terlahir kembali dan drama keluarga",
-      "arMotif": "العودة إلى الماضي و دراما عائلية",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "vi",
-          "query": "truyện trọng sinh audio",
-          "text": "Full Audio | Trùng Sinh, Tôi Mặc Kệ Chị Dâu Ăn Phân Bón Để Sinh Con Trai | Bít Tết Audio"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Trùng Sinh, Tôi Mặc Kệ Chị Dâu Ăn Phân Bón Để Sinh Con Trai\" audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Trùng Sinh, Tôi Mặc Kệ Chị Dâu Ăn Phân Bón Để Sinh Con Trai\" \"truyện audio\"",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
       "title": "GEMA HATI MUDA BOOK (AWAL PERTEMUAN) ㅣ Novel ㅣ Book Bahasa Indonesia",
       "slug": "gema-hati-muda-book-awal-pertemuan-novel-book-bahasa-indonesia",
       "language": "id",
@@ -278,6 +152,102 @@
         {
           "source": "competition-error",
           "query": "\"GEMA HATI MUDA BOOK (AWAL PERTEMUAN) ㅣ Novel ㅣ Book Bahasa Indonesia\" audiobook",
+          "text": "fetch failed"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi",
+      "slug": "toi-khong-theo-duoi-nua-nam-chinh-ghen-dien-len-roi",
+      "language": "vi",
+      "score": 53,
+      "demandScore": 78,
+      "audioSignalScore": 11,
+      "audioCompetitionScore": 6,
+      "audioCompetitionLevel": "high",
+      "opportunityScore": 53,
+      "enMotif": "Vietnamese web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "vi",
+          "query": "truyện ngôn tình audio full",
+          "text": "[Truyện Audio] Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi | Mèo Cưng Audio"
+        },
+        {
+          "source": "youtube-search",
+          "language": "vi",
+          "query": "truyện wattpad audio full",
+          "text": "[Truyện Audio] Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi | Mèo Cưng Audio"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi\" \"truyện audio\"",
+          "text": "fetch failed"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi\" audio",
+          "text": "[Truyện Audio] Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi | Mèo Cưng Audio"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi\" audio",
+          "text": "Tôi Không Theo Đuổi Nữa Anh Lại Ghen Điên Rồi – Audio Full | Đẹp Gái Official số 1093"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi\" audio",
+          "text": "TRUYỆN AUDIO | Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi! (FULL) | BEAR AUDIO"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi\" audio",
+          "text": "[Truyện Audio] Ngày Tôi Không Bám Dính, Nam Chính Ghen Điên Lên Rồi | Cưng Chiều Audio"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "The Duchess Hired A Husband For Six Months",
+      "slug": "the-duchess-hired-a-husband-for-six-months",
+      "language": "en",
+      "score": 52,
+      "demandScore": 56,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "unknown",
+      "opportunityScore": 52,
+      "enMotif": "suspense and mystery",
+      "viMotif": "kinh dị bí ẩn",
+      "hiMotif": "सस्पेंस और रहस्य",
+      "idMotif": "misteri dan ketegangan",
+      "arMotif": "التشويق والغموض",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "en",
+          "query": "wattpad read aloud romance",
+          "text": "The Arrangement | The Duchess Hired a Husband for Six Months"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"The Duchess Hired A Husband For Six Months\" audiobook",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"The Duchess Hired A Husband For Six Months\" \"read aloud\"",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"The Duchess Hired A Husband For Six Months\" audio",
           "text": "fetch failed"
         }
       ],
@@ -364,46 +334,6 @@
       "status": "draft"
     },
     {
-      "title": "Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan",
-      "slug": "rekomendasi-cerita-cinta-bertepuk-sebelah-tangan",
-      "language": "id",
-      "score": 52,
-      "demandScore": 64,
-      "audioSignalScore": 0,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 52,
-      "enMotif": "web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
-      "evidence": [
-        {
-          "source": "google-demand-suggest",
-          "language": "id",
-          "query": "cerita wattpad cinta",
-          "text": "rekomendasi cerita wattpad cinta bertepuk sebelah tangan"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan\" audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan\" cerita audio",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan\" audiobook",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
       "title": "Baca Novel Online Gratis Bahasa Indonesia",
       "slug": "baca-novel-online-gratis-bahasa-indonesia",
       "language": "id",
@@ -438,6 +368,46 @@
         {
           "source": "competition-error",
           "query": "\"Baca Novel Online Gratis Bahasa Indonesia\" audiobook",
+          "text": "fetch failed"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "Harta Tahta Dendam Cinta",
+      "slug": "harta-tahta-dendam-cinta",
+      "language": "id",
+      "score": 52,
+      "demandScore": 56,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "unknown",
+      "opportunityScore": 52,
+      "enMotif": "web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "id",
+          "query": "cerita wattpad audio lengkap",
+          "text": "Harta Tahta Dendam Cinta | Dibalik Ini Semua | Wattpad Audio Series"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"Harta Tahta Dendam Cinta\" audio",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"Harta Tahta Dendam Cinta\" cerita audio",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"Harta Tahta Dendam Cinta\" audiobook",
           "text": "fetch failed"
         }
       ],
@@ -524,6 +494,46 @@
       "status": "draft"
     },
     {
+      "title": "विधवा से प्यार माफिया डॉन की दिल छू लेने वाली मोहब्बत",
+      "slug": "vidhava-se-pyar-maphiya-don-ki-dil-chhu-lene-vali-mohabbat",
+      "language": "hi",
+      "score": 50,
+      "demandScore": 54,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "unknown",
+      "opportunityScore": 50,
+      "enMotif": "Vietnamese web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "hi",
+          "query": "हिंदी प्रेम कहानी ऑडियो",
+          "text": "सुकून भरी नींद के लिए ये प्रेम कहानी | विधवा से प्यार ❤️ माफिया डॉन की दिल छू लेने वाली मोहब्बत |"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"विधवा से प्यार माफिया डॉन की दिल छू लेने वाली मोहब्बत\" ऑडियो",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"विधवा से प्यार माफिया डॉन की दिल छू लेने वाली मोहब्बत\" कहानी",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"विधवा से प्यार माफिया डॉन की दिल छू लेने वाली मोहब्बत\" audio story",
+          "text": "fetch failed"
+        }
+      ],
+      "status": "draft"
+    },
+    {
       "title": "Detective Story- The Return Of Imray (हिंदी) Rudyard Kipling Suspense Thriller",
       "slug": "detective-story-the-return-of-imray-hindi-rudyard-kipling-suspense-thriller",
       "language": "hi",
@@ -604,40 +614,40 @@
       "status": "draft"
     },
     {
-      "title": "كبرياء شيخ متجبر وحنان اليتيمة + اجنن جري.ئة",
-      "slug": "kbrya-shykh-mtjbr-whnan-alytymh-ajnn-jry-yh",
-      "language": "ar",
+      "title": "रात होते ही चिड़िया बन जाती थी राजकुमारी",
+      "slug": "rat-hote-hi-chiriya-ban-jati-thi-rajakumari",
+      "language": "hi",
       "score": 48,
       "demandScore": 52,
       "audioSignalScore": 8,
       "audioCompetitionScore": 0,
       "audioCompetitionLevel": "unknown",
       "opportunityScore": 48,
-      "enMotif": "Vietnamese web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "enMotif": "suspense and mystery",
+      "viMotif": "kinh dị bí ẩn",
+      "hiMotif": "सस्पेंस और रहस्य",
+      "idMotif": "misteri dan ketegangan",
+      "arMotif": "التشويق والغموض",
       "evidence": [
         {
           "source": "youtube-search",
-          "language": "ar",
-          "query": "قصص واتباد صوتية",
-          "text": "كبرياء شيخ متجبر وحنان اليتيمة + اجنن جري.ئة || كاملة "
+          "language": "hi",
+          "query": "हिंदी कहानी ऑडियो पूरी",
+          "text": "रात होते ही चिड़िया बन जाती थी राजकुमारी | सोने के पिंजरे का रहस्य | Hindi Kahani"
         },
         {
           "source": "competition-error",
-          "query": "\"كبرياء شيخ متجبر وحنان اليتيمة + اجنن جري.ئة\" صوتية",
+          "query": "\"रात होते ही चिड़िया बन जाती थी राजकुमारी\" ऑडियो",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"كبرياء شيخ متجبر وحنان اليتيمة + اجنن جري.ئة\" رواية صوتية",
+          "query": "\"रात होते ही चिड़िया बन जाती थी राजकुमारी\" कहानी",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"كبرياء شيخ متجبر وحنان اليتيمة + اجنن جري.ئة\" audio",
+          "query": "\"रात होते ही चिड़िया बन जाती थी राजकुमारी\" audio story",
           "text": "fetch failed"
         }
       ],
@@ -690,46 +700,6 @@
       "status": "draft"
     },
     {
-      "title": "I Don't Wanna Live Forever",
-      "slug": "i-don-t-wanna-live-forever",
-      "language": "en",
-      "score": 46,
-      "demandScore": 50,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 46,
-      "enMotif": "web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "en",
-          "query": "wattpad fanfiction audio",
-          "text": "i don't wanna live forever"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"I Don't Wanna Live Forever\" audiobook",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"I Don't Wanna Live Forever\" \"read aloud\"",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"I Don't Wanna Live Forever\" audio",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
       "title": "Love Me Like You Do",
       "slug": "love-me-like-you-do",
       "language": "en",
@@ -765,6 +735,106 @@
           "source": "competition-error",
           "query": "\"Love Me Like You Do\" audio",
           "text": "fetch failed"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "Gả Thay Chị Gái, Tôi Được Cả Nhà Thiếu Gia Cưng ChIều",
+      "slug": "ga-thay-chi-gai-toi-duoc-ca-nha-thieu-gia-cung-chieu",
+      "language": "vi",
+      "score": 44,
+      "demandScore": 72,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 12,
+      "audioCompetitionLevel": "high",
+      "opportunityScore": 44,
+      "enMotif": "rebirth",
+      "viMotif": "trọng sinh",
+      "hiMotif": "पुनर्जन्म",
+      "idMotif": "terlahir kembali",
+      "arMotif": "العودة إلى الماضي",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "vi",
+          "query": "cerita audio indonesia full",
+          "text": "[Audio Full] Gả Thay Chị Gái, Tôi Được Cả Nhà Thiếu Gia Cưng ChIều || DuDu Trọng Sinh Rồi"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"Gả Thay Chị Gái, Tôi Được Cả Nhà Thiếu Gia Cưng ChIều\" \"truyện audio\"",
+          "text": "fetch failed"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Gả Thay Chị Gái, Tôi Được Cả Nhà Thiếu Gia Cưng ChIều\" audio",
+          "text": "[Audio Full] Gả Thay Chị Gái, Tôi Được Cả Nhà Thiếu Gia Cưng ChIều || DuDu Trọng Sinh Rồi"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Gả Thay Chị Gái, Tôi Được Cả Nhà Thiếu Gia Cưng ChIều\" audio",
+          "text": "Gả thay chị gái tôi được thiếu gia hào môn cưng tận nóc | Full audio"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Gả Thay Chị Gái, Tôi Được Cả Nhà Thiếu Gia Cưng ChIều\" audio",
+          "text": "Gả thay chị gái tôi được gia tộc hắc bang cưng chiều | Full audio"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Gả Thay Chị Gái, Tôi Được Cả Nhà Thiếu Gia Cưng ChIều\" audio",
+          "text": "Gả thay chị gái tôi được gia đình chồng cưng chiều như bảo bối | Full audio"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "Hoa Khôi Đòi Cả Lớp Mặc Đồ Ngủ Xuyên Thấu Đi Học Quân Sự",
+      "slug": "hoa-khoi-doi-ca-lop-mac-do-ngu-xuyen-thau-di-hoc-quan-su",
+      "language": "vi",
+      "score": 42,
+      "demandScore": 70,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 5,
+      "audioCompetitionLevel": "high",
+      "opportunityScore": 42,
+      "enMotif": "school romance",
+      "viMotif": "vườn trường",
+      "hiMotif": "कॉलेज रोमांस",
+      "idMotif": "romansa sekolah",
+      "arMotif": "رومانسية المدرسة",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "vi",
+          "query": "truyện wattpad audio full",
+          "text": "Full Audio || Hoa Khôi Đòi Cả Lớp Mặc Đồ Ngủ Xuyên Thấu Đi Học Quân Sự | Bảo Bối Audio"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"Hoa Khôi Đòi Cả Lớp Mặc Đồ Ngủ Xuyên Thấu Đi Học Quân Sự\" \"truyện audio\"",
+          "text": "fetch failed"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Hoa Khôi Đòi Cả Lớp Mặc Đồ Ngủ Xuyên Thấu Đi Học Quân Sự\" audio",
+          "text": "Full Audio || Hoa Khôi Đòi Cả Lớp Mặc Đồ Ngủ Xuyên Thấu Đi Học Quân Sự | Bảo Bối Audio"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Hoa Khôi Đòi Cả Lớp Mặc Đồ Ngủ Xuyên Thấu Đi Học Quân Sự\" audio",
+          "text": "Full Audio ｜｜ Hoa Khôi Đòi Cả Lớp Mặc Đồ Ngủ Xuyên Thấu Đi Học Quân Sự ｜ #ChanMongAudio #TruyenAudio"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Hoa Khôi Đòi Cả Lớp Mặc Đồ Ngủ Xuyên Thấu Đi Học Quân Sự\" audio",
+          "text": "Full Audio || Hoa Khôi Đòi Cả Lớp Mặc Đồ Ngủ Xuyên Thấu Đi Học Quân Sự"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Hoa Khôi Đòi Cả Lớp Mặc Đồ Ngủ Xuyên Thấu Đi Học Quân Sự\" audio",
+          "text": "Full Audio -- Hoa Khôi Đòi Cả Lớp Mặc Đồ Ngủ Xuyên Thấu Đi Học Quân Sự - Bảo Bối Audio"
         }
       ],
       "status": "draft"
@@ -850,15 +920,15 @@
       "status": "draft"
     },
     {
-      "title": "आधी रात की परछाईं",
-      "slug": "aadhi-rat-ki-parachhain",
-      "language": "hi",
-      "score": 40,
-      "demandScore": 44,
+      "title": "بين غمد السيوف قصه عراقيه البارت 1-2",
+      "slug": "byn-ghmd-alsywf-qsh-araqyh-albart-1-2",
+      "language": "ar",
+      "score": 42,
+      "demandScore": 46,
       "audioSignalScore": 8,
       "audioCompetitionScore": 0,
       "audioCompetitionLevel": "unknown",
-      "opportunityScore": 40,
+      "opportunityScore": 42,
       "enMotif": "Vietnamese web fiction and romance drama",
       "viMotif": "truyện mạng Việt và romance drama",
       "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
@@ -867,63 +937,23 @@
       "evidence": [
         {
           "source": "youtube-search",
-          "language": "hi",
-          "query": "हिंदी कहानी ऑडियो पूरी",
-          "text": "आधी रात की परछाईं"
+          "language": "ar",
+          "query": "قصص واتباد صوتية",
+          "text": "بين غمد السيوف قصه عراقيه البارت 1-2 #روايات_واتباد #بصوتى "
         },
         {
           "source": "competition-error",
-          "query": "\"आधी रात की परछाईं\" ऑडियो",
+          "query": "\"بين غمد السيوف قصه عراقيه البارت 1-2\" صوتية",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"आधी रात की परछाईं\" कहानी",
+          "query": "\"بين غمد السيوف قصه عراقيه البارت 1-2\" رواية صوتية",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"आधी रात की परछाईं\" audio story",
-          "text": "fetch failed"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "होरी और उसका परिवार",
-      "slug": "hori-aur-usaka-parivar",
-      "language": "hi",
-      "score": 40,
-      "demandScore": 44,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "unknown",
-      "opportunityScore": 40,
-      "enMotif": "family drama",
-      "viMotif": "gia đình",
-      "hiMotif": "पारिवारिक ड्रामा",
-      "idMotif": "drama keluarga",
-      "arMotif": "دراما عائلية",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "hi",
-          "query": "हिंदी कहानी ऑडियो पूरी",
-          "text": "भाग 1: गाय – होरी और उसका परिवार"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"होरी और उसका परिवार\" ऑडियो",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"होरी और उसका परिवार\" कहानी",
-          "text": "fetch failed"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"होरी और उसका परिवार\" audio story",
+          "query": "\"بين غمد السيوف قصه عراقيه البارت 1-2\" audio",
           "text": "fetch failed"
         }
       ],
@@ -970,8 +1000,8 @@
       "status": "draft"
     },
     {
-      "title": "هاروكي موراكامي (الكاتب الأفضل في العالم)",
-      "slug": "harwky-mwrakamy-alkatb-alafdl-fy-alaalm",
+      "title": "دوستويفسكي (من أفضل ما قرأت له)",
+      "slug": "dwstwyfsky-mn-afdl-ma-qrat-lh",
       "language": "ar",
       "score": 40,
       "demandScore": 44,
@@ -989,21 +1019,21 @@
           "source": "youtube-search",
           "language": "ar",
           "query": "روايات عربية صوتية",
-          "text": "رواية مسموعة | الصمت - هاروكي موراكامي (الكاتب الأفضل في العالم)"
+          "text": "رواية مسموعة | الوديعة (أو العَذبة) - دوستويفسكي (من أفضل ما قرأت له)"
         },
         {
           "source": "competition-error",
-          "query": "\"هاروكي موراكامي (الكاتب الأفضل في العالم)\" صوتية",
+          "query": "\"دوستويفسكي (من أفضل ما قرأت له)\" صوتية",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"هاروكي موراكامي (الكاتب الأفضل في العالم)\" رواية صوتية",
+          "query": "\"دوستويفسكي (من أفضل ما قرأت له)\" رواية صوتية",
           "text": "fetch failed"
         },
         {
           "source": "competition-error",
-          "query": "\"هاروكي موراكامي (الكاتب الأفضل في العالم)\" audio",
+          "query": "\"دوستويفسكي (من أفضل ما قرأت له)\" audio",
           "text": "fetch failed"
         }
       ],
