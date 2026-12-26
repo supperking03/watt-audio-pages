@@ -8362,6 +8362,36 @@ const topics = [
     idMotif: "misteri dan ketegangan",
     arMotif: "التشويق والغموض",
     languages: ["en"]
+  }),
+  storyTitleTopic({
+    slug: "ban-than-15-nam-bat-ngo-lo-ban-chat-dien-cuong-muon-doc-chiem-toi",
+    title: "Bạn Thân 15 Năm Bất Ngờ Lộ Bản Chất Điên Cuồng, Muốn Độc Chiếm Tôi",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "tra-xanh-ao-tuong-minh-la-ngoai-le-cua-thai-tu-gia-nha-toi",
+    title: "Trà Xanh Ảo Tưởng Mình Là Ngoại Lệ Của Thái Tử Gia Nhà Tôi",
+    enMotif: "green tea rival",
+    viMotif: "trà xanh",
+    hiMotif: "छल भरी प्रतिद्वंद्वी",
+    idMotif: "rival bermuka dua",
+    arMotif: "المنافسة الماكرة",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "saya-dulunya-seorang-penulis-terkenal",
+    title: "Saya Dulunya Seorang Penulis Terkenal…",
+    enMotif: "web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["id"]
   })
 ];
 
