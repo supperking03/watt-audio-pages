@@ -8402,6 +8402,56 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "she-came-to-wed-the-younger-brother-the-elder-opened-the-door",
+    title: "She Came To Wed The Younger Brother. The Elder Opened The Door",
+    enMotif: "suspense and mystery",
+    viMotif: "kinh dị bí ẩn",
+    hiMotif: "सस्पेंस और रहस्य",
+    idMotif: "misteri dan ketegangan",
+    arMotif: "التشويق والغموض",
+    languages: ["en"]
+  }),
+  storyTitleTopic({
+    slug: "nam-than-hoc-ba-sieu-cung-chieu-ban-gai-nho-hau-dau",
+    title: "Nam Thần Học Bá Siêu Cưng Chiều Bạn Gái Nhỏ Hậu Đậu",
+    enMotif: "school romance",
+    viMotif: "vườn trường",
+    hiMotif: "कॉलेज रोमांस",
+    idMotif: "romansa sekolah",
+    arMotif: "رومانسية المدرسة",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "co-vo-nho-duoc-ong-trum-hao-mon-het-long-nuong-chieu",
+    title: "Cô Vợ Nhỏ Được Ông Trùm Hào Môn Hết Lòng Nuông Chiều",
+    enMotif: "rich-family romance",
+    viMotif: "hào môn",
+    hiMotif: "अमीर परिवार की रोमांस",
+    idMotif: "romansa keluarga kaya",
+    arMotif: "رومانسية العائلات الثرية",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "jdy-jbrny-atzwj-abn-amy-alaskry-ally-alkl-yhabh-bs-alnhayh-kant",
+    title: "جدي جبرني اتزوج ابن عمي العسكري اللي الكل يهابه بس النهاية كانت",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["ar"]
+  }),
+  storyTitleTopic({
+    slug: "hb-mhrm-qsh-kamlh-tjmya-alajza-alawl-w-althany-awdh-rayhh-almady",
+    title: "حب محرم قصه كامله..تجميع الاجزاء الاول و الثاني عودة رائحة الماضي",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["ar"]
   })
 ];
 
