@@ -8452,6 +8452,16 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["ar"]
+  }),
+  storyTitleTopic({
+    slug: "tra-xanh-phat-dien-khi-biet-toi-la-ban-gai-anh-de",
+    title: "Trà Xanh Phát Điên Khi Biết Tôi Là Bạn Gái Ảnh Đế",
+    enMotif: "green tea rival",
+    viMotif: "trà xanh",
+    hiMotif: "छल भरी प्रतिद्वंद्वी",
+    idMotif: "rival bermuka dua",
+    arMotif: "المنافسة الماكرة",
+    languages: ["vi"]
   })
 ];
 
