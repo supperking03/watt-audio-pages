@@ -8462,6 +8462,26 @@ const topics = [
     idMotif: "rival bermuka dua",
     arMotif: "المنافسة الماكرة",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "map-mo-3-nam-toi-quay-xe-cuoi-tong-tai-cuc-pham-mot-so-75",
+    title: "Mập Mờ 3 Năm, Tôi Quay Xe Cưới Tổng Tài Cực Phẩm ~ Mót Số 75",
+    enMotif: "rich-family romance and marriage drama",
+    viMotif: "hào môn và cưới gả",
+    hiMotif: "अमीर परिवार की रोमांस और शादी का ड्रामा",
+    idMotif: "romansa keluarga kaya dan drama pernikahan",
+    arMotif: "رومانسية العائلات الثرية و دراما الزواج",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "trong-sinh-gia-mu-toi-cuoi-luon-ke-thu-mot-so-71",
+    title: "Trọng Sinh Giả Mù, Tôi Cưới Luôn Kẻ Thù ~ Mót Số 71",
+    enMotif: "rebirth and marriage drama",
+    viMotif: "trọng sinh và cưới gả",
+    hiMotif: "पुनर्जन्म और शादी का ड्रामा",
+    idMotif: "terlahir kembali dan drama pernikahan",
+    arMotif: "العودة إلى الماضي و دراما الزواج",
+    languages: ["vi"]
   })
 ];
 
