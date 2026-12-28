@@ -209,6 +209,14 @@ li { margin: 8px 0; }
 
 .cta h2 { margin-top: 0; }
 
+/* Watt, the app's mascot, next to the download box on every guide. */
+article .cta {
+  min-height: 176px;
+  padding-inline-end: 176px;
+  background: var(--soft) url("watt/title-trucCo.webp") no-repeat right 14px center / 150px;
+}
+[dir="rtl"] article .cta { background-position: left 14px center; }
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -356,6 +364,8 @@ footer {
 @media (max-width: 620px) {
   .wrap { padding: 24px 16px 56px; }
   article { padding: 24px 18px; }
+  article .cta,
+  [dir="rtl"] article .cta { padding-inline-end: 24px; padding-top: 136px; background-position: center 10px; background-size: 124px; }
   .placeholder { min-height: 210px; }
   .story-quick-cta {
     align-items: stretch;

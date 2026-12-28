@@ -1,3 +1,5 @@
+import { journeyCopy, journeyCss, journeyPhone, journeyScript, journeySource, journeyTarget } from "./home-journey.mjs";
+import { meetWattSection, wattCopy, wattCss, wattFigure } from "./home-watt.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import {
@@ -47,40 +49,19 @@ const appIcon = {
   width: 96,
   height: 96
 };
-const homeImages = {
-  vi: {
-    src: "/assets/blog/homepage-watt-audio-vi.webp",
-    desktop: "/assets/blog/homepage-watt-audio-vi-1340.webp",
-    mobile: "/assets/blog/homepage-watt-audio-vi-760.webp",
-    width: 1942,
-    height: 809,
-    desktopWidth: 1340,
-    desktopHeight: 559,
-    mobileWidth: 760,
-    mobileHeight: 317,
-    alt: "Watt Audio homepage hero image in Vietnamese showing the app turning stories into audio"
-  },
-  en: {
-    src: "/assets/blog/homepage-watt-audio-en.webp",
-    desktop: "/assets/blog/homepage-watt-audio-en-1340.webp",
-    mobile: "/assets/blog/homepage-watt-audio-en-760.webp",
-    width: 1672,
-    height: 941,
-    desktopWidth: 1340,
-    desktopHeight: 755,
-    mobileWidth: 760,
-    mobileHeight: 428,
-    alt: "Watt Audio homepage hero image in English showing the app turning stories into audio"
-  }
-};
-// Story-title markets reuse the English hero artwork with localized alt text.
+const homeImages = {};
+// Share images with Watt, one per homepage language (assets/blog/meet-watt-<lang>.jpg).
+const wattShareImage = (lang, alt) => ({ src: `/assets/blog/meet-watt-${lang}.jpg`, width: 1600, height: 840, alt });
+homeImages.en = wattShareImage("en", "Watt, the orange Watt Audio mascot in cream headphones, reading a book aloud");
+homeImages.vi = wattShareImage("vi", "Bé Watt, linh vật màu cam đeo tai nghe của Watt Audio, đang đọc sách thành tiếng");
+// Guide-only markets reuse the English artwork with localized alt text.
 for (const lang of storyOnlyLanguages) {
   const alt = {
-    hi: "Watt Audio होमपेज इमेज, जिसमें ऐप कहानियों को ऑडियो में बदलता है",
-    id: "Gambar utama halaman depan Watt Audio yang menunjukkan aplikasi mengubah cerita menjadi audio",
-    ar: "صورة الصفحة الرئيسية لتطبيق Watt Audio وهو يحوّل الروايات إلى صوت"
+    hi: "क्रीम हेडफ़ोन पहने Watt Audio का नारंगी शुभंकर Watt किताब पढ़कर सुनाता हुआ",
+    id: "Watt, maskot oranye Watt Audio dengan headphone krem, sedang membacakan buku",
+    ar: "Watt، تميمة Watt Audio البرتقالية بسماعات كريمية، يقرأ كتابًا بصوت عالٍ"
   }[lang];
-  homeImages[lang] = { ...homeImages.en, alt };
+  homeImages[lang] = wattShareImage(lang, alt);
 }
 for (const lang of guideOnlyLanguages) {
   homeImages[lang] = { ...homeImages.en, alt: guideOnlyImageAlt[lang] };
@@ -9576,9 +9557,6 @@ const homeUi = {
     guideTag: "Listening guide",
     prev: "Previous",
     next: "Next",
-    dykEyebrow: "Did you know?",
-    dykHeading: "A natural AI voice reads every chapter for you",
-    dykText: "Watt Audio is built for long serialized stories. Each chapter becomes its own audio track, so you always know where you left off and can start the next chapter in one tap.",
     playerFeatures: [
       ["Background playback", "Keep listening with the screen off or while you use other apps."],
       ["Playback speed", "Slow down for emotional scenes, speed up through recaps."],
@@ -9639,9 +9617,6 @@ const homeUi = {
     guideTag: "Hướng dẫn nghe",
     prev: "Trước",
     next: "Tiếp",
-    dykEyebrow: "Bạn có biết?",
-    dykHeading: "Giọng đọc AI tự nhiên đọc từng chương cho bạn",
-    dykText: "Watt Audio được làm cho truyện dài nhiều chương. Mỗi chương là một bản audio riêng, nên bạn luôn biết mình đang nghe tới đâu và chuyển sang chương tiếp theo chỉ với một chạm.",
     playerFeatures: [
       ["Phát nền", "Nghe tiếp khi tắt màn hình hoặc khi đang dùng app khác."],
       ["Chỉnh tốc độ", "Nghe chậm ở đoạn cảm xúc, tua nhanh ở đoạn tóm tắt."],
@@ -9702,9 +9677,6 @@ const homeUi = {
     guideTag: "सुनने की गाइड",
     prev: "पिछला",
     next: "अगला",
-    dykEyebrow: "क्या आप जानते हैं?",
-    dykHeading: "नैचुरल AI आवाज़ हर चैप्टर पढ़कर सुनाती है",
-    dykText: "Watt Audio लंबी सीरीज़ वाली कहानियों के लिए बना है। हर चैप्टर एक अलग ऑडियो ट्रैक बनता है, ताकि आपको पता रहे कि आप कहाँ रुके थे और अगला चैप्टर एक टैप में शुरू हो।",
     playerFeatures: [
       ["बैकग्राउंड प्लेबैक", "स्क्रीन बंद होने पर या दूसरे ऐप इस्तेमाल करते समय भी सुनते रहें।"],
       ["प्लेबैक स्पीड", "भावुक दृश्यों में धीमा करें, रीकैप में तेज़ करें।"],
@@ -9765,9 +9737,6 @@ const homeUi = {
     guideTag: "Panduan dengar",
     prev: "Sebelumnya",
     next: "Berikutnya",
-    dykEyebrow: "Tahukah kamu?",
-    dykHeading: "Suara AI natural membacakan setiap bab untukmu",
-    dykText: "Watt Audio dibuat untuk cerita bersambung yang panjang. Setiap bab menjadi trek audio sendiri, jadi kamu selalu tahu sampai mana dan bisa lanjut ke bab berikutnya dengan sekali ketuk.",
     playerFeatures: [
       ["Pemutaran latar", "Tetap mendengarkan saat layar mati atau saat memakai aplikasi lain."],
       ["Kecepatan putar", "Pelankan di adegan emosional, percepat di bagian rangkuman."],
@@ -9828,9 +9797,6 @@ const homeUi = {
     guideTag: "دليل الاستماع",
     prev: "السابق",
     next: "التالي",
-    dykEyebrow: "هل تعلم؟",
-    dykHeading: "صوت ذكاء اصطناعي طبيعي يقرأ لك كل فصل",
-    dykText: "صُمّم Watt Audio للروايات المتسلسلة الطويلة. يصبح كل فصل مقطعاً صوتياً مستقلاً، فتعرف دائماً أين توقفت وتنتقل إلى الفصل التالي بلمسة واحدة.",
     playerFeatures: [
       ["التشغيل في الخلفية", "واصل الاستماع والشاشة مطفأة أو أثناء استخدام تطبيقات أخرى."],
       ["سرعة التشغيل", "أبطئ في المشاهد العاطفية وأسرع في فصول التلخيص."],
@@ -10120,12 +10086,12 @@ const homeSourceCopy = {
     "sourcesCountShort": "100+",
     "browseCard": [
       "Browse story sites in the app",
-      "Open a familiar story site inside the app, pick a story, and tap Add to library."
+      "Open a familiar story site inside the app, pick a story, and tap “Listen to this story”."
     ],
     "phone": {
       "sourcesTitle": "Explore",
       "searchPlaceholder": "Search stories or paste a link",
-      "importBtn": "Add to library",
+      "importBtn": "Listen to this story",
       "moreSources": "more"
     }
   },
@@ -10202,12 +10168,12 @@ const homeSourceCopy = {
     "sourcesCountShort": "100+",
     "browseCard": [
       "Duyệt web truyện ngay trong app",
-      "Mở trang truyện quen thuộc ngay trong app, chọn truyện và bấm Thêm vào thư viện."
+      "Mở trang truyện quen thuộc ngay trong app, chọn truyện và bấm “Nghe truyện này”."
     ],
     "phone": {
       "sourcesTitle": "Khám phá",
       "searchPlaceholder": "Tìm truyện hoặc dán link",
-      "importBtn": "Thêm vào thư viện",
+      "importBtn": "Nghe truyện này",
       "moreSources": "nguồn"
     }
   },
@@ -10284,12 +10250,12 @@ const homeSourceCopy = {
     "sourcesCountShort": "100+",
     "browseCard": [
       "ऐप में ही स्टोरी साइट ब्राउज़ करें",
-      "जानी-पहचानी स्टोरी साइट ऐप में खोलें, कहानी चुनें और लाइब्रेरी में जोड़ें पर टैप करें।"
+      "जानी-पहचानी स्टोरी साइट ऐप में खोलें, कहानी चुनें और “यह कहानी सुनें” पर टैप करें।"
     ],
     "phone": {
       "sourcesTitle": "एक्सप्लोर",
       "searchPlaceholder": "कहानी खोजें या लिंक पेस्ट करें",
-      "importBtn": "लाइब्रेरी में जोड़ें",
+      "importBtn": "यह कहानी सुनें",
       "moreSources": "सोर्स"
     }
   },
@@ -10366,12 +10332,12 @@ const homeSourceCopy = {
     "sourcesCountShort": "100+",
     "browseCard": [
       "Jelajahi situs cerita di aplikasi",
-      "Buka situs cerita favorit di dalam aplikasi, pilih cerita, lalu ketuk Tambah ke pustaka."
+      "Buka situs cerita favorit di dalam aplikasi, pilih cerita, lalu ketuk “Dengarkan cerita ini”."
     ],
     "phone": {
       "sourcesTitle": "Jelajahi",
       "searchPlaceholder": "Cari cerita atau tempel tautan",
-      "importBtn": "Tambah ke pustaka",
+      "importBtn": "Dengarkan cerita ini",
       "moreSources": "sumber"
     }
   },
@@ -10448,12 +10414,12 @@ const homeSourceCopy = {
     "sourcesCountShort": "100+",
     "browseCard": [
       "تصفّح مواقع الروايات داخل التطبيق",
-      "افتح موقع روايات مألوفاً داخل التطبيق، واختر رواية، ثم اضغط إضافة إلى المكتبة."
+      "افتح موقع روايات مألوفاً داخل التطبيق، واختر رواية، ثم اضغط «استمع إلى هذه القصة»."
     ],
     "phone": {
       "sourcesTitle": "استكشاف",
       "searchPlaceholder": "ابحث عن رواية أو ألصق رابطاً",
-      "importBtn": "إضافة إلى المكتبة",
+      "importBtn": "استمع إلى هذه القصة",
       "moreSources": "مصدر"
     }
   }
@@ -10462,10 +10428,11 @@ for (const [lang, extra] of Object.entries(homeSourceCopy)) {
   Object.assign(homeUi[lang], { ...extra, phone: { ...homeUi[lang].phone, ...extra.phone } });
 }
 
-// Real store data, read from the public listings on 2026-12-09:
-// App Store (VN) 4.95 from 41 ratings; Google Play 4.8 from 276 reviews, 10K+ downloads.
+// Real store data, read from the public listings on 2026-12-28:
+// App Store (VN) 4.96 from 46 ratings; Google Play 4.8 from 316 reviews.
+// downloads: App Store + Google Play together (about 15K, from Kelvin, 2026-12-28), not the Play listing's own count.
 // Quotes are 5-star reviews copied word for word; do not edit or translate them.
-const storeStats = { appStore: 4.9, appStoreCount: 41, googlePlay: 4.8, googlePlayCount: 276, downloads: 10000 };
+const storeStats = { appStore: 4.9, appStoreCount: 46, googlePlay: 4.8, googlePlayCount: 316, downloads: 10000 };
 // 5-star reviews copied word for word from the App Store and Google Play (2026-12-09).
 // Only reviews that praise the app; long ones are cut where marked with "…", never reworded.
 const storeReviews = [
@@ -10651,7 +10618,7 @@ const homeIcons = {
   arrow: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>`,
   globe: `<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></svg>`,
   headphones: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="5" height="7" rx="2" fill="currentColor"/><rect x="16" y="14" width="5" height="7" rx="2" fill="currentColor"/></svg>`,
-  speed: `<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4.5 17a8.5 8.5 0 1 1 15 0"/><path d="M12 13l4-4"/></g><circle cx="12" cy="13" r="1.8" fill="currentColor"/></svg>`,
+  eye: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M3 10c2.300 3.300 5.300 5 9 5s6.700-1.700 9-5M12 15v3.500M6.600 13.700l-1.800 2.800M17.400 13.700l1.800 2.800"/></svg>`,
   moon: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 14.6A8.5 8.5 0 0 1 9.4 3.7a8.5 8.5 0 1 0 10.9 10.9z"/></svg>`,
   download: `<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></g></svg>`,
   book: `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>`,
@@ -10676,19 +10643,22 @@ function phoneStatusBar() {
           <div class="ph-status"><span>9:41</span><span class="ph-sig"><i></i><i></i><i></i><i></i><em></em></span></div>`;
 }
 
-function playerScreen(lang, story) {
+function playerBody(lang, story, { id = "player", chapter = 12, time = "12:40", played = 0.45 } = {}) {
   const p = homeUi[lang].phone;
   const title = story ? story.storyTitle : "Watt Audio";
-  const key = story ? story.slug : "watt-audio";
+  return `<div class="pl-top"><span>⌄</span><span>⋯</span></div>
+          <div class="pl-watt"><div class="say">${escapeHtml(wattCopy[lang].playerLine)}</div>${wattFigure({ glasses: true, edge: false, id })}</div>
+          <div class="pl-title"><b>${escapeHtml(title)}</b><small>${escapeHtml(p.chapterWord)} ${chapter}</small></div>
+          <div class="pl-wave">${waveBars(34, 1.3, played)}</div>
+          <div class="pl-time"><span>${time}</span><span>28:15</span></div>
+          <div class="pl-ctl"><span>${homeIcons.back15}</span><span class="pl-play">${homeIcons.pause}</span><span>${homeIcons.fwd15}</span></div>
+          <div class="pl-chips"><span>1.25x</span><span>${homeIcons.moon}</span><span>${homeIcons.download}</span></div>`;
+}
+
+function playerScreen(lang, story) {
   return `<div class="ph-screen">
           ${phoneStatusBar()}
-          <div class="pl-top"><span>⌄</span><span>⋯</span></div>
-          <div class="cover cv-lg" style="${story ? coverStyle(story) : coverVars(key)}"><i class="cv-wave">${waveBars(11, 2.3)}</i></div>
-          <div class="pl-title"><b>${escapeHtml(title)}</b><small>${escapeHtml(p.chapterWord)} 12</small></div>
-          <div class="pl-wave">${waveBars(34, 1.3, 0.45)}</div>
-          <div class="pl-time"><span>12:40</span><span>28:15</span></div>
-          <div class="pl-ctl"><span>${homeIcons.back15}</span><span class="pl-play">${homeIcons.pause}</span><span>${homeIcons.fwd15}</span></div>
-          <div class="pl-chips"><span>1.25x</span><span>${homeIcons.moon}</span><span>${homeIcons.download}</span></div>
+          ${playerBody(lang, story)}
         </div>`;
 }
 
@@ -10726,19 +10696,33 @@ function sourceLogo([name, host], cls = "src-logo") {
 const searchIcon = `<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></g></svg>`;
 
 // Hero screen: the Explore page with the story-source grid (the product's key selling point).
-function exploreScreen(lang) {
+function exploreBody(lang) {
   const ui = homeUi[lang];
   const p = ui.phone;
-  return `<div class="ph-screen">
-          ${phoneStatusBar()}
-          <div class="ex-head"><b>${escapeHtml(p.sourcesTitle)}</b><span class="ex-count">${escapeHtml(ui.sourcesCountShort)} ${escapeHtml(p.moreSources)}</span></div>
+  return `<div class="ex-head"><b>${escapeHtml(p.sourcesTitle)}</b><span class="ex-count">${escapeHtml(ui.sourcesCountShort)} ${escapeHtml(p.moreSources)}</span></div>
           <div class="ms-search">${searchIcon}<span>${escapeHtml(p.searchPlaceholder)}</span></div>
           <div class="ex-chips">${ui.langChips.map((chip, index) => `<span${index === 0 ? ` class="on"` : ""}>${escapeHtml(chip)}</span>`).join("")}</div>
           <div class="ex-grid">
-            ${ui.sources.map((source) => `<div class="ex-tile">${sourceLogo(source)}<small>${escapeHtml(source[0])}</small></div>`).join("\n            ")}
+            ${ui.sources.map((source) => `<div class="ex-tile">${sourceLogo(source)}<small>${escapeHtml(source[0])}</small>${source[1] === journeySource[lang] ? journeyTarget : ""}</div>`).join("\n            ")}
             <div class="ex-tile ex-more"><span class="src-logo">${escapeHtml(ui.sourcesCountShort)}</span><small>${escapeHtml(p.moreSources)}</small></div>
-          </div>
-        </div>`;
+          </div>`;
+}
+
+// The hero phone walks through the app's first-import tour; see home-journey.mjs.
+function heroPhone(lang, stories) {
+  const ui = homeUi[lang];
+  const site = ui.sources.find((source) => source[1] === journeySource[lang]);
+  return journeyPhone({
+    escapeHtml,
+    statusBar: phoneStatusBar(),
+    explore: exploreBody(lang),
+    player: playerBody(lang, stories[0], { id: "hero-player", chapter: 1, time: "0:00", played: 0.05 }),
+    site: { logo: sourceLogo(site, "br-fav"), host: site[1] },
+    stories: stories.slice(0, 5).map((topic) => ({ title: topic.storyTitle, cover: coverStyle(topic) })),
+    importLabel: ui.phone.importBtn,
+    chapterWord: ui.phone.chapterWord,
+    playIcon: homeIcons.playSolid
+  });
 }
 
 // Demo card: a story site opened in the in-app browser, ready to import.
@@ -10753,7 +10737,7 @@ function browseScreen(lang, stories) {
               <div class="br-url"><span>‹</span><div>${sourceLogo(site, "br-fav")}<em>${escapeHtml(site[1])}</em></div><span>⋯</span></div>
               <div class="br-story"><div class="cover cv-md" style="${story ? coverStyle(story) : coverVars("browse")}"></div><div><b>${escapeHtml(title)}</b><i></i><i></i></div></div>
               ${skeleton}${skeleton}${skeleton}${skeleton}
-              <div class="ap-add br-import">+ ${escapeHtml(p.importBtn)}</div>
+              <div class="ap-add br-import">${escapeHtml(p.importBtn)}</div>
             </div>`;
 }
 
@@ -10812,6 +10796,8 @@ const homeCss = `
   :lang(ar) .eyebrow, :lang(hi) .eyebrow { letter-spacing:0; }
   .h2 { font-size:clamp(28px, 3.6vw, 44px); font-weight:600; margin-top:10px; }
   .sub { font-size:17px; margin-top:12px; max-width:640px; }
+  .hp .h2 { margin-top:10px; }
+  .hp .sub { margin-top:14px; }
 
   /* Header */
   .hd { position:sticky; top:0; z-index:50; background:rgba(255,255,255,.86); backdrop-filter:saturate(160%) blur(14px); -webkit-backdrop-filter:saturate(160%) blur(14px); border-bottom:1px solid rgba(23,19,15,.06); }
@@ -10877,9 +10863,7 @@ const homeCss = `
     .mq-band { padding:18px 0; }
   }
   .stage::before { content:""; position:absolute; inset:60px 20px 40px; border-radius:50%; background:radial-gradient(circle at 50% 45%, rgba(247,78,5,.32), rgba(247,78,5,0) 68%); filter:blur(8px); }
-  .stage .phone.front { position:absolute; top:18px; inset-inline-end:36px; z-index:2; }
-  .stage .phone.back { position:absolute; top:84px; inset-inline-start:4px; z-index:1; transform:rotate(-7deg) scale(.86); transform-origin:center; }
-  [dir="rtl"] .stage .phone.back { transform:rotate(7deg) scale(.86); }
+  .stage .phone.front { position:absolute; top:18px; inset-inline-end:0; z-index:2; }
 
   /* Phone mockup */
   .phone { width:290px; height:600px; padding:11px; border-radius:48px; background:linear-gradient(145deg, #2b2b30, #0b0b0d); box-shadow:0 50px 90px rgba(80,30,0,.28), 0 0 0 1.5px #3a3a40 inset; }
@@ -10972,17 +10956,11 @@ const homeCss = `
   .sc h3 { margin-top:12px; font-size:15px; font-weight:600; line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
   .sc p { font-size:13px; margin-top:4px; }
 
-  /* Did you know */
+  /* Watt with the player */
   .dyk { display:grid; grid-template-columns:.9fr 1.1fr; gap:56px; align-items:center; padding:56px; border-radius:36px; background:linear-gradient(135deg, #fff3e8, #ffe6d4); overflow:hidden; }
   .dyk-visual { position:relative; display:grid; place-items:center; }
   .dyk-visual::before { content:""; position:absolute; width:380px; height:380px; border-radius:50%; background:radial-gradient(circle, rgba(247,78,5,.28), rgba(247,78,5,0) 70%); }
   .dyk-visual .phone { position:relative; }
-  .feat-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:28px; }
-  .feat { padding:18px; border-radius:20px; background:rgba(255,255,255,.75); border:1px solid rgba(247,78,5,.12); }
-  .feat .fi { width:40px; height:40px; border-radius:12px; background:var(--o); color:#fff; display:grid; place-items:center; margin-bottom:12px; }
-  .feat .fi svg { width:21px; height:21px; }
-  .feat h3 { font-size:16px; font-weight:600; }
-  .feat p { font-size:14px; margin-top:4px; line-height:1.5; }
 
   /* Steps */
   .steps { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:22px; }
@@ -11183,9 +11161,6 @@ const homeCss = `
   .cta-band h2 { color:#fff; font-size:clamp(28px, 3.4vw, 42px); font-weight:700; }
   .cta-band p { color:rgba(255,255,255,.88); font-size:17px; margin:14px 0 28px; max-width:520px; }
   .cta-art { justify-self:center; position:relative; width:220px; height:220px; }
-  .cta-art img { width:170px; height:170px; border-radius:42px; transform:rotate(-8deg); box-shadow:0 30px 60px rgba(80,20,0,.4); position:absolute; top:20px; inset-inline-start:25px; }
-  .cta-art .cv-wave { position:absolute; bottom:6px; inset-inline-end:-10px; height:56px; gap:5px; }
-  .cta-art .cv-wave i { width:6px; border-radius:4px; }
 
   /* Footer */
   .ft { margin-top:0; padding:64px 0 32px; text-align:start; font-size:14px; color:var(--mut); background:#fbf6f2; border-top:1px solid var(--line); }
@@ -11203,9 +11178,6 @@ const homeCss = `
   .ft-bottom { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-top:48px; padding-top:22px; border-top:1px solid var(--line); font-size:13px; color:var(--mut); }
   .ft-bottom a { color:var(--mut); }
 
-  @media (max-width:1080px) {
-    .stage .phone.back { inset-inline-start:-30px; }
-  }
   @media (max-width:960px) {
     .hd-links { display:none; }
     .hero-grid, .dyk, .why, .faq, .cta-band { grid-template-columns:1fr; }
@@ -11233,9 +11205,8 @@ const homeCss = `
     .sec { padding:64px 0; }
     .sec-head { flex-direction:column; align-items:flex-start; }
     .stage { height:560px; }
-    .stage .phone.back { display:none; }
     .stage .phone.front { inset-inline-end:auto; left:50%; margin-left:-145px; }
-          .feat-grid, .guides { grid-template-columns:1fr; }
+          .guides { grid-template-columns:1fr; }
     .media-copy { padding:30px 24px 22px; }
     .media-copy h3 { font-size:22px; }
     .mini-phone.tall { width:270px; height:400px; }
@@ -11265,12 +11236,12 @@ function localizedHomeHtml(lang) {
   const keywords = copy.keywords;
   const canonical = `${siteUrl}/${lang}/`;
   const searchLinks = copy.searchLinks;
-  const homeFaq = [...copy.homeFaq, ui.fileFaq];
+  const watt = wattCopy[lang];
+  const homeFaq = [...copy.homeFaq, ui.fileFaq, ...watt.faq];
   const stories = homeStories(lang, 12);
   const guides = homeGuideTopics(lang, 9);
   const steps = stepScreens(lang, stories);
   const whyItems = [...copy.painItems, ui.extraWhy];
-  const featIcons = [homeIcons.headphones, homeIcons.speed, homeIcons.moon, homeIcons.download];
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -11329,13 +11300,14 @@ ${analyticsTags}
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" />
 <link rel="stylesheet" href="${stylesheetHref("../assets/seo.css")}" />
-<style>${homeCss}</style>${rtlStyleTag(lang)}
+<style>${homeCss}${wattCss}${journeyCss}</style>${rtlStyleTag(lang)}
 </head>
 <body class="hp">
   <header class="hd">
     <div class="c">
       <a class="brand" href="./"><img src="..${appIcon.src}" width="${appIcon.width}" height="${appIcon.height}" alt="" /><span>Watt Audio</span></a>
       <nav class="hd-links" aria-label="${escapeHtml(copy.pagesLabel)}">
+        <a href="#watt">${escapeHtml(watt.nav)}</a>
         <a href="#how">${escapeHtml(ui.howEyebrow)}</a>
         <a href="articles/">${escapeHtml(l.guides)}</a>
         <a href="../about.html">${escapeHtml(ui.aboutNav)}</a>
@@ -11367,14 +11339,19 @@ ${analyticsTags}
             ${[ui.sourcesCount, ...copy.trustChips.slice(1, 3)].map((chip) => `<span>${homeIcons.check}${escapeHtml(chip)}</span>`).join("\n            ")}
           </div>
         </div>
-        <div class="stage" aria-hidden="true">
-          <div class="phone back">${playerScreen(lang, stories[1] || stories[0])}</div>
-          <div class="phone front">${exploreScreen(lang)}</div>
+        <div class="stage" aria-hidden="true" data-pick="${escapeHtml(journeyCopy[lang].pick)}" data-open="${escapeHtml(journeyCopy[lang].open)}" data-start="${escapeHtml(journeyCopy[lang].start)}">
+          ${heroPhone(lang, stories)}
+          <div class="hero-watt"><div class="say">${escapeHtml(watt.heroBubble)}</div>${wattFigure({ id: "hero" })}</div>
         </div>
       </div>
     </section>
 
     ${sourceMarquee(lang)}
+${meetWattSection(lang, {
+    escapeHtml,
+    phone: playerScreen(lang, stories[0]),
+    icons: [homeIcons.eye, homeIcons.headphones, homeIcons.moon, homeIcons.book]
+  })}
 
     <section class="sec sec-media" aria-labelledby="media-h">
       <div class="c">
@@ -11420,22 +11397,6 @@ ${stories.length ? `
         </div>
       </div>
     </section>` : ""}
-
-    <section class="c" aria-labelledby="dyk-h">
-      <div class="dyk">
-        <div class="dyk-visual" aria-hidden="true">
-          <div class="phone">${playerScreen(lang, stories[0])}</div>
-        </div>
-        <div>
-          <span class="eyebrow">${escapeHtml(ui.dykEyebrow)}</span>
-          <h2 class="h2" id="dyk-h">${escapeHtml(ui.dykHeading)}</h2>
-          <p class="sub">${escapeHtml(ui.dykText)}</p>
-          <div class="feat-grid">
-            ${ui.playerFeatures.map(([heading, text], index) => `<div class="feat"><span class="fi">${featIcons[index]}</span><h3>${escapeHtml(heading)}</h3><p>${escapeHtml(text)}</p></div>`).join("\n            ")}
-          </div>
-        </div>
-      </div>
-    </section>
 
     <section class="sec" id="how" aria-labelledby="how-h">
       <div class="c">
@@ -11522,8 +11483,8 @@ ${stories.length ? `
             ${storeButtons(lang, "light")}
           </div>
           <div class="cta-art" aria-hidden="true">
-            <img src="../assets/icons/app-icon-144.webp" width="144" height="144" alt="" loading="lazy" />
-            <i class="cv-wave">${waveBars(7, 1.6)}</i>
+            <span class="cta-disc"></span>
+            ${wattFigure({ state: "end", id: "cta" })}
           </div>
         </div>
       </div>
@@ -11560,7 +11521,7 @@ ${stories.length ? `
       <div class="ft-bottom"><span>© 2026 Watt Audio</span><a href="../privacy.html">${escapeHtml(l.privacy)}</a></div>
     </div>
   </footer>
-  <script>
+  <script>${journeyScript}
     document.querySelectorAll("[data-rail]").forEach(function (button) {
       button.addEventListener("click", function () {
         var rail = document.getElementById("rail-" + button.getAttribute("data-rail"));
@@ -11777,11 +11738,14 @@ ${analyticsTags}
       <p class="intro">Watt Audio is a mobile app for readers who want to listen to supported web stories with AI voice, chapter controls, background playback, offline replay, speed control, and sleep timer.</p>
 
       <figure class="blog-figure">
-        <img src=".${homeImages.en.desktop}" width="${homeImages.en.desktopWidth}" height="${homeImages.en.desktopHeight}" alt="Watt Audio app homepage hero showing story audio features" loading="eager" decoding="async" />
+        <img src=".${homeImages.en.src}" width="${homeImages.en.width}" height="${homeImages.en.height}" alt="${escapeHtml(homeImages.en.alt)}" loading="eager" decoding="async" />
       </figure>
 
       <h2>What Watt Audio does</h2>
       <p>Watt Audio helps readers bring supported story links into a listening library, generate audio for individual chapters, and continue stories without staring at a phone screen. It is designed for Wattpad-style web fiction, romance, fantasy, serialized stories, web novels, and long chapters that are easier to finish while commuting, walking, resting, or doing chores.</p>
+
+      <h2>Meet Watt</h2>
+      <p>Watt is the little orange reader in the app. You choose a story, and he reads it aloud chapter after chapter, so you can rest your eyes, keep your hands free, or fall asleep to a story and pick it up again the next day.</p>
 
       <h2>Core features</h2>
       <ul>
@@ -11790,7 +11754,14 @@ ${analyticsTags}
         <li><strong>Background playback:</strong> listen with the screen off or while using headphones.</li>
         <li><strong>Offline replay:</strong> replay generated chapter audio later without reloading the story page.</li>
         <li><strong>Listening controls:</strong> adjust speed, use a sleep timer, and continue between chapters.</li>
+        <li><strong>Your own files:</strong> open Word, PDF, and EPUB files and listen to them like an audiobook.</li>
+        <li><strong>Bookshelf:</strong> follow several stories at once and pick each one up where you left off.</li>
+        <li><strong>iPhone widgets:</strong> continue your current story straight from the Home Screen or Lock Screen.</li>
+        <li><strong>Source search:</strong> type a site's name to open it, or ask for one that is not supported yet.</li>
       </ul>
+
+      <h2>Free and Plus</h2>
+      <p>Watt Audio is free to download, with no limit on chapters or listening time. Watt Audio Plus is an optional subscription that adds more English and Vietnamese voices, all background music, and chapter downloads for offline listening.</p>
 
       <h2>Who it helps</h2>
       <p>Watt Audio is useful for readers who love long online stories but do not always have the time, eye comfort, or quiet screen-focused moment to read. It is especially helpful for catching up on updates, rereading favorite arcs, listening before sleep, and using commute time for fiction.</p>
@@ -11844,6 +11815,13 @@ function llmsTxt() {
   return `# Watt Audio
 
 Watt Audio is a mobile app for readers who want to listen to Wattpad stories as audio, create personal chapter audio from supported story links, and keep up with long stories hands-free.
+
+## App Facts
+- Mascot: Watt, a small orange reader in cream headphones, who reads each chapter aloud on the player.
+- Library: a bookshelf that keeps the listener's place in every story.
+- Widgets: continue listening from the Home Screen, on iPhone.
+- Input: supported story links, plus Word, PDF, and EPUB files.
+- Pricing: free to download, with no limit on chapters or listening time. Watt Audio Plus is an optional subscription for more English and Vietnamese voices, all background music, and offline chapter downloads.
 
 ## Primary Pages
 - [English homepage](${siteUrl}/en/): Product overview and mobile app download links.
