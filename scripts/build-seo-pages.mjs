@@ -8482,6 +8482,16 @@ const topics = [
     idMotif: "terlahir kembali dan drama pernikahan",
     arMotif: "العودة إلى الماضي و دراما الزواج",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "bi-bo-roi-toi-duoc-hoa-khoi-va-ca-lop-nhat-ve-nuoi-kota",
+    title: "BỊ BỎ RƠI, TÔI ĐƯỢC HOA KHÔI VÀ CẢ LỚP NHẶT VỀ NUÔI ~ Kota",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
   })
 ];
 
