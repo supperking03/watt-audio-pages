@@ -8483,6 +8483,16 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "nghe-duoc-tieng-long-nam-than-hoa-ra-anh-la-cun-con-nghien-vo",
+    title: "Nghe Được Tiếng Lòng Nam Thần, Hóa Ra Anh Là Cún Con Nghiện Vợ",
+    enMotif: "family drama",
+    viMotif: "gia đình",
+    hiMotif: "पारिवारिक ड्रामा",
+    idMotif: "drama keluarga",
+    arMotif: "دراما عائلية",
+    languages: ["vi"]
   })
 ];
 
