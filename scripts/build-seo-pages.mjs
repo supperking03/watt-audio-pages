@@ -8503,6 +8503,16 @@ const topics = [
     idMotif: "romansa sekolah",
     arMotif: "رومانسية المدرسة",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "tieu-thu-phe-vat-ga-the-lai-la-ban-tay-vang-cuu-mang-tu-lenh",
+    title: "Tiểu Thư Phế Vật Gả Thế Lại là Bàn Tay Vàng Cứu Mạng Tư Lệnh",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
   })
 ];
 
