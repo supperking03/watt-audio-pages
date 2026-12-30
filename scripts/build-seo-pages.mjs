@@ -8533,6 +8533,16 @@ const topics = [
     idMotif: "terlahir kembali dan romansa keluarga kaya",
     arMotif: "العودة إلى الماضي و رومانسية العائلات الثرية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "hoc-sinh-moi-doi-bien-lop-pho-hoc-tap-thanh-tro-ly-rieng",
+    title: "Học Sinh Mới Đòi Biến Lớp Phó Học Tập Thành Trợ Lý Riêng",
+    enMotif: "school romance",
+    viMotif: "vườn trường",
+    hiMotif: "कॉलेज रोमांस",
+    idMotif: "romansa sekolah",
+    arMotif: "رومانسية المدرسة",
+    languages: ["vi"]
   })
 ];
 
