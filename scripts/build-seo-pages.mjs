@@ -8513,6 +8513,26 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "sau-nua-dem-toi-huy-hon",
+    title: "Sau Nửa Đêm, Tôi Hủy Hôn",
+    enMotif: "marriage drama",
+    viMotif: "cưới gả",
+    hiMotif: "शादी का ड्रामा",
+    idMotif: "drama pernikahan",
+    arMotif: "دراما الزواج",
+    languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "anh-em-thai-tu-gia-chong-lung-chi-em-toi-lam-loan-hao-mon",
+    title: "Anh Em Thái Tử Gia Chống Lưng Chị Em Tôi Làm Loạn Hào Môn",
+    enMotif: "rebirth and rich-family romance",
+    viMotif: "trọng sinh và hào môn",
+    hiMotif: "पुनर्जन्म और अमीर परिवार की रोमांस",
+    idMotif: "terlahir kembali dan romansa keluarga kaya",
+    arMotif: "العودة إلى الماضي و رومانسية العائلات الثرية",
+    languages: ["vi"]
   })
 ];
 
