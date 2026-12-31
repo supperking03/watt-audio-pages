@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:13:59.406Z",
+  "generatedAt": "2026-12-31T08:00:39.208Z",
   "date": "2026-12-31",
   "mode": "network",
   "languages": [
@@ -9,155 +9,40 @@
     "id",
     "ar"
   ],
-  "sourceCount": 1208,
+  "sourceCount": 1195,
   "scoring": "v4-multi-market-opportunity-demand-minus-audio-competition",
   "candidates": [
     {
-      "title": "I Started With Blue Silver Grass And One Soul Power, System Gave Me The Sharingan",
-      "slug": "i-started-with-blue-silver-grass-and-one-soul-power-system-gave-me-the-sharingan",
+      "title": "Rise Of The Clone Mage, Book 1 Part 1",
+      "slug": "rise-of-the-clone-mage-book-1-part-1",
       "language": "en",
-      "score": 78,
-      "demandScore": 70,
+      "score": 68,
+      "demandScore": 60,
       "audioSignalScore": 8,
       "audioCompetitionScore": 0,
       "audioCompetitionLevel": "none",
-      "opportunityScore": 78,
-      "enMotif": "web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "opportunityScore": 68,
+      "enMotif": "suspense and mystery and fantasy adventure",
+      "viMotif": "kinh dị bí ẩn và tiên hiệp fantasy",
+      "hiMotif": "सस्पेंस और रहस्य और फ़ैंटेसी एडवेंचर",
+      "idMotif": "misteri dan ketegangan dan petualangan fantasi",
+      "arMotif": "التشويق والغموض و مغامرات خيالية",
       "evidence": [
         {
           "source": "youtube-search",
           "language": "en",
           "query": "webnovel audiobook",
-          "text": "P1.Douluo: I Started with Blue Silver Grass and One Soul Power, System Gave Me the Sharingan#system"
+          "text": "Rise of the Clone Mage, Book 1 Part 1 | Progression Fantasy LitRPG Audiobook"
         },
         {
           "source": "competition-error",
-          "query": "\"I Started With Blue Silver Grass And One Soul Power, System Gave Me The Sharingan\" \"read aloud\"",
-          "text": "This operation was aborted"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Học Sinh Mới Tới Đã Cấm Tôi Không Được Ngồi Cạnh Nam Thần Nữa",
-      "slug": "hoc-sinh-moi-toi-da-cam-toi-khong-duoc-ngoi-canh-nam-than-nua",
-      "language": "vi",
-      "score": 64,
-      "demandScore": 74,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 3,
-      "audioCompetitionLevel": "medium",
-      "opportunityScore": 64,
-      "enMotif": "school romance",
-      "viMotif": "vườn trường",
-      "hiMotif": "कॉलेज रोमांस",
-      "idMotif": "romansa sekolah",
-      "arMotif": "رومانسية المدرسة",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "vi",
-          "query": "truyện wattpad audio full",
-          "text": "Full Audio || Học Sinh Mới Tới Đã Cấm Tôi Không Được Ngồi Cạnh Nam Thần Nữa | Bảo Bối Audio"
+          "query": "\"Rise Of The Clone Mage, Book 1 Part 1\" audiobook",
+          "text": "fetch failed"
         },
         {
-          "source": "youtube-audio-competition",
-          "query": "\"Học Sinh Mới Tới Đã Cấm Tôi Không Được Ngồi Cạnh Nam Thần Nữa\" \"truyện audio\"",
-          "text": "Full Audio || Học Sinh Mới Tới Đã Cấm Tôi Không Được Ngồi Cạnh Nam Thần Nữa | Bảo Bối Audio"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Học Sinh Mới Tới Đã Cấm Tôi Không Được Ngồi Cạnh Nam Thần Nữa\" \"truyện audio\"",
-          "text": "[Audio Full] Học Sinh Mới Tới Đã Cấm Tôi Không Được Ngồi Cạnh Nam Thần Nữa || Audio Vô Tuyến Số 24 "
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Học Sinh Mới Tới Đã Cấm Tôi Không Được Ngồi Cạnh Nam Thần Nữa\" \"truyện audio\"",
-          "text": "Full Audio || Học sinh Mới tới đã cấm tôi Không Được ngồi cạnh nam thần nữa"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "GEMA HATI MUDA BOOK (AWAL PERTEMUAN) ㅣ Novel ㅣ Book Bahasa Indonesia",
-      "slug": "gema-hati-muda-book-awal-pertemuan-novel-book-bahasa-indonesia",
-      "language": "id",
-      "score": 64,
-      "demandScore": 62,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 1,
-      "audioCompetitionLevel": "low",
-      "opportunityScore": 64,
-      "enMotif": "suspense and mystery",
-      "viMotif": "kinh dị bí ẩn",
-      "hiMotif": "सस्पेंस और रहस्य",
-      "idMotif": "misteri dan ketegangan",
-      "arMotif": "التشويق والغموض",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "id",
-          "query": "cerita wattpad audio lengkap",
-          "text": "GEMA HATI MUDA AUDIO BOOK EPISODE 1 (AWAL PERTEMUAN) ㅣ Novel Wattpad ㅣ Audio Book Bahasa Indonesia"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"GEMA HATI MUDA BOOK (AWAL PERTEMUAN) ㅣ Novel ㅣ Book Bahasa Indonesia\" audiobook",
-          "text": "(New Version) Introduce Gema Hati Muda | Novel Wattpad | Audio Book Bahasa Indonesia"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Chin And Troy (Taming The Waves By Inksteady)",
-      "slug": "chin-and-troy-taming-the-waves-by-inksteady",
-      "language": "en",
-      "score": 64,
-      "demandScore": 56,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "none",
-      "opportunityScore": 64,
-      "enMotif": "web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "en",
-          "query": "wattpad story audio",
-          "text": "Chin and Troy (Taming the Waves by inksteady) | Voice Acting"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "The Most Important Thing For Writing Characters Accurately",
-      "slug": "the-most-important-thing-for-writing-characters-accurately",
-      "language": "en",
-      "score": 64,
-      "demandScore": 56,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "none",
-      "opportunityScore": 64,
-      "enMotif": "family drama",
-      "viMotif": "gia đình",
-      "hiMotif": "पारिवारिक ड्रामा",
-      "idMotif": "drama keluarga",
-      "arMotif": "دراما عائلية",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "en",
-          "query": "wattpad fanfiction audio",
-          "text": "the most important thing for writing characters accurately"
+          "source": "competition-error",
+          "query": "\"Rise Of The Clone Mage, Book 1 Part 1\" audio",
+          "text": "fetch failed"
         }
       ],
       "status": "draft"
@@ -183,6 +68,16 @@
           "language": "id",
           "query": "cerita wattpad cinta",
           "text": "cerita wattpad mengejar cinta suami dingin ku"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"Cerita Mengejar Cinta Suami Dingin Ku\" audio",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"Cerita Mengejar Cinta Suami Dingin Ku\" cerita audio",
+          "text": "This operation was aborted"
         }
       ],
       "status": "draft"
@@ -211,7 +106,7 @@
         },
         {
           "source": "competition-error",
-          "query": "\"Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan\" cerita audio",
+          "query": "\"Rekomendasi Cerita Cinta Bertepuk Sebelah Tangan\" audio",
           "text": "This operation was aborted"
         }
       ],
@@ -241,8 +136,8 @@
         },
         {
           "source": "competition-error",
-          "query": "\"Baca Novel Online Gratis Bahasa Indonesia\" cerita audio",
-          "text": "This operation was aborted"
+          "query": "\"Baca Novel Online Gratis Bahasa Indonesia\" audio",
+          "text": "fetch failed"
         }
       ],
       "status": "draft"
@@ -273,15 +168,56 @@
       "status": "draft"
     },
     {
-      "title": "Multiverse SCP Detection System [Marvel, Naruto, One Piece]",
-      "slug": "multiverse-scp-detection-system-marvel-naruto-one-piece",
-      "language": "en",
+      "title": "Anh Trả Thù Nhầm Người Yêu Anh Nhất",
+      "slug": "anh-tra-thu-nham-nguoi-yeu-anh-nhat",
+      "language": "vi",
       "score": 60,
-      "demandScore": 58,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 1,
-      "audioCompetitionLevel": "low",
+      "demandScore": 61,
+      "audioSignalScore": 11,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "unknown",
       "opportunityScore": 60,
+      "enMotif": "revenge",
+      "viMotif": "báo thù",
+      "hiMotif": "बदला",
+      "idMotif": "balas dendam",
+      "arMotif": "الانتقام",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "vi",
+          "query": "truyện audio full mới nhất",
+          "text": "Audio Full | Anh Trả Thù Nhầm Người Yêu Anh Nhất"
+        },
+        {
+          "source": "youtube-search",
+          "language": "vi",
+          "query": "truyện wattpad audio full",
+          "text": "Audio Full | Anh Trả Thù Nhầm Người Yêu Anh Nhất"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"Anh Trả Thù Nhầm Người Yêu Anh Nhất\" audio",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"Anh Trả Thù Nhầm Người Yêu Anh Nhất\" \"truyện audio\"",
+          "text": "fetch failed"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "GEMA HATI MUDA BOOK (AWAL PERTEMUAN) ㅣ Novel ㅣ Book Bahasa Indonesia",
+      "slug": "gema-hati-muda-book-awal-pertemuan-novel-book-bahasa-indonesia",
+      "language": "id",
+      "score": 58,
+      "demandScore": 62,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "unknown",
+      "opportunityScore": 58,
       "enMotif": "suspense and mystery",
       "viMotif": "kinh dị bí ẩn",
       "hiMotif": "सस्पेंस और रहस्य",
@@ -290,44 +226,24 @@
       "evidence": [
         {
           "source": "youtube-search",
-          "language": "en",
-          "query": "webnovel audiobook",
-          "text": "Multiverse SCP Detection System [Marvel, Naruto, One Piece] | Fanfiction Audiobook"
+          "language": "id",
+          "query": "cerita wattpad audio lengkap",
+          "text": "GEMA HATI MUDA AUDIO BOOK EPISODE 1 (AWAL PERTEMUAN) ㅣ Novel Wattpad ㅣ Audio Book Bahasa Indonesia"
         },
         {
-          "source": "youtube-audio-competition",
-          "query": "\"Multiverse SCP Detection System [Marvel, Naruto, One Piece]\" audio",
-          "text": "Multiverse SCP Detection System [Marvel, Naruto, One Piece] | Fanfiction Audiobook"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Weatherologist In A World Of Magic (Reincarnation, Grimdark, Fantasy, Magic) Royal Road",
-      "slug": "weatherologist-in-a-world-of-magic-reincarnation-grimdark-fantasy-magic-royal-road",
-      "language": "en",
-      "score": 58,
-      "demandScore": 56,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 1,
-      "audioCompetitionLevel": "low",
-      "opportunityScore": 58,
-      "enMotif": "suspense and mystery and fantasy adventure",
-      "viMotif": "kinh dị bí ẩn và tiên hiệp fantasy",
-      "hiMotif": "सस्पेंस और रहस्य और फ़ैंटेसी एडवेंचर",
-      "idMotif": "misteri dan ketegangan dan petualangan fantasi",
-      "arMotif": "التشويق والغموض و مغامرات خيالية",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "en",
-          "query": "royal road audiobook",
-          "text": "Weatherologist in a World of Magic  (Reincarnation, Grimdark, Fantasy, Magic) Royal Road Audiobook"
+          "source": "competition-error",
+          "query": "\"GEMA HATI MUDA BOOK (AWAL PERTEMUAN) ㅣ Novel ㅣ Book Bahasa Indonesia\" audio",
+          "text": "fetch failed"
         },
         {
-          "source": "youtube-audio-competition",
-          "query": "\"Weatherologist In A World Of Magic (Reincarnation, Grimdark, Fantasy, Magic) Royal Road\" audio",
-          "text": "Weatherologist in a World of Magic  (Reincarnation, Grimdark, Fantasy, Magic) Royal Road Audiobook"
+          "source": "competition-error",
+          "query": "\"GEMA HATI MUDA BOOK (AWAL PERTEMUAN) ㅣ Novel ㅣ Book Bahasa Indonesia\" cerita audio",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"GEMA HATI MUDA BOOK (AWAL PERTEMUAN) ㅣ Novel ㅣ Book Bahasa Indonesia\" audiobook",
+          "text": "fetch failed"
         }
       ],
       "status": "draft"
@@ -355,14 +271,145 @@
           "text": "Harta Tahta Dendam Cinta | Dibalik Ini Semua | Wattpad Audio Series"
         },
         {
-          "source": "competition-error",
+          "source": "youtube-audio-competition",
           "query": "\"Harta Tahta Dendam Cinta\" cerita audio",
-          "text": "This operation was aborted"
+          "text": "Harta Tahta Dendam Cinta | Dibalik Ini Semua | Wattpad Audio Series"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "एक छोटी सी आदत से खूनी की पहचान हरक्यूल पॉयरो के ही बस की बात है",
+      "slug": "ek-chhoti-si-aadat-se-khuni-ki-pahachan-harakyul-poyaro-ke-hi-bas-ki-bat-hai",
+      "language": "hi",
+      "score": 58,
+      "demandScore": 50,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "none",
+      "opportunityScore": 58,
+      "enMotif": "Vietnamese web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "hi",
+          "query": "hindi audio story full",
+          "text": "एक छोटी सी आदत से खूनी की पहचान हरक्यूल पॉयरो के ही बस की बात है । Agatha Christie story in Hindi"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"एक छोटी सी आदत से खूनी की पहचान हरक्यूल पॉयरो के ही बस की बात है\" audio story",
+          "text": "fetch failed"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "Trọng Sinh Vả Mặt Trà Xanh Nhõng Nhẽo",
+      "slug": "trong-sinh-va-mat-tra-xanh-nhong-nheo",
+      "language": "vi",
+      "score": 57,
+      "demandScore": 64,
+      "audioSignalScore": 11,
+      "audioCompetitionScore": 3,
+      "audioCompetitionLevel": "medium",
+      "opportunityScore": 57,
+      "enMotif": "rebirth and green tea rival",
+      "viMotif": "trọng sinh và trà xanh",
+      "hiMotif": "पुनर्जन्म और छल भरी प्रतिद्वंद्वी",
+      "idMotif": "terlahir kembali dan rival bermuka dua",
+      "arMotif": "العودة إلى الماضي و المنافسة الماكرة",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "vi",
+          "query": "truyện trọng sinh audio",
+          "text": "Trọng sinh vả mặt trà xanh nhõng nhẽo [Truyện Audio] || Mochiu Audio"
+        },
+        {
+          "source": "youtube-search",
+          "language": "vi",
+          "query": "truyện trà xanh audio",
+          "text": "Trọng sinh vả mặt trà xanh nhõng nhẽo [Truyện Audio] || Mochiu Audio"
         },
         {
           "source": "youtube-audio-competition",
-          "query": "\"Harta Tahta Dendam Cinta\" audio",
-          "text": "Harta Tahta Dendam Cinta | Dibalik Ini Semua | Wattpad Audio Series"
+          "query": "\"Trọng Sinh Vả Mặt Trà Xanh Nhõng Nhẽo\" \"truyện audio\"",
+          "text": "Trọng sinh vả mặt trà xanh nhõng nhẽo [Truyện Audio] || Mochiu Audio"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Trọng Sinh Vả Mặt Trà Xanh Nhõng Nhẽo\" \"truyện audio\"",
+          "text": "TRUYỆN AUDIO [ HÀI VL ] | CẢ NHÀ TRỌNG SINH VẢ MẶT TRÀ XANH | THẨM TIÊN SINH AUDIO"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Trọng Sinh Vả Mặt Trà Xanh Nhõng Nhẽo\" \"truyện audio\"",
+          "text": "Trọng sinh mặc kệ tra nam và trà xanh tự vả mặt nhau, tôi ung dung nghỉ việc sang công ty lớn | Full"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "[1-35] Nafrat, Zidd Aur Junooni Pyaar!",
+      "slug": "1-35-nafrat-zidd-aur-junooni-pyaar",
+      "language": "en",
+      "score": 56,
+      "demandScore": 54,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 1,
+      "audioCompetitionLevel": "low",
+      "opportunityScore": 56,
+      "enMotif": "web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "en",
+          "query": "wattpad story audio",
+          "text": "[1-35] Nafrat, Zidd Aur Junooni Pyaar! 🖤🔥 | Shaurya \\u0026 Bhavya Full Story (The Devil’s Debt)"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"[1-35] Nafrat, Zidd Aur Junooni Pyaar!\" audio",
+          "text": "[1-35] Nafrat, Zidd Aur Junooni Pyaar! 🖤🔥 | Shaurya \\u0026 Bhavya Full Story (The Devil’s Debt)"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "अक्लमंद अंधा बूढ़ा और तीन चोर",
+      "slug": "aklamand-andha-burha-aur-tin-chor",
+      "language": "hi",
+      "score": 56,
+      "demandScore": 48,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "none",
+      "opportunityScore": 56,
+      "enMotif": "Vietnamese web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "hi",
+          "query": "हिंदी कहानी ऑडियो पूरी",
+          "text": "🔴 अक्लमंद अंधा बूढ़ा और तीन चोर । Hindi Moral Story  | नई कहानियाँ I | Moral kahani। bedtime story"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"अक्लमंद अंधा बूढ़ा और तीन चोर\" कहानी",
+          "text": "fetch failed"
         }
       ],
       "status": "draft"
@@ -392,94 +439,54 @@
         {
           "source": "competition-error",
           "query": "\"Hindi Gana प्यार की कहानी First Love Special हिंदी गाने Romantic Songs 90’s\" audio story",
-          "text": "This operation was aborted"
+          "text": "fetch failed"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "Cả Lớp Đều Trọng Sinh Để Vả Mặt Nhỏ Hoa Khôi",
-      "slug": "ca-lop-deu-trong-sinh-de-va-mat-nho-hoa-khoi",
-      "language": "vi",
+      "title": "Multiverse SCP Detection System [Marvel, Naruto, One Piece]",
+      "slug": "multiverse-scp-detection-system-marvel-naruto-one-piece",
+      "language": "en",
       "score": 54,
-      "demandScore": 64,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 4,
-      "audioCompetitionLevel": "medium",
-      "opportunityScore": 54,
-      "enMotif": "rebirth and green tea rival",
-      "viMotif": "trọng sinh và trà xanh",
-      "hiMotif": "पुनर्जन्म और छल भरी प्रतिद्वंद्वी",
-      "idMotif": "terlahir kembali dan rival bermuka dua",
-      "arMotif": "العودة إلى الماضي و المنافسة الماكرة",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "vi",
-          "query": "truyện wattpad audio full",
-          "text": "[TRUYỆN AUDIO] || Cả Lớp Đều Trọng Sinh Để Vả Mặt Nhỏ Hoa Khôi || Trà Xanh Studio"
-        },
-        {
-          "source": "competition-error",
-          "query": "\"Cả Lớp Đều Trọng Sinh Để Vả Mặt Nhỏ Hoa Khôi\" \"truyện audio\"",
-          "text": "This operation was aborted"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Cả Lớp Đều Trọng Sinh Để Vả Mặt Nhỏ Hoa Khôi\" audio",
-          "text": "[TRUYỆN AUDIO] || Cả Lớp Đều Trọng Sinh Để Vả Mặt Nhỏ Hoa Khôi || Trà Xanh Studio"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Cả Lớp Đều Trọng Sinh Để Vả Mặt Nhỏ Hoa Khôi\" audio",
-          "text": "FULL | CẢ LỚP ĐỀU TRỌNG SINH ĐỂ VẢ MẶT NHỎ HOA KHÔI | Mạn Mạn Audio #audio"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Cả Lớp Đều Trọng Sinh Để Vả Mặt Nhỏ Hoa Khôi\" audio",
-          "text": "Audio 3 xu | FULL | Cả lớp đều trọng sinh để vả mặt nhỏ hoa khôi"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Cả Lớp Đều Trọng Sinh Để Vả Mặt Nhỏ Hoa Khôi\" audio",
-          "text": "TRUYỆN AUDIO | Cả Lớp Đều Trọng Sinh Để Vả Mặt Nhỏ Hoa Khôi"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "गोबर और झुनिया का राज़",
-      "slug": "gobar-aur-jhuniya-ka-raz",
-      "language": "hi",
-      "score": 54,
-      "demandScore": 46,
+      "demandScore": 58,
       "audioSignalScore": 8,
       "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "none",
+      "audioCompetitionLevel": "unknown",
       "opportunityScore": 54,
-      "enMotif": "Vietnamese web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "enMotif": "suspense and mystery",
+      "viMotif": "kinh dị bí ẩn",
+      "hiMotif": "सस्पेंस और रहस्य",
+      "idMotif": "misteri dan ketegangan",
+      "arMotif": "التشويق والغموض",
       "evidence": [
         {
           "source": "youtube-search",
-          "language": "hi",
-          "query": "हिंदी कहानी ऑडियो पूरी",
-          "text": "गोबर और झुनिया का राज़"
+          "language": "en",
+          "query": "webnovel audiobook",
+          "text": "Multiverse SCP Detection System [Marvel, Naruto, One Piece] | Fanfiction Audiobook"
         },
         {
           "source": "competition-error",
-          "query": "\"गोबर और झुनिया का राज़\" audio story",
-          "text": "This operation was aborted"
+          "query": "\"Multiverse SCP Detection System [Marvel, Naruto, One Piece]\" audiobook",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"Multiverse SCP Detection System [Marvel, Naruto, One Piece]\" \"read aloud\"",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"Multiverse SCP Detection System [Marvel, Naruto, One Piece]\" audio",
+          "text": "fetch failed"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "بين غمد السيوف قصه عراقيه البارت 1-2",
-      "slug": "byn-ghmd-alsywf-qsh-araqyh-albart-1-2",
+      "title": "شرارة ال عربيد بارت( الاول )كامل #",
+      "slug": "shrarh-al-arbyd-bart-alawl-kaml",
       "language": "ar",
       "score": 54,
       "demandScore": 46,
@@ -497,7 +504,17 @@
           "source": "youtube-search",
           "language": "ar",
           "query": "قصص واتباد صوتية",
-          "text": "بين غمد السيوف قصه عراقيه البارت 1-2 #روايات_واتباد #بصوتى "
+          "text": "شرارة ال عربيد بارت( الاول )كامل #بصوتى #قصص #واتباد "
+        },
+        {
+          "source": "competition-error",
+          "query": "\"شرارة ال عربيد بارت( الاول )كامل #\" رواية صوتية",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"شرارة ال عربيد بارت( الاول )كامل #\" audio",
+          "text": "fetch failed"
         }
       ],
       "status": "draft"
@@ -531,124 +548,109 @@
           "text": "[Truyện Audio] Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi | Mèo Cưng Audio"
         },
         {
-          "source": "youtube-audio-competition",
+          "source": "competition-error",
           "query": "\"Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi\" \"truyện audio\"",
+          "text": "fetch failed"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi\" audio",
           "text": "[Truyện Audio] Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi | Mèo Cưng Audio"
         },
         {
           "source": "youtube-audio-competition",
-          "query": "\"Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi\" \"truyện audio\"",
+          "query": "\"Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi\" audio",
           "text": "TRUYỆN AUDIO | Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi! (FULL) | BEAR AUDIO"
         },
         {
           "source": "youtube-audio-competition",
-          "query": "\"Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi\" \"truyện audio\"",
+          "query": "\"Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi\" audio",
           "text": "Tôi Không Theo Đuổi Nữa Anh Lại Ghen Điên Rồi – Audio Full | Đẹp Gái Official số 1093"
         },
         {
           "source": "youtube-audio-competition",
-          "query": "\"Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi\" \"truyện audio\"",
+          "query": "\"Tôi Không Theo Đuổi Nữa, Nam Chính Ghen Điên Lên Rồi\" audio",
           "text": "[Truyện Audio] Bảo Bối Không Muốn Theo Đuổi Nữa, Nam Thần Ghen Điên Rồi | Mèo Cưng Audio"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "आधी रात की परछाईं",
-      "slug": "aadhi-rat-ki-parachhain",
-      "language": "hi",
+      "title": "The Most Important Thing For Writing Characters Accurately",
+      "slug": "the-most-important-thing-for-writing-characters-accurately",
+      "language": "en",
       "score": 52,
-      "demandScore": 44,
+      "demandScore": 56,
       "audioSignalScore": 8,
       "audioCompetitionScore": 0,
-      "audioCompetitionLevel": "none",
+      "audioCompetitionLevel": "unknown",
       "opportunityScore": 52,
-      "enMotif": "Vietnamese web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "enMotif": "family drama",
+      "viMotif": "gia đình",
+      "hiMotif": "पारिवारिक ड्रामा",
+      "idMotif": "drama keluarga",
+      "arMotif": "دراما عائلية",
       "evidence": [
         {
           "source": "youtube-search",
-          "language": "hi",
-          "query": "हिंदी कहानी ऑडियो पूरी",
-          "text": "आधी रात की परछाईं"
+          "language": "en",
+          "query": "wattpad fanfiction audio",
+          "text": "the most important thing for writing characters accurately"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"The Most Important Thing For Writing Characters Accurately\" audiobook",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"The Most Important Thing For Writing Characters Accurately\" \"read aloud\"",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"The Most Important Thing For Writing Characters Accurately\" audio",
+          "text": "fetch failed"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "شرارة ال عربيد بارت( الاول )كامل #",
-      "slug": "shrarh-al-arbyd-bart-alawl-kaml",
-      "language": "ar",
-      "score": 48,
-      "demandScore": 46,
+      "title": "Weatherologist In A World Of Magic (Reincarnation, Grimdark, Fantasy, Magic) Royal Road",
+      "slug": "weatherologist-in-a-world-of-magic-reincarnation-grimdark-fantasy-magic-royal-road",
+      "language": "en",
+      "score": 52,
+      "demandScore": 56,
       "audioSignalScore": 8,
-      "audioCompetitionScore": 1,
-      "audioCompetitionLevel": "low",
-      "opportunityScore": 48,
-      "enMotif": "Vietnamese web fiction and romance drama",
-      "viMotif": "truyện mạng Việt và romance drama",
-      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
-      "idMotif": "cerita online dan drama romansa",
-      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "unknown",
+      "opportunityScore": 52,
+      "enMotif": "suspense and mystery and fantasy adventure",
+      "viMotif": "kinh dị bí ẩn và tiên hiệp fantasy",
+      "hiMotif": "सस्पेंस और रहस्य और फ़ैंटेसी एडवेंचर",
+      "idMotif": "misteri dan ketegangan dan petualangan fantasi",
+      "arMotif": "التشويق والغموض و مغامرات خيالية",
       "evidence": [
         {
           "source": "youtube-search",
-          "language": "ar",
-          "query": "قصص واتباد صوتية",
-          "text": "شرارة ال عربيد بارت( الاول )كامل #بصوتى #قصص #واتباد "
+          "language": "en",
+          "query": "royal road audiobook",
+          "text": "Weatherologist in a World of Magic  (Reincarnation, Grimdark, Fantasy, Magic) Royal Road Audiobook"
         },
         {
-          "source": "youtube-audio-competition",
-          "query": "\"شرارة ال عربيد بارت( الاول )كامل #\" رواية صوتية",
-          "text": "قصة شرارة ال عربيد بارت (7) كامل انكشف السر #بصوتي #قصص #واتباد "
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "Gả Thay Chị Gái, Tôi Được Cả Nhà Thiếu Gia Cưng ChIều",
-      "slug": "ga-thay-chi-gai-toi-duoc-ca-nha-thieu-gia-cung-chieu",
-      "language": "vi",
-      "score": 44,
-      "demandScore": 72,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 14,
-      "audioCompetitionLevel": "high",
-      "opportunityScore": 44,
-      "enMotif": "rebirth",
-      "viMotif": "trọng sinh",
-      "hiMotif": "पुनर्जन्म",
-      "idMotif": "terlahir kembali",
-      "arMotif": "العودة إلى الماضي",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "vi",
-          "query": "cerita audio indonesia full",
-          "text": "[Audio Full] Gả Thay Chị Gái, Tôi Được Cả Nhà Thiếu Gia Cưng ChIều || DuDu Trọng Sinh Rồi"
+          "source": "competition-error",
+          "query": "\"Weatherologist In A World Of Magic (Reincarnation, Grimdark, Fantasy, Magic) Royal Road\" audiobook",
+          "text": "fetch failed"
         },
         {
-          "source": "youtube-audio-competition",
-          "query": "\"Gả Thay Chị Gái, Tôi Được Cả Nhà Thiếu Gia Cưng ChIều\" \"truyện audio\"",
-          "text": "[Audio Full] Gả Thay Chị Gái, Tôi Được Cả Nhà Thiếu Gia Cưng ChIều || DuDu Trọng Sinh Rồi"
+          "source": "competition-error",
+          "query": "\"Weatherologist In A World Of Magic (Reincarnation, Grimdark, Fantasy, Magic) Royal Road\" \"read aloud\"",
+          "text": "fetch failed"
         },
         {
-          "source": "youtube-audio-competition",
-          "query": "\"Gả Thay Chị Gái, Tôi Được Cả Nhà Thiếu Gia Cưng ChIều\" \"truyện audio\"",
-          "text": "Gả thay chị gái tôi được thiếu gia hào môn cưng tận nóc | Full audio"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Gả Thay Chị Gái, Tôi Được Cả Nhà Thiếu Gia Cưng ChIều\" audio",
-          "text": "Gả thay chị gái tôi được gia đình chồng cưng chiều như bảo bối | Full audio"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"Gả Thay Chị Gái, Tôi Được Cả Nhà Thiếu Gia Cưng ChIều\" \"truyện audio\"",
-          "text": "Gả thay chị gái tôi được gia tộc hắc bang cưng chiều | Full audio"
+          "source": "competition-error",
+          "query": "\"Weatherologist In A World Of Magic (Reincarnation, Grimdark, Fantasy, Magic) Royal Road\" audio",
+          "text": "This operation was aborted"
         }
       ],
       "status": "draft"
@@ -660,7 +662,7 @@
       "score": 44,
       "demandScore": 54,
       "audioSignalScore": 8,
-      "audioCompetitionScore": 3,
+      "audioCompetitionScore": 2,
       "audioCompetitionLevel": "medium",
       "opportunityScore": 44,
       "enMotif": "family drama",
@@ -684,25 +686,60 @@
           "source": "youtube-audio-competition",
           "query": "\"गोदान की पूरी कहानी, शुरू से अंत तक\" कहानी",
           "text": "गोदान की पूरी कहानी, शुरू से अंत तक | Godan Full Story |"
-        },
-        {
-          "source": "youtube-audio-competition",
-          "query": "\"गोदान की पूरी कहानी, शुरू से अंत तक\" कहानी",
-          "text": "गोदान की पूरी कहानी शुरू से अंत तक//munshi premchand"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "رواية زوجة لليلة واحدة فقط",
-      "slug": "rwayh-zwjh-llylh-wahdh-fqt",
+      "title": "رواية جمرة كاملة . قصة رعب وغموض لن تتوقع نهايتها",
+      "slug": "rwayh-jmrh-kamlh-qsh-rab-wghmwd-ln-ttwqa-nhaytha",
       "language": "ar",
-      "score": 41,
-      "demandScore": 48,
-      "audioSignalScore": 11,
-      "audioCompetitionScore": 2,
-      "audioCompetitionLevel": "medium",
-      "opportunityScore": 41,
+      "score": 42,
+      "demandScore": 46,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "unknown",
+      "opportunityScore": 42,
+      "enMotif": "suspense and mystery",
+      "viMotif": "kinh dị bí ẩn",
+      "hiMotif": "सस्पेंस और रहस्य",
+      "idMotif": "misteri dan ketegangan",
+      "arMotif": "التشويق والغموض",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "ar",
+          "query": "روايات عربية صوتية",
+          "text": "🔥 رواية جمرة كاملة 🎧.  قصة رعب وغموض لن تتوقع نهايتها 😱"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"رواية جمرة كاملة . قصة رعب وغموض لن تتوقع نهايتها\" صوتية",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"رواية جمرة كاملة . قصة رعب وغموض لن تتوقع نهايتها\" رواية صوتية",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"رواية جمرة كاملة . قصة رعب وغموض لن تتوقع نهايتها\" audio",
+          "text": "fetch failed"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "المواجهة بين الحب والكرامة ، من سيفوز؟ رواية كامله",
+      "slug": "almwajhh-byn-alhb-walkramh-mn-syfwz-rwayh-kamlh",
+      "language": "ar",
+      "score": 40,
+      "demandScore": 44,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "unknown",
+      "opportunityScore": 40,
       "enMotif": "Vietnamese web fiction and romance drama",
       "viMotif": "truyện mạng Việt và romance drama",
       "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
@@ -713,23 +750,113 @@
           "source": "youtube-search",
           "language": "ar",
           "query": "رواية رومانسية صوتية كاملة",
-          "text": "كتب صوتية مسموعة - رواية زوجة لليلة واحدة فقط - روايات عبير #روايات #رومانسي #حب"
+          "text": "المواجهة بين الحب والكرامة ، من سيفوز؟ رواية كامله/رواية رومانسية مترجمه ،، #روايات #هناءالنمر "
         },
+        {
+          "source": "competition-error",
+          "query": "\"المواجهة بين الحب والكرامة ، من سيفوز؟ رواية كامله\" صوتية",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"المواجهة بين الحب والكرامة ، من سيفوز؟ رواية كامله\" رواية صوتية",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"المواجهة بين الحب والكرامة ، من سيفوز؟ رواية كامله\" audio",
+          "text": "fetch failed"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "هاروكي موراكامي (الكاتب الأفضل في العالم)",
+      "slug": "harwky-mwrakamy-alkatb-alafdl-fy-alaalm",
+      "language": "ar",
+      "score": 40,
+      "demandScore": 44,
+      "audioSignalScore": 8,
+      "audioCompetitionScore": 0,
+      "audioCompetitionLevel": "unknown",
+      "opportunityScore": 40,
+      "enMotif": "Vietnamese web fiction and romance drama",
+      "viMotif": "truyện mạng Việt và romance drama",
+      "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+      "idMotif": "cerita online dan drama romansa",
+      "arMotif": "الروايات الإلكترونية و الدراما الرومانسية",
+      "evidence": [
         {
           "source": "youtube-search",
           "language": "ar",
-          "query": "قصة حب صوتية كاملة",
-          "text": "كتب صوتية مسموعة - رواية زوجة لليلة واحدة فقط - روايات عبير #روايات #رومانسي #حب"
+          "query": "روايات عربية صوتية",
+          "text": "رواية مسموعة | الصمت - هاروكي موراكامي (الكاتب الأفضل في العالم)"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"هاروكي موراكامي (الكاتب الأفضل في العالم)\" صوتية",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"هاروكي موراكامي (الكاتب الأفضل في العالم)\" رواية صوتية",
+          "text": "fetch failed"
+        },
+        {
+          "source": "competition-error",
+          "query": "\"هاروكي موراكامي (الكاتب الأفضل في العالم)\" audio",
+          "text": "fetch failed"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "title": "Hoa Khôi Mặc Váy Cưới Đi Thi Cuối Kỳ",
+      "slug": "hoa-khoi-mac-vay-cuoi-di-thi-cuoi-ky",
+      "language": "vi",
+      "score": 39,
+      "demandScore": 64,
+      "audioSignalScore": 11,
+      "audioCompetitionScore": 10,
+      "audioCompetitionLevel": "high",
+      "opportunityScore": 39,
+      "enMotif": "marriage drama",
+      "viMotif": "cưới gả",
+      "hiMotif": "शादी का ड्रामा",
+      "idMotif": "drama pernikahan",
+      "arMotif": "دراما الزواج",
+      "evidence": [
+        {
+          "source": "youtube-search",
+          "language": "vi",
+          "query": "truyện audio full mới nhất",
+          "text": "Truyện Audio Full | HOA KHÔI MẶC VÁY CƯỚI ĐI THI CUỐI KỲ | Mạn Mạn Audio"
+        },
+        {
+          "source": "youtube-search",
+          "language": "vi",
+          "query": "truyện wattpad audio full",
+          "text": "Truyện Audio Full | HOA KHÔI MẶC VÁY CƯỚI ĐI THI CUỐI KỲ | Mạn Mạn Audio"
         },
         {
           "source": "youtube-audio-competition",
-          "query": "\"رواية زوجة لليلة واحدة فقط\" audio",
-          "text": "كتب صوتية مسموعة - رواية زوجة لليلة واحدة فقط - روايات عبير #روايات #رومانسي #حب"
+          "query": "\"Hoa Khôi Mặc Váy Cưới Đi Thi Cuối Kỳ\" \"truyện audio\"",
+          "text": "Truyện Audio Full | HOA KHÔI MẶC VÁY CƯỚI ĐI THI CUỐI KỲ | Mạn Mạn Audio"
         },
         {
           "source": "youtube-audio-competition",
-          "query": "\"رواية زوجة لليلة واحدة فقط\" رواية صوتية",
-          "text": "[Arabic] - زوجة لليلة واحدة فقط Audiobook by روايات عبير"
+          "query": "\"Hoa Khôi Mặc Váy Cưới Đi Thi Cuối Kỳ\" \"truyện audio\"",
+          "text": "Truyện Audio Full | Hoa khôi Mặc Váy Cưới Đỏ Đi Thi Cuối Cấp | Mạn Mạn Audio"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Hoa Khôi Mặc Váy Cưới Đi Thi Cuối Kỳ\" \"truyện audio\"",
+          "text": "TRUYỆN AUDIO I HOA KHÔI MẶC VÁY CƯỚI THAM DỰ KÌ THI CUỐI CẤP II PHẢN DIỆN AUDIO"
+        },
+        {
+          "source": "youtube-audio-competition",
+          "query": "\"Hoa Khôi Mặc Váy Cưới Đi Thi Cuối Kỳ\" \"truyện audio\"",
+          "text": "FULL AUDIO | Hoa Khôi Mặc Váy Cưới Tham Dự Kỳ Thi Cuối Cấp | Ăn Khuya Audio số 61"
         }
       ],
       "status": "draft"
@@ -759,7 +886,7 @@
         {
           "source": "competition-error",
           "query": "\"# Trọng Sinh Tôi Mặc Kệ Bạn Thân Trà Xanh Nghỉ Học\" \"truyện audio\"",
-          "text": "This operation was aborted"
+          "text": "fetch failed"
         },
         {
           "source": "youtube-audio-competition",
@@ -779,21 +906,21 @@
         {
           "source": "youtube-audio-competition",
           "query": "\"# Trọng Sinh Tôi Mặc Kệ Bạn Thân Trà Xanh Nghỉ Học\" audio",
-          "text": "Trọng Sinh Tôi Mặc Kệ Bạn Thân Trà Xanh Nghỉ Học Để Cưới Ông Chú Trung Niên | AUDIO FULL"
+          "text": "Audio 3 xu | FULL | Trọng sinh tôi mặc kệ bạn thân trà xanh nghỉ học để cưới ông chú trung niên"
         }
       ],
       "status": "draft"
     },
     {
-      "title": "أحمد خالد توفيق (فانتازيا 6)",
-      "slug": "ahmd-khald-twfyq-fantazya-6",
+      "title": "قراءة لرواية احببتك أكثر مما ينبغي",
+      "slug": "qrah-lrwayh-ahbbtk-akthr-mma-ynbghy",
       "language": "ar",
-      "score": 36,
-      "demandScore": 46,
+      "score": 20,
+      "demandScore": 48,
       "audioSignalScore": 8,
-      "audioCompetitionScore": 2,
-      "audioCompetitionLevel": "medium",
-      "opportunityScore": 36,
+      "audioCompetitionScore": 11,
+      "audioCompetitionLevel": "high",
+      "opportunityScore": 20,
       "enMotif": "Vietnamese web fiction and romance drama",
       "viMotif": "truyện mạng Việt và romance drama",
       "hiMotif": "हिंदी वेब स्टोरी और रोमांस ड्रामा",
@@ -803,58 +930,33 @@
         {
           "source": "youtube-search",
           "language": "ar",
-          "query": "رواية صوتية كاملة",
-          "text": "عبير تتحول إلى.....! | رواية مسموعة خيول ورماح (كاملة) - أحمد خالد توفيق (فانتازيا 6)"
+          "query": "رواية رومانسية صوتية كاملة",
+          "text": "قراءة لرواية احببتك أكثر مما ينبغي"
         },
         {
           "source": "competition-error",
-          "query": "\"أحمد خالد توفيق (فانتازيا 6)\" رواية صوتية",
-          "text": "This operation was aborted"
+          "query": "\"قراءة لرواية احببتك أكثر مما ينبغي\" رواية صوتية",
+          "text": "fetch failed"
         },
         {
           "source": "youtube-audio-competition",
-          "query": "\"أحمد خالد توفيق (فانتازيا 6)\" صوتية",
-          "text": "عبير تتحول إلى.....! | رواية مسموعة خيول ورماح (كاملة) - أحمد خالد توفيق (فانتازيا 6)"
+          "query": "\"قراءة لرواية احببتك أكثر مما ينبغي\" صوتية",
+          "text": "قراءة لرواية احببتك أكثر مما ينبغي"
         },
         {
           "source": "youtube-audio-competition",
-          "query": "\"أحمد خالد توفيق (فانتازيا 6)\" صوتية",
-          "text": "عبير تنتقل لحقبة الملك رعمسيس! | رواية مسموعة خيول ورماح - أحمد خالد توفيق (فانتازيا 6)"
-        }
-      ],
-      "status": "draft"
-    },
-    {
-      "title": "رواية جمرة كاملة . قصة رعب وغموض لن تتوقع نهايتها",
-      "slug": "rwayh-jmrh-kamlh-qsh-rab-wghmwd-ln-ttwqa-nhaytha",
-      "language": "ar",
-      "score": 36,
-      "demandScore": 46,
-      "audioSignalScore": 8,
-      "audioCompetitionScore": 2,
-      "audioCompetitionLevel": "medium",
-      "opportunityScore": 36,
-      "enMotif": "suspense and mystery",
-      "viMotif": "kinh dị bí ẩn",
-      "hiMotif": "सस्पेंस और रहस्य",
-      "idMotif": "misteri dan ketegangan",
-      "arMotif": "التشويق والغموض",
-      "evidence": [
-        {
-          "source": "youtube-search",
-          "language": "ar",
-          "query": "روايات عربية صوتية",
-          "text": "🔥 رواية جمرة كاملة 🎧.  قصة رعب وغموض لن تتوقع نهايتها 😱"
+          "query": "\"قراءة لرواية احببتك أكثر مما ينبغي\" صوتية",
+          "text": "قراءة لرواية ـ أحببتك أكثر مما ينبغي ـ الجزء 17 ـ امور مخلة"
         },
         {
           "source": "youtube-audio-competition",
-          "query": "\"رواية جمرة كاملة . قصة رعب وغموض لن تتوقع نهايتها\" audio",
-          "text": "🔥 رواية جمرة كاملة 🎧.  قصة رعب وغموض لن تتوقع نهايتها 😱"
+          "query": "\"قراءة لرواية احببتك أكثر مما ينبغي\" صوتية",
+          "text": "قراءة لرواية ـ أحببتك أكثر مما ينبغي ـ الجزء 31 ـ اصول جمانة يهودية"
         },
         {
           "source": "youtube-audio-competition",
-          "query": "\"رواية جمرة كاملة . قصة رعب وغموض لن تتوقع نهايتها\" audio",
-          "text": "🔥 رواية جمرة. الجزء الأول 🎧. بداية قصة رعب وغموض لن تتوقع نهايتها 😱"
+          "query": "\"قراءة لرواية احببتك أكثر مما ينبغي\" صوتية",
+          "text": "قراءة لرواية ـ أحببتك أكثر مما ينبغي ـ الجزء 13"
         }
       ],
       "status": "draft"
