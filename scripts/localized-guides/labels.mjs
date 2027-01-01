@@ -201,6 +201,39 @@ export const guideOnlyLabels = {
     indexTitle: "Watt Audio 中文听书教程",
     indexDescription: "网络小说听书、TXT/EPUB/PDF 小说转语音、手机锁屏听小说的教程，适用于 Android 和 iPhone。",
     homeTag: "把小说变成有声书，随时随地收听。"
+  },
+  ja: {
+    htmlLang: "ja",
+    dir: "ltr",
+    hreflang: "ja",
+    ogLocale: "ja_JP",
+    schemaLang: "ja",
+    languageName: "日本語",
+    path: "ja",
+    audienceLead: "この記事は次の方に向けています：",
+    tagRowLabel: "トピック",
+    storeIos: "App Store",
+    storeAndroid: "Google Play",
+    storyCtaLabel: "Watt Audio をダウンロード",
+    storyCtaTitle: "Watt Audio で「{name}」を聴く",
+    storyCtaText: "小説を音声にして、画面を消したまま聴けます。",
+    popularHeading: "よく読まれているガイド",
+    allGuidesHeading: "すべてのガイド",
+    guide: "Watt Audio ガイド",
+    home: "ホーム",
+    guides: "ガイド",
+    support: "サポート",
+    download: "アプリを入手",
+    downloadCta: "App Store で入手",
+    stepHeading: "聴くまでの手順",
+    tipsHeading: "聴きやすくするコツ",
+    faqHeading: "よくある質問",
+    relatedHeading: "関連ガイド",
+    ctaHeading: "Watt Audio で聴いてみる",
+    ctaText: "Web小説のページや、手元の EPUB・PDF を日本語の音声で聴けます。Android と iPhone で無料ダウンロードできます。",
+    indexTitle: "Watt Audio 日本語ガイド",
+    indexDescription: "小説家になろうやカクヨムなどの Web小説を、スマホの読み上げで聴く方法をまとめたガイドです。",
+    homeTag: "小説を音声にして、どこでも聴こう。"
   }
 };
 
@@ -211,7 +244,8 @@ export const guideOnlyImageAlt = {
   fr: "Image de Watt Audio : l'app transforme des histoires en audio",
   tr: "Watt Audio görseli: uygulama hikayeleri sese çeviriyor",
   ru: "Изображение Watt Audio: приложение превращает истории в аудио",
-  zh: "Watt Audio 图片：App 把小说变成语音"
+  zh: "Watt Audio 图片：App 把小说变成语音",
+  ja: "Watt Audio の画像：小説を音声に変えるアプリ"
 };
 
 // Guides-index keywords per guide-only language.
@@ -221,7 +255,8 @@ export const guideOnlyIndexKeywords = {
   fr: ["Watt Audio", "écouter Wattpad", "Wattpad livre audio", "lecture à voix haute", "synthèse vocale", "fanfiction audio"],
   tr: ["Watt Audio", "Wattpad sesli dinle", "sesli kitap", "metni sese çevirme", "PDF sesli okuma", "sesli hikaye"],
   ru: ["Watt Audio", "слушать фанфики", "читалка вслух", "озвучка книг", "синтез речи", "веб-романы аудио"],
-  zh: ["Watt Audio", "小说听书", "网文听书", "文字转语音", "TXT 转语音", "听小说 App"]
+  zh: ["Watt Audio", "小说听书", "网文听书", "文字转语音", "TXT 转语音", "听小说 App"],
+  ja: ["Watt Audio", "小説 読み上げ", "Web小説 読み上げ アプリ", "なろう 読み上げ", "カクヨム 読み上げ", "テキスト読み上げ", "聴く小説"]
 };
 
 export const guideOnlySectionTitles = {
@@ -230,5 +265,6 @@ export const guideOnlySectionTitles = {
   fr: "French Guides",
   tr: "Turkish Guides",
   ru: "Russian Guides",
-  zh: "Chinese Guides"
+  zh: "Chinese Guides",
+  ja: "Japanese Guides"
 };

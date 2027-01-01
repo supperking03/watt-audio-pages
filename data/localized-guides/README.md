@@ -59,8 +59,26 @@ Top pages by impressions: `/en/` (11,324 imp · 615 clicks), `/en/articles/wattp
 | hi | `wattpad-nahi-khul-raha-vpn` | Wattpad नहीं खुल रहा / VPN? (India's top query) |
 | ar | `riwayat-wattpad-masmoua` | روايات واتباد مسموعة، واتباد في السيارة |
 | ar | `tahwil-riwaya-pdf-ila-sawt` | تحويل رواية PDF إلى رواية صوتية بالعربي |
+| en | `pdf-epub-to-audiobook` | PDF/EPUB to audiobook, free options, scans, Kindle protection |
+| ru | `slushat-fanfiki-s-fikbuka` | Фикбук: скачать ePUB и слушать (ссылки Фикбука приложение не читает) |
+| ja | `narou-yomiage` | 小説家になろう 読み上げ, one episode at a time |
+| ja | `kakuyomu-yomiage` | カクヨム 読み上げ, one episode at a time |
 
 Content is in `scripts/localized-guides/<lang>.mjs`; the build (`scripts/build-seo-pages.mjs`) renders
 pages with `sections` as custom bodies instead of the shared boilerplate paragraphs.
-es, pt, fr, tr, ru, zh are "guide-only" languages: `/<lang>/articles/` exists, but there is no
+es, pt, fr, tr, ru, zh, ja are "guide-only" languages: `/<lang>/articles/` exists, but there is no
 `/<lang>/` homepage yet, so their nav "Home" points to the root page.
+
+## Added 2027-01-02 (Google Suggest and Google Trends, not Search Console)
+
+The en, ru (Ficbook) and ja guides come from a source study, not from queries that already
+reached the site. What the app could do on each site was tested with its page extractor
+(`lib/web-read.ts` in the app repo):
+
+| Site | Result | What the guide says |
+|---|---|---|
+| ncode.syosetu.com | Reads the episode cleanly | One episode per tap, no automatic next |
+| kakuyomu.jp | Reads the episode, then recommendations below it | Stop when the episode ends |
+| ficbook.net | Gets promo titles, not the chapter | Download the ePUB on Ficbook and open the file |
+
+Japanese voices need app version 1.0.63. Update the guides when the app imports these sites.

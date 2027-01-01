@@ -8834,6 +8834,7 @@ const popularGuideSlugs = [
   "wattpad-bi-chan-vpn",
   "wattpad-khong-vao-duoc",
   "how-to-listen-to-wattpad-stories",
+  "pdf-epub-to-audiobook",
   "wattpad-audio-on-android",
   "how-to-listen-to-stories-on-wattpad",
   "does-wattpad-have-audiobooks",

@@ -9,6 +9,7 @@ Language: ru
 ## Key Links
 - [Как слушать фанфики и веб-романы вслух на телефоне](https://wattaudios.com/ru/articles/slushat-fanfiki-i-veb-romany.html): Как превратить фанфик или веб-роман в аудио с русским голосом: ссылки Wattpad и AO3, чтение веб-страниц, прослушивание по главам с выключенным экраном.
 - [Читалка вслух для телефона: как слушать книги в EPUB, PDF и TXT](https://wattaudios.com/ru/articles/chitalka-vsluh-epub-pdf-txt.html): Как сделать, чтобы телефон читал книгу вслух русским голосом: EPUB, PDF, TXT и DOCX, что делать с FB2, прослушивание по главам с выключенным экраном.
+- [Как слушать фанфики с Фикбука: озвучка на телефоне](https://wattaudios.com/ru/articles/slushat-fanfiki-s-fikbuka.html): На странице работы на Фикбуке нет кнопки «слушать». Как скачать фанфик в ePUB и слушать его по главам русским голосом на Android и iPhone.
 
 ## Agent Notes
 - Watt Audio is an independent mobile app. It is not owned by, operated by, or officially affiliated with Wattpad.
