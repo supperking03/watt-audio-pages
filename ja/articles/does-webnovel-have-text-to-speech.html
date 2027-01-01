@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Webnovelを音声で聴く方法と、音が出ないときの対処 | Watt Audio</title>
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#F74E05" />
+<meta name="description" content="Webnovelのアプリには音声機能がありますが、音が出ないこともあります。確認するポイントと、英語のWeb小説を聴く別の方法を紹介します。" />
+<meta name="keywords" content="Watt Audio, Webnovel 読み上げ, Webnovel 音が出ない, Webnovel 音声, 海外 Web小説 聴く, 英語 小説 読み上げ, 英語 リスニング 小説" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="author" content="Watt Audio" />
+<link rel="canonical" href="https://wattaudios.com/ja/articles/does-webnovel-have-text-to-speech.html" />
+<link rel="alternate" type="text/plain" title="LLM guide" href="/llms.txt" />
+<link rel="alternate" type="application/json" title="Agent discovery" href="/.well-known/ai.json" />
+<link rel="service-desc" type="application/openapi+json" title="API catalog" href="/.well-known/openapi.json" />
+<link rel="service-desc" type="application/json" title="Agent skills" href="/.well-known/agent-skills.json" />
+<link rel="privacy-policy" href="/privacy.html" />
+<meta property="og:site_name" content="Watt Audio" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:title" content="Webnovelを音声で聴く方法と、音が出ないときの対処 | Watt Audio" />
+<meta property="og:description" content="Webnovelのアプリには音声機能がありますが、音が出ないこともあります。確認するポイントと、英語のWeb小説を聴く別の方法を紹介します。" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://wattaudios.com/ja/articles/does-webnovel-have-text-to-speech.html" />
+<meta property="og:image" content="https://wattaudios.com/assets/blog/how-to-listen-to-wattpad-stories-watt-audio.webp" />
+<meta property="og:image:width" content="1536" />
+<meta property="og:image:height" content="1024" />
+<meta property="og:image:alt" content="Webnovelを音声で聴く方法と、音が出ないときの対処 | Watt Audio" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Webnovelを音声で聴く方法と、音が出ないときの対処 | Watt Audio" />
+<meta name="twitter:description" content="Webnovelのアプリには音声機能がありますが、音が出ないこともあります。確認するポイントと、英語のWeb小説を聴く別の方法を紹介します。" />
+<meta name="twitter:image" content="https://wattaudios.com/assets/blog/how-to-listen-to-wattpad-stories-watt-audio.webp" />
+<link rel="alternate" hreflang="en" href="https://wattaudios.com/en/articles/does-webnovel-have-text-to-speech.html" />
+<link rel="alternate" hreflang="vi-VN" href="https://wattaudios.com/vi/articles/does-webnovel-have-text-to-speech.html" />
+<link rel="alternate" hreflang="hi-IN" href="https://wattaudios.com/hi/articles/does-webnovel-have-text-to-speech.html" />
+<link rel="alternate" hreflang="id-ID" href="https://wattaudios.com/id/articles/does-webnovel-have-text-to-speech.html" />
+<link rel="alternate" hreflang="ar" href="https://wattaudios.com/ar/articles/does-webnovel-have-text-to-speech.html" />
+<link rel="alternate" hreflang="es" href="https://wattaudios.com/es/articles/does-webnovel-have-text-to-speech.html" />
+<link rel="alternate" hreflang="pt-BR" href="https://wattaudios.com/pt/articles/does-webnovel-have-text-to-speech.html" />
+<link rel="alternate" hreflang="fr" href="https://wattaudios.com/fr/articles/does-webnovel-have-text-to-speech.html" />
+<link rel="alternate" hreflang="tr" href="https://wattaudios.com/tr/articles/does-webnovel-have-text-to-speech.html" />
+<link rel="alternate" hreflang="ru" href="https://wattaudios.com/ru/articles/does-webnovel-have-text-to-speech.html" />
+<link rel="alternate" hreflang="ja" href="https://wattaudios.com/ja/articles/does-webnovel-have-text-to-speech.html" />
+<link rel="alternate" hreflang="x-default" href="https://wattaudios.com/en/articles/does-webnovel-have-text-to-speech.html" />
+<meta property="article:tag" content="Watt Audio" />
+<meta property="article:tag" content="Webnovel 読み上げ" />
+<meta property="article:tag" content="Webnovel 音が出ない" />
+<meta property="article:tag" content="Webnovel 音声" />
+<meta property="article:tag" content="海外 Web小説 聴く" />
+<meta property="article:tag" content="英語 小説 読み上げ" />
+<meta property="article:tag" content="英語 リスニング 小説" />
+<meta property="article:published_time" content="2027-01-02T00:00:00+07:00" />
+<meta property="article:modified_time" content="2027-01-02T00:00:00+07:00" />
+<meta property="article:section" content="ガイド" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Webnovelを音声で聴く方法と、音が出ないときの対処","description":"Webnovelのアプリには音声機能がありますが、音が出ないこともあります。確認するポイントと、英語のWeb小説を聴く別の方法を紹介します。","image":["https://wattaudios.com/assets/blog/how-to-listen-to-wattpad-stories-watt-audio.webp"],"author":{"@type":"Organization","name":"Watt Audio","url":"https://wattaudios.com","logo":"https://wattaudios.com/assets/icons/icon-512.png","sameAs":["https://apps.apple.com/vn/app/watt-audio-%C4%91%E1%BB%8Dc-truy%E1%BB%87n-audio/id6775724279","https://play.google.com/store/apps/details?id=com.supperking03.wattpadaudio"]},"publisher":{"@type":"Organization","name":"Watt Audio","logo":{"@type":"ImageObject","url":"https://wattaudios.com/assets/icons/icon-512.png"}},"mainEntityOfPage":"https://wattaudios.com/ja/articles/does-webnovel-have-text-to-speech.html","inLanguage":"ja","keywords":["Watt Audio","Webnovel 読み上げ","Webnovel 音が出ない","Webnovel 音声","海外 Web小説 聴く","英語 小説 読み上げ","英語 リスニング 小説"],"datePublished":"2027-01-02","dateModified":"2027-01-02"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Webnovelを音声で聴く方法と、音が出ないときの対処","description":"Webnovelのアプリには音声機能がありますが、音が出ないこともあります。確認するポイントと、英語のWeb小説を聴く別の方法を紹介します。","image":"https://wattaudios.com/assets/blog/how-to-listen-to-wattpad-stories-watt-audio.webp","inLanguage":"ja","step":[{"@type":"HowToStep","position":1,"text":"Webnovel で作品を開き、リンクをコピーします。"},{"@type":"HowToStep","position":2,"text":"Android または iPhone で Watt Audio を開き、リンクを貼り付けます。"},{"@type":"HowToStep","position":3,"text":"作品と同じ言語の声を選び、最初の章を再生します。"},{"@type":"HowToStep","position":4,"text":"速度を調整して画面を消せば、次の章へ自動で進みます。"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Webnovelにオーディオブックはありますか？","acceptedAnswer":{"@type":"Answer","text":"アプリの音声は合成音声です。ナレーターが録音したオーディオブックとは違います。"}},{"@type":"Question","name":"画面を消しても聴けますか？","acceptedAnswer":{"@type":"Answer","text":"はい。Watt Audio なら、スマホをロックしても再生が続きます。"}},{"@type":"Question","name":"Watt Audio は無料ですか？","acceptedAnswer":{"@type":"Answer","text":"はい。ダウンロードは無料で、章の数や聴く時間に制限はありません。Watt Audio Plus は任意の有料プランで、オフライン用のダウンロードなどが使えます。"}},{"@type":"Question","name":"Webnovel の公式アプリですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。Watt Audio は独立したアプリで、Webnovel とは関係ありません。音声はご自身で聴くためのものです。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Watt Audio","item":"https://wattaudios.com/ja/"},{"@type":"ListItem","position":2,"name":"ガイド","item":"https://wattaudios.com/ja/articles/"},{"@type":"ListItem","position":3,"name":"Webnovelを音声で聴く方法と、音が出ないときの対処","item":"https://wattaudios.com/ja/articles/does-webnovel-have-text-to-speech.html"}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPTTPW88BP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CPTTPW88BP');
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com/store/apps"]');
+    if (!link || typeof gtag !== 'function') return;
+    gtag('event', 'download_app_click', {
+      event_category: 'engagement',
+      event_label: link.href,
+      page_location: window.location.href
+    });
+  });
+</script>
+<link rel="stylesheet" href="../../assets/seo.css?v=20260715-mobile-app" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <img src="../../assets/icons/app-icon-96.webp" width="96" height="96" alt="Watt Audio app icon" />
+      <b>Watt Audio</b>
+    </div>
+    <nav class="nav">
+      <a href="../../index.html">ホーム</a>
+      <a href="index.html">ガイド</a>
+      <a href="../../support.html">サポート</a>
+      <a href="../../en/articles/does-webnovel-have-text-to-speech.html">English</a>
+      <a href="../../vi/articles/does-webnovel-have-text-to-speech.html">Tiếng Việt</a>
+      <a href="../../hi/articles/does-webnovel-have-text-to-speech.html">हिन्दी</a>
+      <a href="../../id/articles/does-webnovel-have-text-to-speech.html">Bahasa Indonesia</a>
+      <a href="../../ar/articles/does-webnovel-have-text-to-speech.html">العربية</a>
+      <a href="../../es/articles/does-webnovel-have-text-to-speech.html">Español</a>
+      <a href="../../pt/articles/does-webnovel-have-text-to-speech.html">Português</a>
+      <a href="../../fr/articles/does-webnovel-have-text-to-speech.html">Français</a>
+      <a href="../../tr/articles/does-webnovel-have-text-to-speech.html">Türkçe</a>
+      <a href="../../ru/articles/does-webnovel-have-text-to-speech.html">Русский</a>
+      <div class="store-menu">
+          <button class="btn store-trigger" type="button" aria-haspopup="true">アプリを入手</button>
+          <div class="store-options" aria-label="アプリを入手">
+            <a href="https://play.google.com/store/apps/details?id=com.supperking03.wattpadaudio">Google Play</a>
+            <a href="https://apps.apple.com/vn/app/watt-audio-%C4%91%E1%BB%8Dc-truy%E1%BB%87n-audio/id6775724279">App Store</a>
+          </div>
+        </div>
+    </nav>
+
+    <article>
+      <div class="eyebrow">Watt Audio ガイド</div>
+      <h1>Webnovelを音声で聴く方法と、音が出ないときの対処</h1>
+      <p class="intro">Webnovelのアプリは章を音声で読み上げられます。ただし、音が出ない、通信エラーになる、読むのが速すぎるといった不具合もあります。まずは次の点を確認してください。</p>
+
+      <figure class="blog-figure blog-figure-top">
+        <picture>
+          <source media="(max-width: 700px)" srcset="../../assets/blog/watt-audio-blog-hero-640.webp" width="640" height="427" />
+          <img
+            src="../../assets/blog/watt-audio-blog-hero-920.webp"
+            width="920"
+            height="614"
+            alt="Watt Audio app blog image for Webnovelを音声で聴く方法と、音が出ないときの対処"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async" />
+        </picture>
+        <figcaption>Watt Audio で Webnovel の作品を章ごとに再生している画面。速度とスリープタイマーを調整できます。</figcaption>
+      </figure>
+
+      <div class="tag-row" aria-label="トピック">
+        <a href="index.html">#WattAudio</a>
+        <a href="index.html">#Webnovel読み上げ</a>
+        <a href="index.html">#Webnovel音が出ない</a>
+        <a href="index.html">#Webnovel音声</a>
+        <a href="index.html">#海外Web小説聴く</a>
+        <a href="index.html">#英語小説読み上げ</a>
+        <a href="index.html">#英語リスニング小説</a>
+      </div>
+
+
+      <h2>音が出ないときに確認すること</h2>
+      <p>上から順に試してください。</p>
+      <ul>
+        <li>通信：Wi-Fiとモバイル通信を切り替えます。</li>
+        <li>アプリ：最新版に更新し、完全に終了してから開き直します。</li>
+        <li>声と速度：速度を標準に戻し、別の声を試します。</li>
+        <li>章：ロックされている章は読み上げられません。</li>
+      </ul>
+
+      <h2>有料の章と言語について</h2>
+      <p>途中から有料になる作品が多くあります。Watt Audio が読むのは、無料で開ける章だけです。有料の章を開くことはできません。</p>
+      <p>作品の多くは英語なので、英語の声を選んでください。Webnovelだけを読んでいて音声も問題なく動くなら、そのまま公式アプリを使うのが簡単です。</p>
+
+      <h2>スマホの標準機能で聴く（無料）</h2>
+      <p>iPhoneは「設定」→「アクセシビリティ」→「読み上げコンテンツ」で「画面の読み上げ」をオンにし、章を開いて2本指で上から下へスワイプします。Androidは「ユーザー補助」の「選択して読み上げ」をオンにして、本文をタップします。項目名は機種やバージョンによって少し違います。</p>
+      <p>短い章を1つ聴くだけなら十分です。長い作品では、メニューやコメントまで読まれたり、次の章を自分で開いたりする手間がかかります。</p>
+
+      <h2>Watt Audio で Webnovel を聴く</h2>
+      <p>作品のリンクを貼り付けると、Watt Audio が章を順番に読み上げます。画面を消してポケットに入れても、そのまま聴けます。</p>
+      <ul>
+        <li>章が終わると、自動で次の章に進みます。</li>
+        <li>作品ごとに、どこまで聴いたかを覚えています。</li>
+        <li>速度の変更とスリープタイマーが使えます。</li>
+        <li>いろいろなサイトの作品を1つの本棚にまとめられます。</li>
+      </ul>
+
+      <h2>聴くまでの手順</h2>
+      <ol>
+        <li>Webnovel で作品を開き、リンクをコピーします。</li>
+        <li>Android または iPhone で Watt Audio を開き、リンクを貼り付けます。</li>
+        <li>作品と同じ言語の声を選び、最初の章を再生します。</li>
+        <li>速度を調整して画面を消せば、次の章へ自動で進みます。</li>
+      </ol>
+
+      <h2>聴きやすくするコツ</h2>
+      <ul>
+        <li>英語に慣れていないときは、先に章を読んでから0.9倍で聴くと分かりやすくなります。</li>
+        <li>長い移動の前に、無料の章がどこまであるか確認しておきましょう。</li>
+        <li>声を決める前に、1章だけ試し聴きしてみてください。作品の雰囲気によって合う声は変わります。</li>
+      </ul>
+
+      <h2>よくある質問</h2>
+      
+      <h3>Webnovelにオーディオブックはありますか？</h3>
+      <p>アプリの音声は合成音声です。ナレーターが録音したオーディオブックとは違います。</p>
+
+      <h3>画面を消しても聴けますか？</h3>
+      <p>はい。Watt Audio なら、スマホをロックしても再生が続きます。</p>
+
+      <h3>Watt Audio は無料ですか？</h3>
+      <p>はい。ダウンロードは無料で、章の数や聴く時間に制限はありません。Watt Audio Plus は任意の有料プランで、オフライン用のダウンロードなどが使えます。</p>
+
+      <h3>Webnovel の公式アプリですか？</h3>
+      <p>いいえ。Watt Audio は独立したアプリで、Webnovel とは関係ありません。音声はご自身で聴くためのものです。</p>
+
+      <div class="cta">
+        <h2>Watt Audio で聴いてみる</h2>
+        <p>Web小説のページや、手元の EPUB・PDF を日本語の音声で聴けます。Android と iPhone で無料ダウンロードできます。</p>
+        <div class="store-menu">
+          <button class="btn store-trigger" type="button" aria-haspopup="true">アプリを入手</button>
+          <div class="store-options" aria-label="アプリを入手">
+            <a href="https://play.google.com/store/apps/details?id=com.supperking03.wattpadaudio">Google Play</a>
+            <a href="https://apps.apple.com/vn/app/watt-audio-%C4%91%E1%BB%8Dc-truy%E1%BB%87n-audio/id6775724279">App Store</a>
+          </div>
+        </div>
+      </div>
+
+      <h2>関連ガイド</h2>
+      <div class="related">
+        <a href="does-ao3-have-text-to-speech.html">AO3に読み上げ機能はある？AO3の二次創作を聴く方法</a>
+<a href="does-royal-road-have-text-to-speech.html">Royal Roadは聴ける？英語のLitRPG小説を音声で楽しむ方法</a>
+<a href="does-fanfiction-net-have-text-to-speech.html">FanFiction.netの作品をスマホで聴く方法（アプリとサイトの違い）</a>
+      </div>
+    </article>
+
+    <footer>© 2026 Watt Audio · ガイド</footer>
+  </div>
+</body>
+</html>

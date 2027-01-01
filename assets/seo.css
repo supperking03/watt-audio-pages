@@ -362,6 +362,12 @@ footer {
 }
 
 @media (max-width: 620px) {
+  /* Open the nav download menu across the nav, wherever its button wraps to, so its
+     options never end up off-screen. */
+  .nav { position: relative; }
+  .nav .store-menu { position: static; }
+  .nav .store-options { left: 0; right: 0; }
+
   .wrap { padding: 24px 16px 56px; }
   article { padding: 24px 18px; }
   article .cta,

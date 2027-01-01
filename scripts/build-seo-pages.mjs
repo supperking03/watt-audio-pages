@@ -10,6 +10,7 @@ import {
   guideOnlySectionTitles,
   localizedGuideTopics
 } from "./localized-guides/index.mjs";
+import { sourceGuideHeadings, sourceGuideTopics } from "./source-guides/index.mjs";
 
 const iosUrl = "https://apps.apple.com/vn/app/watt-audio-%C4%91%E1%BB%8Dc-truy%E1%BB%87n-audio/id6775724279";
 const androidUrl = "https://play.google.com/store/apps/details?id=com.supperking03.wattpadaudio";
@@ -8830,6 +8831,9 @@ Object.assign(labels, guideOnlyLabels);
 // which inserts topics at the end of the array above, never has to touch them.
 topics.push(...localizedGuideTopics);
 
+// "Does <site> have text to speech?" guides for story sites other than Wattpad.
+topics.push(...sourceGuideTopics);
+
 const popularGuideSlugs = [
   "wattpad-bi-chan-vpn",
   "wattpad-khong-vao-duoc",
@@ -8938,7 +8942,7 @@ function downloadNavLinks(lang) {
 }
 
 function articleTags(topic, lang) {
-  if (topic.kind === "localized-guide") return ["Watt Audio", ...topic[lang].keywords];
+  if (topic.kind === "localized-guide" || topic.kind === "source-guide") return ["Watt Audio", ...topic[lang].keywords];
   const shared = ["Watt Audio", "Wattpad audio", "listen to Wattpad audio", "nghe audio trên Wattpad", "nghe audio Wattpad", "text to speech", "text to speech app", "TTS reader", "AI voice", "story audio"];
   const bySlug = {
     "wattpad-bi-chan-vpn": ["Wattpad bị chặn", "Wattpad VPN", "Wattpad blocked", "Wattpad không vào được", "Wattpad DNS"],
@@ -9051,7 +9055,35 @@ ${image ? `<meta property="og:image" content="${image}" />
 <meta name="twitter:image" content="${image}" />` : ""}`;
 }
 
+function topicModified(topic) {
+  return topic.published && topic.published > lastModified ? topic.published : lastModified;
+}
+
+function sourceGuideLinks(lang, currentSlug = "") {
+  return sourceGuideTopics
+    .filter((topic) => topic[lang] && topic.slug !== currentSlug)
+    .map((topic) => `<a href="${topic.slug}.html">${escapeHtml(topic[lang].title)}</a>`);
+}
+
+// Empty for a language that has no source guides yet.
+function sourceGuideSection(lang) {
+  const links = sourceGuideLinks(lang);
+  if (!links.length) return "";
+  return `      <h2>${escapeHtml(sourceGuideHeadings[lang])}</h2>
+      <div class="article-list">
+        ${links.join("\n")}
+      </div>
+`;
+}
+
 function relatedLinks(currentSlug, lang) {
+  // A source guide links to the other story sites readers of that language use.
+  if (sourceGuideTopics.some((topic) => topic.slug === currentSlug)) {
+    const others = sourceGuideTopics.filter((topic) => topic[lang]).map((topic) => topic.slug);
+    const at = others.indexOf(currentSlug);
+    const next = [...others.slice(at + 1), ...others.slice(0, at)].slice(0, 5);
+    return sourceGuideLinks(lang, currentSlug).filter((link) => next.some((slug) => link.includes(`"${slug}.html"`))).join("\n");
+  }
   const preferred = relatedGuideSlugs
     .filter((slug) => slug !== currentSlug)
     .map((slug) => topics.find((topic) => topic.slug === slug))
@@ -9072,7 +9104,7 @@ function popularGuideLinks(lang, prefix = "articles/") {
     .map((slug) => topics.find((topic) => topic.slug === slug))
     .filter((topic) => topic?.[lang]);
   // Story-title markets have no curated evergreen guides yet, so fall back to their newest pages.
-  const selected = curated.length ? curated : topics.filter((topic) => topic[lang]).slice(-12).reverse();
+  const selected = curated.length ? curated : topics.filter((topic) => topic[lang] && topic.kind !== "source-guide").slice(-12).reverse();
   return selected
     .map((topic) => {
       const page = topic[lang];
@@ -9133,8 +9165,8 @@ function articleHtml(topic, lang) {
     mainEntityOfPage: canonical,
     inLanguage: l.schemaLang,
     keywords: tags,
-    datePublished: "2026-06-11",
-    dateModified: lastModified
+    datePublished: topic.published || "2026-06-11",
+    dateModified: topicModified(topic)
   };
   const howToSchema = {
     "@context": "https://schema.org",
@@ -9214,8 +9246,8 @@ ${baseMeta({
 ${languages.map((other) => `<link rel="alternate" hreflang="${labels[other].hreflang}" href="${articleUrl(other, topic.slug)}" />`).join("\n")}
 <link rel="alternate" hreflang="x-default" href="${articleUrl(defaultLang, topic.slug)}" />
 ${tags.map((tag) => `<meta property="article:tag" content="${escapeHtml(tag)}" />`).join("\n")}
-<meta property="article:published_time" content="2026-06-11T00:00:00+07:00" />
-<meta property="article:modified_time" content="${lastModified}T00:00:00+07:00" />
+<meta property="article:published_time" content="${topic.published || "2026-06-11"}T00:00:00+07:00" />
+<meta property="article:modified_time" content="${topicModified(topic)}T00:00:00+07:00" />
 <meta property="article:section" content="${escapeHtml(l.guides)}" />
 ${jsonScript(articleSchema)}
 ${jsonScript(howToSchema)}
@@ -9376,7 +9408,7 @@ ${analyticsTags}
       <div class="article-list">
         ${popularGuideLinks(lang, "")}
       </div>
-      <h2>${escapeHtml(l.allGuidesHeading)}</h2>
+${sourceGuideSection(lang)}      <h2>${escapeHtml(l.allGuidesHeading)}</h2>
       <div class="article-list">
         ${list}
       </div>
@@ -10868,7 +10900,7 @@ function homeGuideTopics(lang, limit) {
   const curated = popularGuideSlugs
     .map((slug) => topics.find((topic) => topic.slug === slug))
     .filter((topic) => topic?.[lang]);
-  const selected = curated.length ? curated : topics.filter((topic) => topic[lang]).slice(-12).reverse();
+  const selected = curated.length ? curated : topics.filter((topic) => topic[lang] && topic.kind !== "source-guide").slice(-12).reverse();
   return selected.slice(0, limit);
 }
 
@@ -11881,12 +11913,13 @@ function sitemapXml() {
     ...topics.flatMap((topic) => topicLanguages(topic).map((lang) => ({
       loc: articleUrl(lang, topic.slug),
       priority: "0.7",
-      changefreq: "monthly"
+      changefreq: "monthly",
+      lastmod: topicModified(topic)
     })))
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(({ loc, priority, changefreq }) => `  <url><loc>${loc}</loc><lastmod>${lastModified}</lastmod><changefreq>${changefreq}</changefreq><priority>${priority}</priority></url>`).join("\n")}
+${urls.map(({ loc, priority, changefreq, lastmod = lastModified }) => `  <url><loc>${loc}</loc><lastmod>${lastmod}</lastmod><changefreq>${changefreq}</changefreq><priority>${priority}</priority></url>`).join("\n")}
 </urlset>
 `;
 }
