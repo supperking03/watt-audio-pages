@@ -8574,6 +8574,26 @@ const topics = [
     idMotif: "cerita online dan drama romansa",
     arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
     languages: ["vi"]
+  }),
+  storyTitleTopic({
+    slug: "bl-terlahir-kembali-di-ruang-operasi-aku-tidak-menyelamatkan-tunanganku-yang-seorang-dokter",
+    title: "[BL] Terlahir Kembali Di Ruang Operasi, Aku Tidak Menyelamatkan Tunanganku Yang Seorang Dokter",
+    enMotif: "rebirth, marriage drama and suspense and mystery",
+    viMotif: "trọng sinh, cưới gả và kinh dị bí ẩn",
+    hiMotif: "पुनर्जन्म, शादी का ड्रामा और सस्पेंस और रहस्य",
+    idMotif: "terlahir kembali, drama pernikahan dan misteri dan ketegangan",
+    arMotif: "العودة إلى الماضي, دراما الزواج و التشويق والغموض",
+    languages: ["id"]
+  }),
+  storyTitleTopic({
+    slug: "xuyen-thanh-nguoi-qua-duong-bi-phan-dien-benh-kieu-dien-cuong-chiem-huu",
+    title: "Xuyên Thành Người Qua Đường Bị Phản Diện Bệnh Kiều Điên Cuồng Chiếm Hữu",
+    enMotif: "Vietnamese web fiction and romance drama",
+    viMotif: "truyện mạng Việt và romance drama",
+    hiMotif: "हिंदी वेब स्टोरी और रोमांस ड्रामा",
+    idMotif: "cerita online dan drama romansa",
+    arMotif: "الروايات الإلكترونية و الدراما الرومانسية",
+    languages: ["vi"]
   })
 ];
 
